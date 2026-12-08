@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T03:59:39.723949+00:00",
+  "generated": "2026-12-08T15:22:38.043870+00:00",
   "sections": [
     {
       "id": "deutschland",
@@ -7,39 +7,298 @@
       "days": 3,
       "items": [
         {
-          "title": "NASA veröffentlicht erste Bilder von neuem Weltraumteleskop",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTTJfc2JLNWRSaGcwZUxJWmNzQ1FJWGxjWERFTU5YYWtiNVJoWXRmZEhIenV2cm0zRmZNNkpxTVU5Yncwc2lqMU16akU0S0Yxd19kWlNiRm5Td2dHS3JhdW95ZGJzemFEcmlwY1k5T3JTQ1IwYllOU2Q3VU56Vndtazd2Q0Z6ZlBBYzBQeTIxRzBnY1hUMC0zTG0tU21FUlRGbFU3bHFGQWcxSXF2b3ZYWDNJU2Z2OTFCVHQxU3VHbVZMdw?oc=5",
+          "title": "Steinmeier mahnt Siegmund zur Verfassungstreue",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOHlzb3hWWTA0OVpIanRzbjNkRlJ1UG1rcF84MkFYTUQ4bEhkdDUxcjZpeEVCY25sS0E4Z3FOZmpRNmtXa2pLaUdleEFMSHI2TS1XbDM3VkZSM21JVl9hU3NaU2xDd2dXMHp1MmhqZnRmNW5wTURaeWp6QXNSdnZYdUJVaGZTUQ?oc=5",
           "summary": "",
-          "source": "FAZ",
-          "published": "2026-12-08T03:29:13+00:00"
+          "source": "tagesschau.de",
+          "published": "2026-12-08T14:25:00+00:00"
         },
         {
-          "title": "Rheuma-Rückblick 2026: Diese Studien waren wegweisend",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTdla2F5VlNCV3dLYkxEbFpLSktjWUJLcjlzZUJaRV81MXlJMlh2clQ4T0F0LURDUFRXbFJCNW9CQ1JvakJXdXUxNU0xb2ZXNzFTdEpiSWswUURTME01dURJZWZmNEh5ZFY3Wi10YlhUWDdmS3RRMXRQR25IbXp0eS1MWDdrMU9MZFBkb0hPZ20wNnhteGV1Y0pRcTc3Sm1vZy1kOQ?oc=5",
+          "title": "Riesen-Knall! Johannes und Jessica Haller standen kurz vor der Trennung",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZlkzWFN5RnVjcE1QZzZEUjk0YUtJb1laLVZRYVVucVJmN09DQ0Z0MFo1a3dDMVpDMlNoaXBkcXp4U1phR3F3RDR3bE91WGJWUDVqblh1amxFSlhEbXN1VV9OTktKNEtVWXE0MnVsZXUyNTBkbVhnZWFSb1B0MVBKc3hhbEJDNk5Yd3QtbkpPQmFtS2w1UnZMRXhuYkpnVk1xeFJPcGM5eWJjWVp2UkVRc25nM25oRUxuOW56eGdIUHFPSDItSkl5akQ4dmFRelZTMTI5VVFlZjFQd29l?oc=5",
           "summary": "",
-          "source": "Ärzte Zeitung",
-          "published": "2026-12-08T03:00:00+00:00"
+          "source": "BILD",
+          "published": "2026-12-08T14:19:52+00:00"
         },
         {
-          "title": "Gestagene und Meningeom-Risiko: Was die dänische Studie zeigt",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVTdQZ2l5eXFNZzNCTDY0WC1jYU1wcjVQVi1QZnd2UzkzeFFQRGVEUm5MNTR2em14eEp0Qjh4X00tcFgxb2NIaEFnZlR2a3UtQl80aWwxNDYyLXd3NHRZMmNBRDE2UFZuMG9pd1FqRmhlMTZOMVhUMDlNdzl4X3l4R0pSeXNMSXRGeDZocmNJMUNlQW52SnV5VTdOdldOUmtqWjJQNklwX0NqZEpnTm56eS1VM1hST1MxVXVyMjhobHFUa1hiZWpSMDZEd2haTy1HZWRicnFRQUg0VGdiYTRMSTljSDRwNjlEQWJDUGdYTVF6VU5qbE9F?oc=5",
+          "title": "Quantenrisiko und KI: Glauben Anleger noch an die Sicherheit von Bitcoin? Das sagt die Deutsche Bank",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRTBJN2p6OU96WHFWaUNROVl6eUxHMTdnVUh1ckFXdVhBVGFLTzVFazlfZld4VV9tczBrNEl2c1pzbnFSVHhXTHd5R3h0NGRmbm5BRlJCUGs0ZUx4UG50dVpMTzZNSTBBaWpQRHdLSFFwZnNmVmFKQWthdUE4V0xxdDlTd2tGUWRDQjdhSFh2Q1FKQUl6ZHBJVzFWQlBnTUhPRFJjSWpodTBibXlCLUZzcVlPZFA4eDFZR2xLdzhNMVhsbll2M1pkTmRZVUhwRVRzOXpLcWxrRkhZR0pZRUxHZDhoa2RZNm51MEE0YlVQZ3pmeFpDaWxhc1RndjFhd2hsZDJodHNDQjhPdw?oc=5",
           "summary": "",
-          "source": "esanum",
-          "published": "2026-12-08T01:51:23+00:00"
+          "source": "Finanzen.net",
+          "published": "2026-12-08T14:15:00+00:00"
         },
         {
-          "title": "Gonarthrose und Adipositas: Diät statt Knie-TEP?",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbWg3YXg1a1h1X29UYVBvWmMwWUJhZThqWC1STzNpSEsyS1BOcEF3THY1QmQ2TzdxUE5Mb1VnbzhPamVuNzVheXdsSjROMWhMMFBlelpSaDNxeHhVZldsdUtSTWpGRF9Pblh3aUFaWUVyenBzTDAwZ0NNTWxyaHpsWWoyZGhDNVhCRmoyVThyQ0JRZ1kzQWNkZXRyalpJLTNGNlBYN3dzUmtjRmZRWV9JaXNNdVVnVWN0VjJXUUNpZ0kzZ2twU0ctYkF1SQ?oc=5",
+          "title": "\"Pack die Badehose ein\": Schauspielerin und Sängerin Cornelia Froboess ist tot",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkpibzhYdlBkTnZIYmt3N0VyRHQ5WGZsOGxtNjdlaHI1MXl3THQxTElDWGRRYk1jVUhVdEtxQThqaG5EOUg5S3dHM09LVFRMQW9tUEtVTDVKY0M1cmJMZEVsZlY5c1FNQXBwWW5GZHhGdnktUF9JUl9aUlN1NzFaa1owbzdTbldaRXV5Y1o0UEhIRXo4dW85ZEdMbGM?oc=5",
           "summary": "",
-          "source": "esanum",
-          "published": "2026-12-08T01:51:23+00:00"
+          "source": "n-tv.de",
+          "published": "2026-12-08T14:12:33+00:00"
         },
         {
-          "title": "Verteilung des Professor-Willow-Outfits in Pokémon Champions gestartet",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVlY2ZHc3cXludjZvbERDcFVDRDEtQ0p0SERSaTBKV0l6TnI4c05PTmFZZG1VTUc0MloyUjIwSHZiV0RDZ2I1MUdhTDJvNkpQem1PN1VydXU5Ui05dlUzUnVGWjJkOEVKR2NpRVhEZG4xLW43VUllNmlCTHdqZEZDNjFiWmdIQl9pLUtWNW90YmJyYWFBTmhPMW42b2tTNUNpMUZDTHNyY2J2Y0ZlODNUM2NjSWZfVEg1VTQzdmNTTzYyWmhGZkJtVFRB?oc=5",
+          "title": "Ukraine-News: Hegseth plant bei US-Shutdown Stopp der Ukraine-Hilfen",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclE0SFVBY2dtZ2FfNTBSWmtsTUJ5VEs0UVRPaUhxZ2gwY0piQVc1elFoZHZmbHhKUGZZSk9lckdfRUo3QnpSdjlmNU90NkVIcDRHdkxxQ1RJdjE5amNBVDd6MmltdGFzb1JVbkhsRE10a0o1SEx5MnhadDhjTV9jdHM4SUU5UkZLODJaSm1QT3VxQTY0TDgyWjJwZWVEbHVsR1NlYmZsbEE0OVpiQXNubw?oc=5",
           "summary": "",
-          "source": "Bisafans.de",
-          "published": "2026-12-08T01:00:00+00:00"
+          "source": "MDR.de",
+          "published": "2026-12-08T13:45:34+00:00"
+        },
+        {
+          "title": "Freistellung bei Menstruation und Wechseljahren",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON1JpdkJodVVjckpPVlNFdTRRWkRxX2pjc2g1RzQyd3VseWo5SnpMclFWWGVXNFVwOHdqenpSaWE5Qm9iYjdha2dkS1NraVVjQXFuN1dMYkw0ZnBXZFRMbUM3ZXJkM3ljaUVvaUpRLURoMGlZRXYxZTFwMlBUXzNzMEJ1UTZMUEJzaXVZ?oc=5",
+          "summary": "",
+          "source": "Radio Lotte",
+          "published": "2026-12-08T13:02:46+00:00"
+        },
+        {
+          "title": "Facharzttermine: Kassen sollen Facharztbehandlungen nur noch bei Überweisung zahlen",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcHIxcEFhdzZPY1FOWUo4OEtVbW9XMUUwTjZtQTBIbnNRQktpQUdhcERiVHFFN1p6a0o4SkFTcmhpVXJXSnFrMHNJNnF0LTgzWnJYSl9mTU8zQldRY0x3X2VTWk54bE41ZDVpWEtUbUpnYWNFanl0UXlnamYtRVJBMWM3YVhkNzNZb0x3OG04M09vdVFUR1FzRXZsbU1sOTZXSmpIa1Bxc1IxaHFsU1V4amZ1TGMtZkhCaE5vWkRYaXpKeHBlXzFTUjdkaUViYmZS?oc=5",
+          "summary": "",
+          "source": "DIE ZEIT",
+          "published": "2026-12-08T12:15:43+00:00"
+        },
+        {
+          "title": "In eigener Sache: Politikressortleiterin Sophie-Marie Schulz verlässt die Berliner Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNk40R00weFdBOFNaRHlpZ2taYndjVy01VTN3UHZxRnJITEJDMGk4a0lIaUtaOElDekNaRkk5MEtlNk1SUWhhVi1zcURlSDZfcVRtQ1k5bURTR0p0VENXZzdaT21YYXA2aGNvaXdjX1oxajViYWdZbkNrTDFkTkJEYXM2RGUzSmx0cDhBamJ0bUdLZHZLbElkd3BvdkhlZk1FMEhCR0F5NGtMNE1qNDVUNkpPRGl3TjlHRUFyUUdZMXJmakloZDRkUTRHeFNqbGFYVU05dVhR?oc=5",
+          "summary": "",
+          "source": "Berliner Zeitung",
+          "published": "2026-12-08T12:09:20+00:00"
+        },
+        {
+          "title": "Während der Wahl in Sachsen-Anhalt „Prinzen“-Sänger Krumbiegel singt „Ärzte“-Song „Schrei nach Liebe“ im Landtag",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmhtcHJGLXdUSjFDMUVKclVYOVl6U0FiRm5rN2hFWnZGbzZUVTlKUkktekV4N3k0bXpMQ1pJcnJ4VXBBV0tQZDZmN0ItekxHOG1oNUxNWkpHd2g3ZFQyaWMyQXc5Tm1HaTNZNE5KR3ZweTduUmxsTlR4UmYzdHdZdDRrNVctUmo1Vy1YOUMzTXpHaWhYSlN5ZzV2VDBaMEUyWlFVZDRQZHdmOU1kZEZHR0lKb3g?oc=5",
+          "summary": "",
+          "source": "Tagesspiegel",
+          "published": "2026-12-08T11:56:35+00:00"
+        },
+        {
+          "title": "Schwerer Unfall! Ingo Appelt muss alle Auftritte verschieben",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNakVWYWdmaVJ4Mzg0eXpFN0Q4RDlTM2pxQzROYzQ4OU9HUF9sYTA3N1E1QTZZTXNUSUY3bmdsOGZqSjR5OWlsSEVIZGhvQ3pmSjdRMnpiUWRZcmlNSVFuZGs0VGItT19LaU96SUN4X2VvSEd6eEQ2QWFLUnBWcjNjTFk5ekFVQms1dTJ6MWxHYVI0SHdwbGxXbkFyYmd0SmdEQWRoMkV3akpHYkJaX3JBZU40NA?oc=5",
+          "summary": "",
+          "source": "RTL.de",
+          "published": "2026-12-08T11:27:31+00:00"
+        },
+        {
+          "title": "Aus für 35-Stunden-Woche: Das sagen Mercedes-Beschäftigte in Bremen",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRXk4elREU3BiSHRwRlkwTlJXaXdZWUpFYnZ1d0R1Ulp2UENtRE1vU0dreU5LZzAzdG42UVJlNjA5WjFNczJ2Nmh1QW5lc2pWTVVlNDhOTXdoOFlqOC1aOGlVQlZVVEtfMF8tZF9NODdodDVlRjljVGFzT2VjVEVWMFZ3eFZOMEF4bllFWnZLUjdlZUVHTW1Zb0NTYzh0aGlZ?oc=5",
+          "summary": "",
+          "source": "buten un binnen",
+          "published": "2026-12-08T11:24:12+00:00"
+        },
+        {
+          "title": "Neue PlayStation-Hardware kommt am 10. Dezember: Doch deutsche Spieler dürfen sie nicht kaufen",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSlBzVVVVYnEzek1nWTRiZG1YNkY4MXVPb05QVGpGN1REMGZHTTVMb0wwNzU3RDV6ejhsNTVMNmN4N29IaEtHQndKUWpsUTZMRGlzXzJEZGFneEVYZGNyZG1jUC1aTXlDWWl0RkJkR00tOXkxeWtBQ0hBeDJyeFlGNmpGZFQyazRGYzB3VTAzMS1hbHFJanpyYnhPeVdjd1RyRG5XZ29GNENlV1dBRXZYcnR5T3NsdFU?oc=5",
+          "summary": "",
+          "source": "Netzwelt",
+          "published": "2026-12-08T11:15:00+00:00"
+        },
+        {
+          "title": "Newcastle-Krankheit: Tote Tauben mit Virus in Mannheim entdeckt",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXo3bG5xV3dzSVlEc3lFdUxpUGJCbXA2c3NoU0FXdi1FTUpIRjBQSEpuSktyaTU1czAzZy14VDdlTUNaemhGZEZVQjVBNEdONlpmalcyRzZKeW9jZjFvUUV4WlYxNVYtTlVtazBOX0ZmdUJYa0Q0cm1JTmpqb0dYVjIzRFMteWdSXzFGTDI2eEFKQS1KRlRqTFBQaw?oc=5",
+          "summary": "",
+          "source": "DIE ZEIT",
+          "published": "2026-12-08T11:14:08+00:00"
+        },
+        {
+          "title": "Die Befürchtungen von BVB-Trainer Niko Kovac bewahrheiten sich",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQUVXUUZBb01aNmlmeGNGYjJSNEFfODdXdW1ORldfQ2pWdDZxclV2b0hSQVpBS0F5UkljNTJ4Z0lTbTVhd254RXZud1hfUnBtUXo4elppaFFSLWVULVd0REItQnJDMTF6RUJCYlBaRkxGbDZqTU5FVEtsb3FhbjJGRXFGNnRqT2JDR2tBOWVPM0p6TFY4aThmbk5vMTlPVWVrYnlJZnJoa3piVTR5MEVCckpESmVrNi1yOVE?oc=5",
+          "summary": "",
+          "source": "SPORT1",
+          "published": "2026-12-08T11:08:00+00:00"
+        },
+        {
+          "title": "Nach Premiere am Samstagabend im ZDF Mehrheit gegen weiteres „Wetten dass..?“ mit Kaulitz-Brüdern",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlFpTGZNRkluLWtRd0hISV9ydm04eVZtOFdjR3h0R01NM3lKQ0pZb3Raak51amlTbGRRUXFDQS1KV0hSdlNGc2oyWGlNRHFHcFpMS0locDJWN0VPQTFlM3VQMFI4TFpHc2N4WjQxSHBpY3VzN2Y0aXZPNUlkYzZxOGdnaEVhMDd3ZDI1T0NacEJQNjl0eUFIY3psTlNQTExCd3o3T2M5enVaQ0NYb2s2ZkpBMjIzVWRFV0N3eFFQR1U?oc=5",
+          "summary": "",
+          "source": "Tagesspiegel",
+          "published": "2026-12-08T11:03:49+00:00"
+        },
+        {
+          "title": "Historische Wahl in Sachsen-Anhalt: Eva von Angern kandidiert für Linke auch im zweiten Wahlgang",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcnNIWjF5TkpmS0Q3cExSNm1hLU80M0o2MXF1SHdUdXpJMk1iYmdjaV9GLXQ4Wk5wQzQ5OEwxOFRKblprSV82X3B1dmtUSHF2SkdoLUtCS1ZDU0U2UHF0NE9sRzdEZV9CNnRkV3Q1RVM2ZXJscWN3NTZ2Zk5jT24wYXg0X2dmT2tCX2dZaXZlX0MzcVM4X1lVZzY4SzdjV2lBLWRUb2JMX3hodFhCczl2bUlNZWREUkNVU1ZjcWdzWUtETml5V3k2a1c4WQ?oc=5",
+          "summary": "",
+          "source": "RP Online",
+          "published": "2026-12-08T10:46:10+00:00"
+        },
+        {
+          "title": "Oberleitung reißt mit lautem Knall – Züge rollen wieder durch den Hauptbahnhof",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQnRaZ0JSN0kwSjBhWGkwYVR2RkxWM2ZsYmpheW15T0ZTUWRfeTMzcHRZY0oyM29aMldHT011VE5BUmZRMWRXZnZvWHFOcTJnT0tHWGtlMmlwM1JuYnl0SEl5ano4b1lSSXFRMDhkcXZ2dGp0ajVINXZjX1c1RFpXQmhGWnNQNzd0Nm1FZmt0NlRTZl81eDBRY2tnbUxsZ3J2SnR3M1ZYTVJDb3VHVGo1RjBZdFFzcXJhalJjMmFHN1JqYkt6Zk9nM09oc3lsdnNKaVNPaFlKNjRSNTQ3MGZsUFdwdw?oc=5",
+          "summary": "",
+          "source": "Hamburger Abendblatt",
+          "published": "2026-12-08T10:44:00+00:00"
+        },
+        {
+          "title": "Gefrierender Regen Deutscher Wetterdienst warnt vor Glatteis in weiten Teilen Deutschlands",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOWMzWlA2ekR2WmlQcjVndWZWVmVoRFhQem5zUTNvanE2QUxaNHNwOFVfdk5ER0tnUFIxLUtWUjJQc05KTHowd1pNN19UWm4tV0NNTnVlelRmMGc5U0ctcmhxWXEzZFJ3SXB2UmNQdUpOekRZdVlFRDBYMmt1YWxCQmFrcDV1NEtBdy01bU1xcTBjSC0wcGFUV24tWU84ejZzVVZwQWZVRC1xbU5aZzdOeDZyd004R09mS3RuVm56VHp0SEI4STU1VTB3LS1fVjFObjJ6N3NsOHdpSUFGSWlodVZNR2RZY0dZSXNMaXYzUQ?oc=5",
+          "summary": "",
+          "source": "Tagesspiegel",
+          "published": "2026-12-08T10:25:24+00:00"
+        },
+        {
+          "title": "Vorhofflimmern: mit Bewegung im Rhythmus bleiben",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVnU4SzdJb3VkRXd5M3BuaVI2LWJpLUxGQ3lKOHJTc2xuSHVtbXozSUN0S0M1WG1heE9DSE8wbXJnT096NmMwaHJxeHlOTDhYV29GWUQ4a09JbzVRZ25keHE3WkNrS3Nfdl9DTTJOS3FJcGJveHladU0zMUxDUWd3TEVLd1Y3YURjUElCNDA2dmo2SEhVMUJJZUJoa3NPSWJ5THJ4VVZwY3VKZUY2em0tWHpST05RQV9Hay1Jekl1eDY0blQ0XzF4WEUwakZfdFdkWXdWWi1KZGZRd3pLam1yS3F2ZEZTTjA?oc=5",
+          "summary": "",
+          "source": "SpringerMedizin.de",
+          "published": "2026-12-08T10:11:38+00:00"
+        },
+        {
+          "title": "Verdacht auf NS-Symbole: Polizei durchsucht Haus rechter Burschenschaft in Bonn",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdm94dVdmMnM5bjRPY2RQVDJaT3JaSlZVTExqWnB0Sm9DSXl6R19WYUpOdHluM0g2TkZEb1pzR080MHpyNXluY2lnMzd5VllTWEsxMEhpOHF1V24tOFkwS21MWXhPMzF2cVJtUUtnZTBaRklJd0M5eGJqOElsTUNPTGlCellJVm01ZlIxQnV4aE0zWUk4OWJTQi1jM1lUc1NuZS1NZmVKa1VYV05wd1NHMlpOY1l2X1dmU1prcnFZNEgtb3djMW51Zy1Wb1VEZF9VT2dDQnVCSXk2WmM?oc=5",
+          "summary": "",
+          "source": "T-Online",
+          "published": "2026-12-08T09:55:31+00:00"
+        },
+        {
+          "title": "Audi in den USA: VW-Betriebsratschefin signalisiert Zustimmung zu Werk in Georgia",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVEduZEpUSjNCR0Z3SmdybXRjMVZWaGJoS3FpcjB0ODIzWkI4QlR5T2Znd3hQXzEzSGVtTWNsLXg0UmtzeGtXWkNpQzk3ZjgxZlpBSFJmMnVMU1BUNFM3S1FjaFpIbGFMa24zUDFaWEs2QUtmRkQ1Q09XVkoxUzRSZjg2dWJNV3JncktrYlJHaEgwWHZNbDRZd19zdGFpZE1Zd2d0d3g0SVhtS2tzdWtfYmJBTVZiMER5ZU5vZVA3d1NjZnE0eHgxb1N6eDRsVHh6VS00TEFqVDZiQ2w1b1NNV2lPcVhLQ2U2TEIxNVc4TUdMRkFJSnR6NA?oc=5",
+          "summary": "",
+          "source": "Spiegel",
+          "published": "2026-12-08T09:51:00+00:00"
+        },
+        {
+          "title": "Vitamin D im Winter: Was niedrige Blutwerte wirklich bedeuten",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3lva2xBZjJVZ0hFSGZPcjdIejEwTm5fV3BNYVZueElwdXVrX3JpY0NzTi1mY2lib193aUo3aWVlSU5jaWpneEF5Q09FNDFNUHNPTXExcGJncmZ6TEV3empzdUZwRU1za2JMdjltWmxCc1g5M0tlUWtTZlhWWktSUDRxV1JMbzVBT3FoN0tZbWd0THdtZzk1VVExZXg?oc=5",
+          "summary": "",
+          "source": "aponet.de",
+          "published": "2026-12-08T09:40:00+00:00"
+        },
+        {
+          "title": "Nasa präsentiert erste Bilder von neuem „Nancy Grace Roman“-Teleskop",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajM2aXdvdGcyMFNtbjhwU1VBR0EzSzdzVUFRMm80eDEtYTJRdDcxZnd2UXhablVJZ0ZyV2lzaXlBUGdseF9pOXpibGhGZ2JTdlJmZ3dKOUtzeTA1d2gxbTZNRFVNTWRweThCNUxrSFFtTFRIYmdnRUFMemNLU29jbzR6YUxtRkljUzR2VXlBUzBYME5jY3ZUSVpuMXhmQXdzclFlUHF4V3J2aW1IMXpfTFFmRlQ1RHJNaERiSWtfTUN3V2Z1TGc?oc=5",
+          "summary": "",
+          "source": "STERN.de",
+          "published": "2026-12-08T09:32:00+00:00"
+        },
+        {
+          "title": "Kann regelmäßiges Lesen vor Demenz schützen?",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb1hpbHdpVGNpQkVvM01LSG9FUS1fWHhxOF96c0IxYS1PTllYYVpPVDVCNFhhbks2NVFkLW5XSUN1Unp6Sl9CM3JwWUU3R1JiNEpJNHRyRms1bUN0WXhaaDFwMmI2VEpTbUE0dDRKNEswRURJY195SmlnQ2Ffc1l0R01jVTdncF93b2c?oc=5",
+          "summary": "",
+          "source": "aponet.de",
+          "published": "2026-12-08T09:28:00+00:00"
+        },
+        {
+          "title": "Schwesig schickt zwei Staatssekretärinnen mit 53 und 55 Jahren in den einstweiligen Ruhestand",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOQzdPVUFLUlNwanpTdW12b2o2cFR2Vmo3MmNsaXhCbE1xVmpvTXJRbWozdXdJSVVfWVJNWTlmWHNvNl82N2dXWk81dm56X3VYamFmazNVdTRnYkRoVG5RUnhJSFVadXNYbi1BRlV4dU44d3VXYjdKLXprbHQ5c0dMLTAzY3BXOVRZMlRjYlQzRFVvY3pOX1AxNjZMWVluU3ljMWNuUGRSWDBaeG9uaGk0QTE5djRIYkt3eWpWVFFKMUhHMGF4NHVpUmdMTjdObjZYWjlZRUdKUTJfVW56LW9yUk1UVDZsa0N0RmhCZWs0ckNuRmlaWHMxZUhHQ2djc080b2d1TTU3QjU0bWhDWVRRRE9sVjdSSjRXc3J6cVROTQ?oc=5",
+          "summary": "",
+          "source": "WELT",
+          "published": "2026-12-08T09:13:40+00:00"
+        },
+        {
+          "title": "Poller auf Kasseler Weihnachtsmarkt sorgen für Diskussionen",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNcWRDeUh4bzhRMEV4ME12U3Bnay1rLU1XYnQ5T2t1Zlo0N09zNW5HWklfZkxrUS13SFdqZFNzYml3bHRlUkhkSloxekNhN094ZHZVVGNFaFVXdTFWZ1lOUFNWel9HdzEwejg3TE0tWnZsenpaa2lJYW1xeGhJdllhT1h2MWlSNmpyNS14RHo0SXNIV3d6ZnJSWjZ3dzh3b2JHUHNnTmEyRV9KZTZtUTJHM1M1a1pGRXNIRkZ1QVdBOHcwVXBrSHkyRlI4M0ZiNXV1OWR1cDRsS2ZiNGZMMVlSajh4RkE1YnpSRE03TnRCbExOTU1UaGpTRFpSOHRPVGlJZVJ6cHMzNnVaVFN2TElEUEZDMWY1MUswdkNDb0h6ZGFHWG8?oc=5",
+          "summary": "",
+          "source": "hessenschau.de",
+          "published": "2026-12-08T09:00:07+00:00"
+        },
+        {
+          "title": "Homepage - Verlustverrechnungsbeschränkung für Aktien verfassungswidrig",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOU53dW1jemtPb21EUGR2bFlEdHlmTzUyYlNCVkNYSmV2RGdHNXJlV0ZzdnF1eFVlZy1HVHk0eWotQmw1djl1cEt5SXplNE1teVQzOXVVVVI2ZzdRa2hjR0lYZWtTck9xd3QzbGYxWjFQTTFFX1RvMzRQZGYzLWxBM19KdHVncHNlakh5UXRNb016SXB1SU1N?oc=5",
+          "summary": "",
+          "source": "Bundesverfassungsgericht",
+          "published": "2026-12-08T08:48:23+00:00"
+        },
+        {
+          "title": "Hetzner Inference API: Open-Weight-KI-Modelle aus europäischen Rechenzentren",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWGVQN1NmVXFxcElCZXBjWWhhRUxDbXhUWjUwYVZfeGo1Z0JheWpBd2RwMkMwUEpmd0lSRTBIVmFPUFhYRFVHV1VCZ2RROS1SQmJRVUNWcjMwcDl2aTR4SGVTWmc5QUZacG1CcjZIcmkzcUVoNlRKNktkTDNvZ2V5cUZYRUFkalpESFJQNHZPQmx6UzBublhUcGhoU2FaM1JNak1wQjJKR1JlSTg3QjAzd3VKdS11T09NYVJj?oc=5",
+          "summary": "",
+          "source": "Golem.de",
+          "published": "2026-12-08T08:47:01+00:00"
+        },
+        {
+          "title": "Xmas-Deals bei MediaMarkt: Günstiger LG OLED C6 ist dein Geschenk an dich selbst",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRHNoMk9jcU5NMUItMzJtZ0x5UEZFdEduU3NxOUNJWHlMR0xreW5hd2tjTjZhT2FtQTNocEdUdUNYLUhibHFvYWdoM1k3cVBDQU9xSTQ3OGEzaF9IQklsc0JuMmNoUm1aVTRTaGlVcll6YVNVcTVWTFpYMHRydWJ5UzQwVDNQRnVqbE81bGhFdmFZalVhQmI4ODE3cWJZSlN2NEdQVi14Qko2bGlyY2NsdQ?oc=5",
+          "summary": "",
+          "source": "HIFI.DE",
+          "published": "2026-12-08T08:36:00+00:00"
+        },
+        {
+          "title": "Lkw kippt auf Landstraße um ➤ Hessen am Morgen: Die Nachrichten im Ticker vom 08.12.2026",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMHR2cHNyNTJSSEowNXAza3VTOC1OMTZWQlB6cGJJY2RhanhaS3Q5STN0WE0wUEJFQUlkdkxvVWZJa1F3LTNfY3Q3NXkycFZtNnBJSkMyQ0pzTXJLSTA4SXQxeWlsTkdfaTgyVFlpTnVabllXdTd6RFprZFhHdnBiQjFCWFREQzM2b2FyWE9xbmQ5bVctUFZNdTRJck8zazlXMHpwbW83YzJUYkExOWgtLW83X2piQlV6dDI4VHdoNTFMT1FmeGd1SUlSdW9oN1FMOFJVNmkyUklqY3NYMnBaWVBNXy1rTWRyR2pFS2dzaGZLWHJmRVBJRA?oc=5",
+          "summary": "",
+          "source": "hessenschau.de",
+          "published": "2026-12-08T08:30:09+00:00"
+        },
+        {
+          "title": "Überwachung rund um die Uhr: Hauptverdächtiger im Fall Maddie zeltet in Köln",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjNyY3hGZXhyU1JHYzFfT2JxeHZPaXF2OG1IcV9XS1NRMmVYRURLUUtxcmtaMW9OMUJMZjdkUDFxQk9zdF9jTWxDM0lFT1Zlc0c3VGNwOVJnVm85cERUR2pCUnFmT1BKOFR1UkRYdTloZF9uWjRpaktXM2Y5MXZ4NWllaklsM0VBemN6Z1Y4OGRQcmY0NV81cURkMGdrWUh3VGJhbEpmZXR1OFdvVXZnSQ?oc=5",
+          "summary": "",
+          "source": "Kölner Stadt-Anzeiger",
+          "published": "2026-12-08T08:18:54+00:00"
+        },
+        {
+          "title": "Hannover 96: Was Leo Weinkauf mit Jens Lehmann gemeinsam hat – aber nicht mit Olli Kahn",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMG4zcnZCc0NYdmxDTU56ei1lSG1hVWI5T2VJME50Zy1naENGUzVab0ZFVXdJMGozRmx5MnRrZ2thbTAxcThyaTY0bUYzQzA1SVFsOHRRaVNUTTNfOEFLbllKYU94UXp6VzREZlVqXzMxc3NvTmhXb1JZWlBUa3pPS2picF9SeXUxMG11NkNvY1NjZEFKQndOZkZYTHFkUkcwb0pjMzRsVGFFZ3ZsMDhsbUNUWUtWV3lNdHctbk9JR2VSY2RaUU9kazdFZ3dKd1pHZ2Rmb0pZUzF3NUNrN3NheTBZWWk4MVQxRk5zdQ?oc=5",
+          "summary": "",
+          "source": "Spiegel",
+          "published": "2026-12-08T07:52:00+00:00"
+        },
+        {
+          "title": "A1 Richtung Lübeck nach Unfall voll gesperrt - zwei Menschen verletzt",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNDc3OXdYSUFQRHF6RWZsWWpzZVF6a2VyTS12UEFFdmhCTHFscEMwdEN6NG5weWVmTFMwclJ3V2NRWU1xTG1CQmNMT1E2TGt2M3A3clM3TkhhTkFMaUJudGJ4U0luQW1DajhPYjVlOVU5T2Z1ZHVTV09DODJNNmozWENYandoNFUyNDhpUzVNR2tVY1pDVTVYYnFJT3RyZzRGN2JnTC10Rm1WSzdjT0tROUpXYUJIR1dFcE1xUDhtb2wxeGZKTEZYVG1odG5QWjAxR05uUHc1VnZ6RmFGaHdqdUZ0d0UyTkd1SDVIdzZHVklwTVJlTjg1Zlo3LWhHdw?oc=5",
+          "summary": "",
+          "source": "NDR.de",
+          "published": "2026-12-08T07:36:00+00:00"
+        },
+        {
+          "title": "Polizei beginnt mit Zwangsräumung: 91-jährigen Kölnerin muss aus Wohnung raus",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HcWlJb3JMUlozT1poR0V4OXo2UWRhaHlPZUlzNmxkOWZVSGJxcDVYT3JObkVpbS1RVmdJMWFROU0zbFZPeWFud1JsTDFZVUdfbGNrdWlqZDRsR0wzTVFNZjBUTzgzWXBuM0NUbmNPMmp6dHNHSEhuNGEwMA?oc=5",
+          "summary": "",
+          "source": "WDR",
+          "published": "2026-12-08T06:26:09+00:00"
+        },
+        {
+          "title": "Hünfeld: Brand in Mehrfamilienhaus - Menschen per Drehleiter gerettet",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPejIwVDBldE5qRmlVNmxLWXljN212UG8yZVdEbW9RejB0UXRRVndWSWtyRXh3YUNodzNoSHUxak1BXzlWMXV3X2ItT3N4Z21zbGVfRHVlVVY2enNubWk3cGFrcUUxYkhka1VFNklmdUpWQjJxbmR3WTNkX2VLYnAxU2VMVjNVUVJueUVUVVRHUWhEUURUT0llSGEydDVsUGxp?oc=5",
+          "summary": "",
+          "source": "Osthessen|News",
+          "published": "2026-12-08T05:43:09+00:00"
+        },
+        {
+          "title": "Neue Bundeswehrstruktur – Türchen 9 im Adventskalender",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LTGVoU2xXSWJUSFJhQkoyMEVvbkxJRnhCZ2g2ZEZOTmdGMTdGSHlGTERzLXBwS0RKaHNoaks3djd3Nmh0b08tNEYxZ0ZaeXlYNjYyNjlrVDNOTzMxdEdiWXFTM19oYVZock00Y3g2c1VpZnN1VDVr?oc=5",
+          "summary": "",
+          "source": "CPM Defence Network",
+          "published": "2026-12-08T05:23:11+00:00"
+        },
+        {
+          "title": "Wieder Unfälle nach Glätte in Sachsen",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUmQ3N05WcXNtT0VqcXdCMlh6Y25wNVYwdTdHVFlKeDdqX3lLTGtXd2ppNXdOSkVuRUl2WGxHazduNEZMM18wVmw0a2dfa1RWTUwtdTlubFVyT2FsTXVJaEI3V2JzdUF0dEZLVWZMWGJLUUFmeDdOVURyal9BbmpvcnVRZVZNZC16aElNdlZURmNoMFJ3em5iMUZiOHlOa3Nkd1pwcTJwWUxMZ1RSUFFGaDJ5UF9vWlVfeFJRVU5DX3NLOTlHalp3Szd1alJicWJRX2lKekdtU1dibkU?oc=5",
+          "summary": "",
+          "source": "MDR.de",
+          "published": "2026-12-08T05:03:00+00:00"
+        },
+        {
+          "title": "Wahl in Magdeburg im Liveticker: +++ 16:08 Warum keine Frauen im Kabinett? Siegmund nennt Gründe +++",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3lvNVhacF91d0dQcmt2bGJQbHJUSWtFaThqZHVJTzd6V2ozT1pNUEI1U0hTVlVxeV96YVFabW1vLXI0emRPT3lmTFB3MUxfWWhFeGgweHVpN3Z3dVFudXNhWE1jclpqS2VIT2dNMmx4czRDRlVRQ3NoRGZKZlpCU1N3NUJETUlXdldnT2VTckVXMEZ5R1lkVE9sYnJhd3Z6UFl4Q2lR?oc=5",
+          "summary": "",
+          "source": "n-tv.de",
+          "published": "2026-12-08T04:30:00+00:00"
+        },
+        {
+          "title": "Kleiner Ort in Oberbayern unter Schock: Beliebter Feuerwehrler Franz (†50) stirbt bei Einsatz",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZHN0WVhINkpIdWd4MGdCZWdqS3hHcTBlOXljVF9iY000eUxYN1RPT2dRTVpQajN3WHJTOUoybG1NY0NSNUwwNXFIMjNpanAyTUFrd2Nxbl8zUzdfNVJ6SjJNMWw5dDNHTFc5bi1kaVlfU0d6R0tTVUpqNTl1UUVvc2V0QlNLTzVZcERHX2R0SHBNSHFzVVVUMW50enRNajdySFFOaXBab2xzdjc1MkdQN3pWb0ktYVNnUkJMejNEazlnZ3RtZWNZUmI2UXQ?oc=5",
+          "summary": "",
+          "source": "Rosenheim24",
+          "published": "2026-12-08T04:19:00+00:00"
+        },
+        {
+          "title": "Großbritannien verbietet soziale Medien für unter 16-Jährige",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd1h1bE9yS3BfSFFDVUlCak9ZRmtMaE9LQ1pxUXBKNHAwQl9ZeWNIOUV6WTJ0SWhCdnNZc3drWGRYLVlrcEx3ZlRKNFRIak1oVnBVUUxvSHZUbjQ0LXF2R2hCUTJVc01jeUdZY3Vham9yekE4ZFRaWWxFX002MFZpTUlfTXA4YlRkLWNCTXpQVjk1SkQ1Nm4wMVo5YkxzbnNXNTBobHp4VlkyVnZmUUFTS0FNLV8tLTRsMUxnRmpSdTk4OFFYOWZDbjlkR1d6Mm8?oc=5",
+          "summary": "",
+          "source": "Spiegel",
+          "published": "2026-12-08T04:03:00+00:00"
+        },
+        {
+          "title": "Hamburger Häftling flieht beim Einkauf – dann kehrt er freiwillig ins Gefängnis zurück",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQajhlWVlfVHJDbVo4ak9fR3JZWGZwbWtkR0xwU0RXTTQtWUt1ZWRyR1BEZ2lkMmNpWHhDUTl6OVVXYllSN3IxS3cxVUt4ZWtEMkN0MnZFSGhGWUtiak4zMmdaVFYzd0RiUjloTHlqMjE3LXlWWlVNcE9jLXRiR1dqSmVGcjhxelJDTDVRVzM3Z3RVM29BazAtQUlkdzFyblk5WG1JU0x3SW8xSTV5MVJyNE1MMnZ3a0R3QWNOdklSdExXbS1ZVnlVdWJoVnJYMHU2?oc=5",
+          "summary": "",
+          "source": "t-online – Hamburg",
+          "published": "2026-12-08T04:02:51+00:00"
+        },
+        {
+          "title": "Zusatzbeitrag sinkt 2027: Diese Krankenkassen werden günstiger",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMDNLUmFFN0RRMVEyZ1JieFNpTjNjYVJEYWRkdmxzTDJPUjMyUjFHbnhkTDFpaHBza3hzLVQ3cFM5dENRakp0NXU2WWRTYlJ6d0pVMTMxWW5JQUlZajB4cjhsRWxtRDV6SFBJeWtic3ZfRVUtaEx2Y0pyaDRmLUdrNVBydkxHc1dWdEVsb0NKTDRjb0NBMXdiOTlkS08wczA4T0xkOEhVdnRCX2M0Wm9YMlp0WTc4OWlDU0tIX3MxY3RyMkF0a0poalgyVm9fRTR4TzJoVFdIRF9jTmdoQ0d5eDFtb2NadTNHNFRQcmpB?oc=5",
+          "summary": "",
+          "source": "T-Online",
+          "published": "2026-12-08T01:45:00+00:00"
         },
         {
           "title": "Neuneinhalb Jahre Haft für Pädokriminellen im \"White Tiger\"-Prozess",
@@ -49,81 +308,32 @@
           "published": "2026-12-08T00:53:50+00:00"
         },
         {
-          "title": "Dresden: Wer ist die Gangsterin mit den Glubschaugen?",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNWg3dEV5UGhPOUtMNEdwcHBPMUx1YUxsczhoWE8yc1FRbksydjBlUmJJZ3E4TDBaM1NBdmd0c1MxajBBWnhvWWxxSmdjdmoyZ29rekFWUFk1QTJzOFBZeU1vNWU2SVBrbkN6dnp5bjFxaEUyLTh6cXJkbXNpaHNMX1pwWG91YjRGTHVwYU9RS00zeERiWV95U2dGQ2JIa0g3TFpwcHE5cEQ5QTBtQURoNjYyYjNQWW01WXI0S0oyMTRyV2lxVWp4UmpkYw?oc=5",
+          "title": "Prinz Harry: Hoffen auf Versöhnung in weniger als zehn Jahren",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FaZTAzNUF0bTZFaWQ0dkFDV2xVQjYxdXNkRTZlVk0xNHRBcWlrbW45MlU1R0lRQ2hIYnlGa0otWFJxU2djbHA2NmJVbmFDbHZ4c0JaVHJTSFdoYlhpakRBcXZhSUw3d3dSc21LQWZSQnRTVHFzM0dkOWE3QXdMaDlsRXM0Z042Y0QwaUFWSXdMQzBSSTBoNWwzbUxycTVUb081ZWFSeEk?oc=5",
           "summary": "",
-          "source": "BILD",
-          "published": "2026-12-07T22:05:23+00:00"
+          "source": "WEB.DE",
+          "published": "2026-12-07T22:46:44+00:00"
         },
         {
-          "title": "Fusion vorerst gescheitert: Kurse von Tesla und SpaceX fallen",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS3ItdmlaRGE5eVQyQXNvZWZGaTFobzFJbGhfbnd1UkNFUG5TUGN5U19CVExoV29FY1I0eFZpc2JCdHVjZUZlZ3JTdHI3aWpNQzJVS1B2bnJFbUhNdUpSNE50b3JRMTc2cGJFUWh5MHVqR0k4aXNlMnlncC13enRNRnlGVzNWYm90MFNXMXBDYU15aEVBWmRrRmxpVGxKTUxGX0FpZllvM241NHdNVlJwYlowS3pvRUlrdV83Z2hoeDZiWnVvYU1LNkgxMA?oc=5",
+          "title": "Fahrplanwechsel im RMV: Mehr Züge, neue Linien RE40 und RE19 – das ändert sich für Frankfurt",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa25ZTDJGY3V6Q1RCVFJtRnprVENwWXg5X3pnX2Y1LXZxM1lLenpIbXNTMXB2WlFJQTVVaFFjRk12YkFycmlYek52OWFmNXJtMGRnbkJOejdSUXFFOWZhWS11WTB1dFBac01heGpHci1HNUd3UHdsQ1pZR0o3Y0xSM2IyY1pBYm9lYXNxVWE3RDN5ZnY2dEMydzh6U1hUdw?oc=5",
           "summary": "",
-          "source": "FAZ",
-          "published": "2026-12-07T21:55:46+00:00"
+          "source": "fnp.de",
+          "published": "2026-12-07T19:00:00+00:00"
         },
         {
-          "title": "„Fühle mich zerbrochen!“ Cindy Crawford trauert um Sohn",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDFVV0l4Um04bVFhVHVNbzYwTUxHcm1JVFEyT0xTeFJSM2hxZnBTUjZqbFVHSmdXeFVqcGVqcGZON2lDOTJRRC1SOW1EWm9ERUxiSEZINjhDS0ptSTdYQmhQclpUUVdJY3NRUXVRY2k1Y2IyU1Q2R3Jkbk9JTmh4WDZNNzRLQnd1WmZZZ01Sb3NRaFlWQWxRUFVNeEFzbHRhVTl4ck1Qc0ZLMWRTRk9jRlczamJWVkxFeVBEUVZzcEZvUmxmWTVrajFaV2wyNV9VYVln?oc=5",
-          "summary": "",
-          "source": "BILD",
-          "published": "2026-12-07T21:32:32+00:00"
-        },
-        {
-          "title": "Spanierin So Delgado wirft 22 Tore und bricht Rekord",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanRJMk83TUhyQm5wMXJtZTY2cjhYZkVjaE9iU2JCQnRGSWhySi1laDBxdVJvUVBOYkdvZlgyOGljbjlBX1djWUxMaXJlcWdWVHVwNTFkaHB1R25EbkZGLXF6dHlrN2gxWE9KQUktdWFRZkFnLXUtWHVLc2pzNUJGQks1VG5lcTZZdnM1Rnl5R1NHVkFRLXhZTlFrN2E2cHJORGYtRk51Y0d4dms2My1OVWFsV1g?oc=5",
-          "summary": "",
-          "source": "sportschau.de",
-          "published": "2026-12-07T21:13:37+00:00"
-        },
-        {
-          "title": "Traum von \"lateinischem Bogen\": Le Pens Nichte will deutsch-französische Freundschaft ersetzen",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTDU2aXlNYmRFV0dxb0RpVUlUUnlYNVYtNzZFUGNPRF9BeEdMMzVTZHozZGtPSjJxYTg5YVBOaC1VZDZCWlAtdTAzdWhDdnJmUlFqMV9oT2VURU9BcS1paGprdzhzc1FrVVBqMkZpa09jVWZydmlqaS1QRWJEMkczZHlnbkJOSGdaV3NRb1laMlBEQUFrOGxRY2hXX3NXYWdpcXVIRjRHZW5xQmc?oc=5",
-          "summary": "",
-          "source": "n-tv.de",
-          "published": "2026-12-07T21:07:42+00:00"
-        },
-        {
-          "title": "Vivo X300 Ultra gewinnt mit 35-mm-Hauptkamera, starkem Ultraweitwinkel und 85-mm-Tele",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRENCeUFyR3BBMHpZUXBpR2NmLWVSNVdvdGphU0JUQ25JdnlCQ3BpeEhMN1BIdW90d0FSaDM4RW1IV1M1dEVmUTYzQzlDY05pb3ZSQ3ZmWWNkR25jbldYRTBpTnI5emozc0I5Rkk1MzBGUmJaWmkwR0lSOUJQNHk1U2Fyd3pOa2xEZFp6NUhVTXB1dk04V00wM3FYbk9Ddk9jVGFfQ0t1aTE4Umx4dFZNMVBySUJJZGM?oc=5",
-          "summary": "",
-          "source": "it boltwise",
-          "published": "2026-12-07T20:42:53+00:00"
-        },
-        {
-          "title": "Michael Jacksons „Thriller“-Jacke für 13,3 Millionen Dollar versteigert",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQk5mRFJFWml6X2Jmd3Z4bGlpV2lpaHBoQmxoTmRUMkhZd18teDJnNHBKYU9fdktqMURHUDU1R2tlc2tQSHdNbk9KcVdURlBNTWdjV3JQMGZBSDlXcVNvRGloRndnMVR3d2NrN01TU29sYU5uZ3FKMnRvQ2xtRW1xbmZtY3RFMUdDZzJXMGtfeWItRWNUVVMxLXUzcFdMVTZqVXZvcjNERS1IeWktTy1OeDNzbFNHRDNsT0U0MXV1VXc1MWktWXdVNGRtRjZKMTZ6alQzMFYtVkxoWjhW?oc=5",
-          "summary": "",
-          "source": "BILD",
-          "published": "2026-12-07T20:02:58+00:00"
-        },
-        {
-          "title": "„Es ist ein Witz“: Wackelt jetzt die Rentenreform?",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVTZoLUozYUpwQnk0M1k4QnBvb1ZicmdPckp3SW1HRDFWdTZ2ODRyTU9xN0NIckJ1M1ZCR1EzRWRyVzBoc0pnX0h6SkN2NGFra2d4VjZGS2tTbnh3S09vME5LUzBMZVZVNUo0czJBUkpqcklvUDVjbmh4ZnRYQjVOX2RyaUE2R1ZtTkFGMnZYM1N4NEZFOFhCejdaS3A?oc=5",
-          "summary": "",
-          "source": "Tagesspiegel",
-          "published": "2026-12-07T19:34:12+00:00"
-        },
-        {
-          "title": "Schalke: Muslic spricht Transfer-Klartext – Mulder geht es „um die Qualität“",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYWZyNmhvM29CWS13SmUtd1pWZU1OMVY2MGpXYTMyaS04bnZFazJYQ1F4TWpXR3MyS05EOEJBYXVEWVhUWnJBbHNDZ08tV3ozNnp0cm90emFHX2wwYmh2MlQybDllMzFuS2lMVFpBQUVlSW5MMXg1eUJCRXZSN2RIaVhHQmVkemQwUXBHa3VxUnVGS2VxLVI3OU5XRURTOUdwV2xBNE9jdWFpenJ3TGFuM0I1eUdUbFRyWFFlb0Nzb0lKQllxRzJCYmFGTVFldw?oc=5",
-          "summary": "",
-          "source": "WAZ",
-          "published": "2026-12-07T19:30:00+00:00"
-        },
-        {
-          "title": "Nach \"Wetten, dass..?\"-Rasur: Fans verwundert – Bill Kaulitz überrascht mit Augenbrauen",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWVSa2d0d2tnRlBhaEh0dlBwVjZkRk8wN3VwS2wya1ZiYnlYQl8tU2JZcnVERGRLRnBaQXY3T3hHcnRCeVFPWkZaUjctdzE0M05yaWM5WFFQYmtqVElCckFfRkVoY1Y4M3RuaGgxdHRsb0NJOW0wWmdEY1lscE5VLWRWT3NEblVhMXFqeEcyQWhJUk1wbTRIaVRIUlhUYVktZzNMdjZDVk1pWmpOWEY0Z00walE5cms?oc=5",
+          "title": "Phantombild mit Riesenaugen: Polizei in Sachsen löst Lacher im Internet aus",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb044ZGpIYl9jZkwzdEtpaEJVblVKekMzT2dzR2FSS2VqSUNHMzVKWWl2bTd0WDl6Tjl1dWlpVEx0Y3RkZ28yeW1qeURaMzl1bWNtNGJUNmFYYnNmZU5PRkx6VUF5UXBfMXpzOG04OElFbEtTallxNWxHX2dSek02eXpEV2tncWxqRS13VFJUaE5OQW0zeEpYS2tOUTVWcDJWS015NXVWYjgzSDhHakNhMDRaaExERjJ6R2d3dEdfdFZ1UDhhbnlTTDFpU0ZCZUQ2RDdXUWtIc2pnOFF0bEE?oc=5",
           "summary": "",
           "source": "T-Online",
-          "published": "2026-12-07T19:23:00+00:00"
+          "published": "2026-12-07T18:48:14+00:00"
         },
         {
-          "title": "Bettina Wulff: Nächstes Liebes-Aus!",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnlNM00wdzN3R1dleUp5eFNKSWk0T0dzOWFsM3JHWUFyVUw2dG1XZ1BiY0VCWlVDWHFJTWVtTjhDSG5wUGFzUXFtME16MFhnTW5DTVlOWXFGT2JXeUs1ZFhlTllLZWdtOVpnb3N2eWJ6dEVmUFdoT2RXV1dSYktQa1dzR3UydU5OOHc2NEdxNWJzemZUeEFlbG9UVjNVc0VZVnNVb1FsUk01OTg5?oc=5",
+          "title": "Bayern kippt Parkgebühren-Limit: München denkt an 300 Euro für Anwohner!",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaFpUSjhSZlAwRmtvb0FYN3c2YUxqN3VFR2o4ZUNfQ21KVmVsbjdwZFlzSnRvbHBpdDVlS1dkVmpzSUJOOWZGMXhZcXVST2ZCaE9WbEN5QUdSQXRmTzJoNFBIVUhYQklhd3h0V1pQLWxXTDRoODQyeEhnZktuY0FLYTF1eHc0R0RfeXZab2lfR1BIdW9EQ0J0Q3NfSEVlQ05hR1FsWG10enZ2NnNSUUtPTDM2MkoxMEVJRHpEblpCaGpyOXNlZ0ZuX3NjbExpUQ?oc=5",
           "summary": "",
-          "source": "BILD",
-          "published": "2026-12-07T18:26:11+00:00"
+          "source": "Merkur",
+          "published": "2026-12-07T18:30:00+00:00"
         },
         {
           "title": "ARD-Umfrage: Leichte Verschiebung nach rechts",
@@ -133,116 +343,39 @@
           "published": "2026-12-07T18:17:28+00:00"
         },
         {
-          "title": "Drei Teenager tot: Gefährliche Trauer am Unfallort – Tempo-30-Schilder aufgestellt",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkJPRFBMRjd2M3M0NnlfOEJVVzdRc3g5b1ZtRkcxUERHMTRET3QzR2kzZmdiV01XSEs2VXl4MllveWJyZlpBQXM2RmRldUp4OGRNand2cEp6QlM2czFXYUV1UFk4dExxeVVyVjdSbFpmSGllTjRjcE5CMVRzNGZtYjBFbzluTm1HVGg3RTNiYUk?oc=5",
+          "title": "„Frauen sind keine kleinen Männer“: Oberbayerischer Chefarzt (40) warnt vor gefährlichen Diagnose-Fehlern",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQ2h5Zm1RaVowSE1UNkRGdTZ1bjlPZzVQYmlkb3VPSTNjdjRXVXFEN2x2S1pJRmNrMC1OZ1BOMEg5Y3FkSFl0S05lNi1VdG5PNDM4SURZdy1pTFVKb052ZlM3YnBPclRDYmlxTnlYWWdxME5vZ2FWZTBYSHhvSGpsOTYxYll4Y0RMZTc4NElfRmVaMmllbmxWSHc2TllvZVRjZjd2X1h2SjQ3YVBzUmFGZVdsd2dIdmJ2TVB4M2NJa21yNjhIbVlKUms1TExFVDhDN244OHZ1NldReVpINmxiQ3JUYlRDVlV4SEdZTkd6ei1CckNSQWJrdFRSc3I5dDNfMFRoNDRR?oc=5",
           "summary": "",
-          "source": "WA.de",
-          "published": "2026-12-07T18:15:00+00:00"
+          "source": "Merkur",
+          "published": "2026-12-07T18:13:52+00:00"
         },
         {
-          "title": "Gadi Eisenkot will offenbar rasch die Spitzen von Mossad und Schin Bet wechseln",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU0wtM3VUSmZXNFBFY0FkSE8xZ3IyVGc5WFVHNWpNUXhQYmZPWTR4bHhGTy0zOWRERTducnQ2UGc3eDZESDVhcEU0NjBOWDE1d2ZNLWdfZzNWRm5UVC1nbUlIU1hMQlJ1MkprVFRCcGZQNWFQTmFZOS15Z2FnNzlGQjZYbUpMU3V4ZTAwSjA2WkhZNl9mY0xYeWx1d28tOTJHYW1QRVVyODR6YlE1bGZLOWxLSzV2bXJNdHp4LUQ3T0liSDc3ekh4ZlhJWDI3dXI4Yk5QUTBuVVo5UWp2anlZQlNUdw?oc=5",
+          "title": "BGH bestä­tigt Mor­dur­teil gegen Stasi-Offi­zier. 52 Jahre nach der Tat",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVFdpQnU5T1dpS0dEeXpxUE8yUUtHRlNwQmJXX3BUc1FURFJRS2JXR3lFUGRhbkpjaWJqTDNtaWVROXdhNTBXWW5NZlpjaHRDOERra1dGZXdnaUZPN2ZMTDZfT0FRUEhXQmRNS1hXOTU5RlB6UnMzOWJ3dHVYWmFqdFY4OEpkM1JuNW4tR3ViU1NSVWphd0xvU0tma2RkdTBsYVpvZktvcDRCMjVJTG5lSXRNb0VpSkRsM19vZnJlZGlHMTg?oc=5",
           "summary": "",
-          "source": "Spiegel",
-          "published": "2026-12-07T17:59:00+00:00"
+          "source": "Legal Tribune Online",
+          "published": "2026-12-07T18:00:00+00:00"
         },
         {
-          "title": "\"Operation Kahlschlag\": Audi-Vorstand will bis zu 12.500 Stellen streichen",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeGRuNDNZU0NCZzdJYUE2NGdqSmN6R1E2b0RoZWJRQ3JuelBQVGtIbXkzbDRtQVBfTTZqVG1Zd2JQY0FnTDFGM2ZxTEpTTkRRS1M0WXh6SWVpQ2VveDMwa1V4SmprdG52RkFSTEE0dXV6TDllX3c5amJfS3BmTkl1S2pYNUJzcmQ4SEJiTDQ2bEE1Vm9FX291Sk5oN1ZmSld2dm42T2FkQUw3b28xOGV5UVN0cU8?oc=5",
+          "title": "Havelland: Kleingartenanlage in Falkensee zwangsgeräumt",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYUYtbE5KdnVCU00ySlBQR3FSbTBpdk95NHhEb2k1VmhEOHB6SUMybzRiU25ZSDVkWEEtN0VnckpSdEFJUzB6LUlkWUQ5bmVDVV9WaW93LTJNN1J3emtILU00RGc2M0NzVjNvTGdUSS1Pd053YnpSbGM3X3FRWXJhcmhBYlAwNG9vamkwYmJRRzVvYXc4Wno3NUtiUnNHX0lsdzBqQmpRQQ?oc=5",
           "summary": "",
-          "source": "Golem.de",
-          "published": "2026-12-07T17:54:01+00:00"
+          "source": "rbb24.de",
+          "published": "2026-12-07T17:41:42+00:00"
         },
         {
-          "title": "Äußerungen bei Konzert: Gericht erlässt einstweilige Verfügung gegen Bill Kaulitz",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMm1RLXBEcjRiNVR3Znl3R2VpWHp0R3dMRFl5TGk3MWlhVk5ydWkyWk93UGFmVl9oNFNhREdJN3FIdmNSNzl2cFRzSG5MX2pobGFYMDdnYkgwLWtIS3dHbUhadXZmWU9kRS1mdEI0NmpXNXVZZUthUUpKdW4tSVJlSVdNc0tzN2hVdWp2YjM3OG1lUVAzdjZ2QTBxUjhpS1VpSFZhTzk2VGhWVG5qZXdsa2lMOWJFTFpmNWdtcG1SVHdFT3FudV94LVA2WVBRZmdJN1E?oc=5",
+          "title": "Der \"Schatz von Walbrzych\": Wiedersehen für vertriebene Deutsche nach 77 Jahren dank eines Kellerfunds",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRDM3am1oMXNWbkZBQmZTM0xMVmlCV0lWemNvZHJJaHFGNHZnc2F4YnpILXlsZlpXTFJBaGNVS19RdUVJem1TMDNGRGk3ankzSkx6X2FNYl9hRE84d0s2emhQRTlHNy1DWC1iTzNOXzY0M05sRldVMWkxemNOcHhvY00tdDlOWnZTa1VuRUJhb0h0dFlTUGhXY0dXb2NTX2vSAZ8BQVVfeXFMT1VjWl9USmxnUFp3UEM1Yi1Lc1JGMjcxQTY3SWkzdUNGQnFyb1BWSkEyMUpyTl9YLWNFeElROHJHTlFhQ0JnYzJPZ1QyQy0tS2FRcmxHM3FYd0FPWUhyektYODFNV213Rzd1SndDbUdCX0ZVLWpjZlhsNFFEZjE2dXBXTHJxSzRBNy1yYkhlSWM5RVF1SUdlUFN1MTlKM1k0?oc=5",
           "summary": "",
-          "source": "Tagesspiegel",
-          "published": "2026-12-07T17:08:18+00:00"
+          "source": "DW.com",
+          "published": "2026-12-07T15:57:14+00:00"
         },
         {
-          "title": "Auto prallt gegen Baum – Zwei Zwölfjährige sterben",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMU8zXzVESU5xR0o3Q3lfc2JTSUFjckZJdnplaWdBNDlFeXppYmFVMnZqUjkzRWktWHcya1ZZYlVzZGU4Z0s5YmFmcjJGaDByY0R4dmxUSFBEeW9GVVVPNlMtSmxaVGxxOU9OOHNTS3cxSFVvUzJrbVo1VHRiRkE4a0JHT2ZaYVpka2gzdVNtQTBfM2tlOUxNSldzZm5CS0Rwa2Fhb3Q5RzYtQTYySHRmVmpVd3RTNXh1Uncwbm95RnhQa0R4b3ZGdWV3aUM0NC1fQ09JRnhJbjZFcG8?oc=5",
+          "title": "Mann vor Club in Frankfurter Innenstadt getötet - Festnahme",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmhlWVBpRmxyTFFLVTBxZ1dCUVh4OWhvUTRPbmpVWGJtR3l5T2NXdDN1czZ5RE9UdkhDWU13VXFtN0ZtWFAxaW5hRlNwU0JjTnUtMjIzRDBTZVJqaS1NTWxYd0tBRlhpdjMtRzBxTWJSYjM1a2QtVG5OaFA5LTE4QU1kZmYtRTg2Qk5KWHdab2xzV1R0ak44UE9KUUZ3V2Q4dV9kX09jazg0dWJxQmVYbC1wbTNGQnc5dlRKYW9WTFB3Zw?oc=5",
           "summary": "",
-          "source": "HNA",
-          "published": "2026-12-07T17:03:47+00:00"
-        },
-        {
-          "title": "Leitindex gibt nach – Nvidia-Skandal belastet Infineon",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTUhJVUZkbFU4MUxSMUZlSkstRU1LQ0laaGtnSXEyM21QLTd2bWxqdEZRSGxuX21WYS04ckQ3blc1dy1QbnJOZHYzNWZmS2U3NWsySERLMkVRYkI0TVJDVjNTSzJVLW1VdGpxdXJMNVk4ZDgyMFc3Q1A5ajFyOVpuMzVkOWV4Tjd3Vl81aHFmdVNzV0xoeVoya05Ra18wckVXMXp6Zm1xa3RsVlk2bllRVDJn?oc=5",
-          "summary": "",
-          "source": "Onvista",
-          "published": "2026-12-07T16:53:13+00:00"
-        },
-        {
-          "title": "Seniorin erfolglos in Karlsruhe: Eilantrag gescheitert – 91-jährige Kölnerin wird wohl zwangsgeräumt",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc3k0WFZGOVhqbllSd3ByQmxLUEhJQnQ3R3RCbXhxWV83Qmhrb1FPN3NiWE51aGdQQlJZUHdnVDI3anZDa2Y4cHItUDh5ZHlCY3p4XzNoVDROMmFFd2ZFXzBSV0FrcEplZWRIMHl6c2dGWV90STJlNng1N1k3OTNhTHZITElJeHpwRFpOdTBWcjB1bnNoMkVwSnFna29vLTJrV0NmTmJFY2V5a3NNZ3JUdjNjcWVBQzFQdXMxWTl1ZVRMdzNHc2hoWmQtRQ?oc=5",
-          "summary": "",
-          "source": "Kölner Stadt-Anzeiger",
-          "published": "2026-12-07T16:53:00+00:00"
-        },
-        {
-          "title": "Riesiges Trümmerfeld nach Horror-Crash in Bayern: Frau (†33) tot – zwei Schwerverletzte",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdmVHUmM4LVFyc0hrb2dWaXhPMkdwYzkwNzhBNTFkcXVBUDdPQlZXNXFWdjRiei0wQWx3TERyLUVhc0JoT0w3cU9Ub3R5OWU0QkRqZEwzMmlzMFhrOERFamJvX2Ezb0Uta2laVmZiWVp1eFBxWUJpNTY0N0J1WXRWTWYwV2ZyYVI3VkQ0RmVxSV90d1dmX1NVWXQwbVE3VGJIbjI5RFRJWmlzOEE2dnpaQnFaQTNJc3Y2NnZNVEV1MFRablJ0X1F0bEw5VFZHTjg?oc=5",
-          "summary": "",
-          "source": "Rosenheim24",
-          "published": "2026-12-07T16:10:00+00:00"
-        },
-        {
-          "title": "Hamburg-Horn: Fußgänger stirbt nach Unfall mit Linienbus - Polizei sucht Zeugen",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2RqVUFFRkdpU0lMTUo2RDhKZkkwcDlkN0Npcld1TzRCT0ltSkZrV3NDTk94YkpZb09YcDFHYTFnZElEYWNIRWQwZGstSG9KRlV4ZXVqczBZR1I1ajJGamlTS0l5YWZLN0tqVllfSGxtTkR1YThTR0lqVlJmQXJub0lodnd0Y2l6RGFYTG1kbGpJaGhORzBrYjJzNjJKQWhYLUVlUktJTjNFS0FGSmJrTUh1RQ?oc=5",
-          "summary": "",
-          "source": "NDR.de",
-          "published": "2026-12-07T16:06:00+00:00"
-        },
-        {
-          "title": "52 Jahre nach Mord! Stasi-Killer (83) muss ins Gefängnis",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOEd0VFgxT0s0WXFOQXNTQ3ZlbUFXOXBKSXdJczhETkpITzNsNEJlVURTSFpmSndhUmktQXJ2Ujd6RGp0MjctR0k2b3duZGV3UDlGaWtadTg2RUNDWHk2ZWtLbFozZ1RsZzY5YWpuNDRzS0JuOVQwU2d0VFR6aUZOSDBGMUdDemZMQktJbXZkSmwwaUg0SzljR2NaOXJ3MEMtWGhsQkxGYWR4NTdHVC13cWNIVUY5dW8?oc=5",
-          "summary": "",
-          "source": "BILD",
-          "published": "2026-12-07T16:00:00+00:00"
-        },
-        {
-          "title": "Reiche löst Chaos in Berlin aus: Diese Woche beginnt der große Showdown",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUzIyY0F1VV9CZGZaLUtTbTZJdUVvbW9JVV9RdUZ0Z0FVU2dXV0V0b3ZtcFk0ZE5KV1RIU0djR1BZU1FCYlBlRXp5LXFWNm5wRm5EbDlVQnlQUDdkNm9OUElIS0RzYVdPbmxCOC1GT1RHaGtYYWI1eXBXQUtfUE1xZnFfY05VOXZGRHJTUWZkdnVJWTdFeFFWNV9Wc1dvdlR6bkpRRUkxa0ZzNEtfMERiQnRjOTZVWU5iZWMydUJuUDBjLXhEdnVqMVR0UW14bm8?oc=5",
-          "summary": "",
-          "source": "T-Online",
-          "published": "2026-12-07T15:50:42+00:00"
-        },
-        {
-          "title": "China-Besuch: Johann Wadephul fordert in China mehr Druck auf Russland",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcU5VV1VNSzN4N1JJUGxlU0pmaGd6M0RxTjBtY2thTTBkdjU5SXBWSU1lZG9yeVZEV01kRkxnYzZBTHEtLTNZOEJZQnZreUxlN3lvMG92cXZYQ0NHRzh1UmVMVlc4THlBY3lla3RwY3NZMTNFaTZrdzJtUnRCSWg4QmdMNEdTbWotUUZmbTJQYjNpdw?oc=5",
-          "summary": "",
-          "source": "DIE ZEIT",
-          "published": "2026-12-07T15:46:24+00:00"
-        },
-        {
-          "title": "Nierensteine und Organschäden: Warum die zusätzliche Einnahme von Vitamin D riskant sein kann",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDhzTV9uVk5EcW9fVTE4UzNxUEtmczBVU2lyaFVLSmdFdHowVk9uQnFYd01LdTRhdWdsdW1SVGM3SVYwMjROTm1tdFkwbUZ4blJxZzh1QjF2ZGNhWHo2aERPZEl4Y2J5bUQyNHZIRnVMTUhXNGZ0Zml0ck5sNkhTdlc1RDU1Ym5BV0FCVlRGQkpBcXJjNHM1VjluaHVWOUQyQ2xlQXRBVXRIYzFVMDVtbGFXdTZvU3hhbTJz?oc=5",
-          "summary": "",
-          "source": "Joyn",
-          "published": "2026-12-07T15:44:52+00:00"
-        },
-        {
-          "title": "Immobilien: Zu diesen Einschnitten sind junge Menschen beim Hauskauf bereit",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS2NHb3Y4bVgwX0dWQjBYZzVhT3hhRjFGVnhiMzJoVGZCWk5KWE1fdUFIdEdMTk12RVNBTm1GUHdQNnlKLWdVLUg5bzNaamFfVi1jc3ctcllENFNoRndhUmhQakFseVcwMHdFd0RIbGNMOThtTmRhM3ZWV0E4SG5vbm45dURFQWxORUNvMmlCOG9Hajd4NXBnT3E0TVJjeEUzbk5GZWMtV3hLVmxpaXJsdTJSM0FvRzByRi1DYVhfVHNpT2laMnduSg?oc=5",
-          "summary": "",
-          "source": "WirtschaftsWoche",
-          "published": "2026-12-07T15:40:40+00:00"
-        },
-        {
-          "title": "Person bei nächtlicher Attacke in Frankfurt getötet: 19-Jähriger in U-Haft",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcVlldFVVck4zdzZubmJWRWtISmZ0UVBxWnh5azgtV2FTSjI5YkpKR3M2YnJEb3dhd19kOWh0cks0eGZDbXJxb2tWMWpsUjlyRExjY3E4eW4yTXpNVkM1TXhFQ0xrV3Rfa1VtSmRNMUpKdjNkaFctQXpZZGQwd190VE5zSWtWMW82TVBYYUNxb0Z1MzhFTFdQRA?oc=5",
-          "summary": "",
-          "source": "fnp.de",
-          "published": "2026-12-07T15:29:00+00:00"
-        },
-        {
-          "title": "DWD warnt vor Glatteis: Gefrierender Regen erreicht Sachsen und Thüringen",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTU1GdDhQb2MwTzB6c2U0d1BKX203aEQwdldHLUdldXpUQkNsMFByNG9ETE1QUGw1cGJHZDRDdUVhQUNiMG9LX2NReFZpUWRQQlhjd2VnNjQtdWZzampERW5rZllMdjc1bFdoT1lHMm1nNE8xYzhLZ1ZaaXlXTDctZ1pFZWVBcy1zblpvaGRIQk1feHR4TkxxZEgxaEk2aS1Md19CYzJXUHZwNy1IZGFCT0kxMjdsdw?oc=5",
-          "summary": "",
-          "source": "MDR.de",
-          "published": "2026-12-07T15:21:00+00:00"
+          "source": "hessenschau.de",
+          "published": "2026-12-07T15:45:35+00:00"
         },
         {
           "title": "Lüneburg: Bundeswehr stellt Heeresflugabwehrtruppe neu auf",
@@ -259,13 +392,6 @@
           "published": "2026-12-07T14:25:37+00:00"
         },
         {
-          "title": "Raub in Köln geht schief: Jugendgruppe bedroht Kinder mit Schwert, geht aber leer aus",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnNsaThPb29CLVN5Yjk0R1M5eFdUN1dXeEtsSTNPem83aWx4ZFpCZVp5TWp5SmVtM0R2OU1rWDlGMWFycGtOS1JVNlhmN3hTb0tTaWxrT0h4SUtiZkxSQnlPS3MtTVZtT2ItMW1CNFZLWnNTTzBYV1A2cnlTdWZvMzRJNA?oc=5",
-          "summary": "",
-          "source": "WDR",
-          "published": "2026-12-07T14:23:15+00:00"
-        },
-        {
           "title": "Nach Halloween-Krawallen in Frankfurt: Land Hessen schiebt Tunesier ab",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS3FSNUdhTWpSR1BMeWRVeW1zaDZHbGxOTVZXU3lXaHM2UWZpM3FjUEh5dkJodVJVOHBNUXNBdjF1M2l0UDd2aU90Smt6bjdFQVp0bHQtYUZOeFNoMHU0c3A0WTVodndlSEdQMUFxblZqNi1GTXFDSmlHWXRhRXlHbnZuTk9IcTlXY3BsRjdHa0NtVEFCaFkya282VndnLThWT2ZHUVdjT0o4YVpyeXN4NUxEYlJHbWtHdm5ocl80cGRERlFRcmRpVGExWUx0dw?oc=5",
           "summary": "",
@@ -273,11 +399,11 @@
           "published": "2026-12-07T14:22:08+00:00"
         },
         {
-          "title": "Sachsen: Gefrierender Regen und Glätte sorgen für mehrere Unfälle",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWmtfVXJEc2o5aFR3cC1ocUFHRTZmc0VZUkljeTMzWU5mRDR5ZjNrdVNaaGJBdzRuYTFWYkVXS1dwTlpZc1pUVGlBb1F6LWF6V2pjV1ZRZ3B5bDJZQ291cFJHNHJjNGFqM2VvMEpSeDRaeFZ4aUg4Z0I2aEJ3b2Q1REFOdTZvSEFnTXJ0NlRtaWwyQ01JNXF3ZFVaX1d2Z0YxX3VDaFhuRnpvbWVqUHBOb2pIRElMeXFKanJiMFUteTl6TnNRUi10VHFzaTV0QTVtVXc?oc=5",
+          "title": "Vermisster Hund nach viereinhalb Jahren zurück beim Besitzer",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRTd6dnIzLXhvUjJKSVp4aXBtN3A4YjBEdXRtYkZ1ZzllQ2wxVFN6WjlMVXE5b1NLNmJIU0laV1c1aENycjdYelgydmdkY0dIUXBNaC1ITkRBeE85U3ZmaTl2RGVWNFBMX2pLS3ZjODZEMGl0aFd6dXNjazYzOEpZYzZTUi1QMmM4dkNRdmtyZUhUaXlzendLR1RiRQ?oc=5",
           "summary": "",
-          "source": "Sächsische Zeitung",
-          "published": "2026-12-07T14:13:40+00:00"
+          "source": "rbb24.de",
+          "published": "2026-12-07T14:11:51+00:00"
         },
         {
           "title": "Coup in Gelsenkirchner Bank: Sparkassen-Einbrecher haben etwa 150 Millionen Euro erbeutet",
@@ -294,74 +420,25 @@
           "published": "2026-12-07T13:43:00+00:00"
         },
         {
-          "title": "„Er schrie nicht“: Augenzeuge beschreibt die Hinrichtung durch US-Erschießungskommando",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcU9aQUpZSjdxbkliWjBZVGNXYVZjMmVSMEtMNEd5Vm03U004azBVVHZoWmR4OVNYb01peHBDcVRLUHJjbEVmd21OaDl3c1ZyTFJPVENfcVhMbjdLNkExcC15Tm1KQ2p2Z3BnbVdaQVFhT1QtaUpfaDRsMzFqN1F0WXdXZ2ZjUDJQSVZBaTlrT0Mydk9kNi1NcmE5dnRYdVhRQjkzUnZKazlTZTRiSFB4eDlSNjZiN1U3eUVrWWtZa3RqcFpFZ1Y0N3VsdzM0R2JqYmdIZXA3aEpEUQ?oc=5",
+          "title": "Urteil gegen 22-jährigen Syrer: Saarbrücker Schule entging laut Landgericht nur knapp einem Terroranschlag",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM2tzT0xpeks0NlNnaV9UUUoyV2UzcFVXOW9uSm8zWkRDX2dRS2FFQURNWWtDTHUxZTNSd1dqaVlPcVBvd2NJcmhtZHFsLWxuQXA3bk1zWnlFSnRmcEJ6UmgxcDduOUJXSENMOENnSktKUGdnbFVHLVRBSWJaakdwR0stOFdwUGg1OThhb3FFemRfQURtb3luUGhlRVhVTjZLMl9kWENCck5adU83RTdlWXRNMGNzSHcyT29TMjgyR1F6Snc?oc=5",
           "summary": "",
-          "source": "Tagesspiegel",
-          "published": "2026-12-07T13:24:32+00:00"
+          "source": "Saarbrücker Zeitung",
+          "published": "2026-12-07T13:01:00+00:00"
         },
         {
-          "title": "Sturz von Brücke: Auto fällt in Bremerhaven acht Meter in die Tiefe",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTFmTWRwSHUzTXJDX3Y2QnEtZ0dETDhJNmk0ZHJrQXVjWlJnckFHeHFteXJzOHoxZmhWLWFrRHJta2NwZl8ydDU2OWJtWTRuaHhnb2dKTWY3NEdubEJaZU5DWFJGS2lRSWxhTVNyTEhLSzVoa0xpUm5LX2ZIdWc3TzV1dFZWeDdubDdsaTNYTUZrN3YyUWlXSWxrbw?oc=5",
-          "summary": "",
-          "source": "Nord24",
-          "published": "2026-12-07T13:11:00+00:00"
-        },
-        {
-          "title": "Eisregen-Gefahr in Frankfurt und Rhein-Main: DWD warnt vor erheblicher Glätte in den kommenden Tagen",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUm5qSnYxemljNExUYWs0TUE0bm1NUkpYQVlPV25UVDBQT0oyUlNXUUhNakNDc3pNQTBOTnYzaXZkd0FWdVRoUU5TTThiM2M4YTZUdzZqOHkyMWdvUElSaUkzdDBUVDdNR1FQdF9ES0NfZFpnTEJfQ0owSkJqTWJocm1zRHVMLXIzMHBKZlZOaW5SZ1lJQUhIZ2lxcXRoYWc?oc=5",
-          "summary": "",
-          "source": "fnp.de",
-          "published": "2026-12-07T13:00:00+00:00"
-        },
-        {
-          "title": "Beamten-Weihnachtsgeld: Was Kinder verstorbener Beamter erben könnten",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd29jdjYtWHJhUWhYTUVVTG1VYTc0bnBCR1gwcGNPV2RYY3Nfc0pmS2Q0cTIwaFhteUVqdWRUNUlvbWZ6Q1NRTVlCeFI0SjR1NWxJeF9aSDV3QWlCVXQwemhQTDJKUXhFTHM4ZTRBRGs2bGt1MC1DLWxNc0FTZUZ6SUR2UnpQWkkxNVNtdTNWakRKcHUzV2dwc3A3c0tsLUF1V2xPeUQwVzJhT2FORkdzQ2N3cVAtb28?oc=5",
-          "summary": "",
-          "source": "BILD",
-          "published": "2026-12-07T12:34:25+00:00"
-        },
-        {
-          "title": "Lkw-Irrfahrt über Darmstädter Weihnachtsmarkt",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSThIeHRtRk9OQ1UyQkFHOGRlYzUyeWxUUFFDOUhuLWJFZHExT3FGQVkxTHBQSDV2eW5lZi0xS2NKMTVab2VZdUVIZEhHV3ZjTVlEY2lNV2NzYlNPaUF1eVBNTjkzcVd4RzZpV2tCa2p6VXAzQWFQZk96Ynp1UF9YT0JxX0tYZzRwUFdxSWw2Uy1oN09TakxmVEdCZ3F3MDcyQnVoM1hTU1lsUTd1VHp3NkpqZ3UxbDNJT29nZ1NXZ1c2Z0k?oc=5",
+          "title": "Lkw-Irrfahrt über Darmstädter Weihnachtsmarkt: Wie konnte das passieren?",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ1lLczV1cU5uWVJaS2s1WUpsTWh3QkpDcldwcUFFNm5ZVHl0UUpVUkhZZWFRazJ5eFpadEhnMzM3bUpLT01lYl9qR1RqclRaZ0RVRXkwd1ZkVXBjSXVMMlR4TlFWMzdFb0kzOEZrTF9zbC1tbjNJTmNKQVktZDNhcGxDSFE0Tm5ETUYxZkUySFpUTmtrSzFzclRqWnpkRnV0c0NaQ0poTU1rMkFvSldabUlXSWpJT0R3dnlGRkhlQTBpeTg?oc=5",
           "summary": "",
           "source": "hessenschau.de",
           "published": "2026-12-07T12:26:41+00:00"
         },
         {
-          "title": "Italienische Presse feiert Durchstarter Woltemade: \"Brillant\"",
-          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNYzdrYUpraVlQb0ZaMlJmTDRrSUNYNjdTY2VSUWI3bURmdjVQY21JeXM2akJxajdkLXFELWFSVEVOMWF0cjhPbkhtcUF4bUYwUFlDMUFaY0hrSEExcU5qcDQ1S19rWWdhbXBfc2U1RUdfZlFwSVR6VjRJcWNXQXhXTjNsdkpzS1NERVVBa05hYVlJbmVIR0k2TkJHczRSZExLcEhYWlZyZG8tVktVa1k0WE1BSnlDM2NHbkE4MGVBVVM2cmVOcWdkYzVwTXlDd1oxMWJnMmlqMjBLVmhxa3ZQRkFScUVmalpXSy1LRXFwWk5aSUJrV0xNWUlIcGpKaWJIQmNBZzFRclFXYmRmSGVaNHVCNmJQRlRqM09IOXl6XzFidw?oc=5",
+          "title": "Bericht: BND will Mitarbeiter in die Ukraine schicken und Ziele in Russland aufspüren",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWngtY0laVWQxek1tWndnQmNCWE1nSk9xd2pCX1BpUTdELXhqc0dKQUFKM0NqR0lsSTFrSUJHZHZvVHpTS0FkdjY0eHBYbHZrc3RIOWNQbjMtOGtGYU1HRFhDZEl0X281RkhUNTdPMWJ2SEd6WFhDM01RMWduR3NoU0Zrdy1xN3F1SkRsWm1KMW5kWmR5ODZxdmhPdE0?oc=5",
           "summary": "",
-          "source": "Eurosport",
-          "published": "2026-12-07T12:22:00+00:00"
-        },
-        {
-          "title": "Bergbau in der Ukraine: Deutsche Firma will in der Ukraine Uranerz fördern",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb0lmT0tKTU01Tk8xNndFdWVuMFZfb0RVemFFY1JDb3h3Y05BbG5DVTBzZFNXZ0ljaFcxRFNyOTVxdGhlZXNWejB5Wkg5VE45S290SDRmdGxzQlpmZGNLQlExT3BWSS1vOTBJTjJYVzZsZ0h2anhhaTEta2xNbDJvWDI1eTdhcG1ZQVd3b09JNkVqQU5JbV9oQTZTZw?oc=5",
-          "summary": "",
-          "source": "DIE ZEIT",
-          "published": "2026-12-07T11:13:01+00:00"
-        },
-        {
-          "title": "Vermisster Hund nach viereinhalb Jahren zurück beim Besitzer",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRTd6dnIzLXhvUjJKSVp4aXBtN3A4YjBEdXRtYkZ1ZzllQ2wxVFN6WjlMVXE5b1NLNmJIU0laV1c1aENycjdYelgydmdkY0dIUXBNaC1ITkRBeE85U3ZmaTl2RGVWNFBMX2pLS3ZjODZEMGl0aFd6dXNjazYzOEpZYzZTUi1QMmM4dkNRdmtyZUhUaXlzendLR1RiRQ?oc=5",
-          "summary": "",
-          "source": "rbb24.de",
-          "published": "2026-12-07T10:55:50+00:00"
-        },
-        {
-          "title": "Brände: Mehrere Autos in Hamburg stehen in Flammen",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ1VmVHZ3UzdpWGNORWpVSHlXUHdJRDl2eklFTUdvMTBIWUg1azFKalFMeExEWEZYbDBKb0pqMnE5amhiTzg2VXM3Y0x3X21kUENrSW1UTkNnQUwyb2k2b2lPQnRxeXJ3U1N6elZLSHptZWZad3kwSU9MalVUZm1nVTZBN2Y?oc=5",
-          "summary": "",
-          "source": "DIE ZEIT",
-          "published": "2026-12-07T10:33:39+00:00"
-        },
-        {
-          "title": "Newcastle-Krankheit: Tote Tauben mit hochansteckendem Virus in Mannheim entdeckt",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXo3bG5xV3dzSVlEc3lFdUxpUGJCbXA2c3NoU0FXdi1FTUpIRjBQSEpuSktyaTU1czAzZy14VDdlTUNaemhGZEZVQjVBNEdONlpmalcyRzZKeW9jZjFvUUV4WlYxNVYtTlVtazBOX0ZmdUJYa0Q0cm1JTmpqb0dYVjIzRFMteWdSXzFGTDI2eEFKQS1KRlRqTFBQaw?oc=5",
-          "summary": "",
-          "source": "DIE ZEIT",
-          "published": "2026-12-07T10:33:24+00:00"
+          "source": "n-tv.de",
+          "published": "2026-12-07T10:32:26+00:00"
         },
         {
           "title": "Tragödie am Nikolausabend: Kleinwagen rast gegen Baum – drei Teenager (†17/†17/†17) tot",
@@ -371,13 +448,6 @@
           "published": "2026-12-07T10:14:00+00:00"
         },
         {
-          "title": "Rheinmetall zeigt erstmals FlaRakPanzer IRIS-T SLS mit neuem Turmdesign",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjBLNjV0NUxOMDZ1VkN2YzBXQVZieVVLa3pUUjZ3eUNxQlZXV29CU1lEWjZwall0Um53WXd3V2gyb2p1b0lFNkp0SjdtbEI5SnNTVzdIOHFqU1JiWWRhZmRYX0JDZ0hTWFo1U09PbV9mZWtZWjRSMjVUbGI4V0pPTy1UNHRJNGFsUVZTU3VrNDRWSlV0TEtJNzY0SnJhZw?oc=5",
-          "summary": "",
-          "source": "hartpunkt",
-          "published": "2026-12-07T09:32:08+00:00"
-        },
-        {
           "title": "E-Scooter-Fahrerin nach Verkehrsunfall verstorben",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mLUxUcFJDOEtrdDJoSElvZS10d3c0Z2xaZDJ0NlVEYzh4eGcwamhna0VHVFAzY0hVd1lIZjJZWkJOVnZaMThic2lVTUxiSWNUaXJv0gFXQVVfeXFMTmxKVk1Nc1VCS1BJUDN6RjVXRDI0WHpDQXJkZVpHbWhmS3pHUjhOZnVJYkRTREJYSHJKU1oxZlJibkNuTWtGQk1ZQ1V0VkpLM0xreUtNX2hN?oc=5",
           "summary": "",
@@ -385,18 +455,11 @@
           "published": "2026-12-07T09:11:00+00:00"
         },
         {
-          "title": "Verkehrsunfall mit Linienbus",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03a0l1ZnJNTXc4LThETjg4YVZadzdLS1Nod0pJQk8wNTB1WHVlXzJsZ3hsZGNVWk9jeldiRVk1ejQ5dHRYb1hScVFKQlpCRFlvVFRV0gFXQVVfeXFMT2lmb1p6XzdXUDJfbVhna3FkUVl6SkZ3Y05YZHlJY3RLMWxnNmF5SHMzdHlMUHV0RFVBVEJoY09wZEhYcVdmeXR1OTVWRUtRNnlIbUZhV2E4?oc=5",
+          "title": "Auto prallt gegen Baum: Zwei zwölfjährige Mädchen sterben",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNFpSa0I3T2VSWE4tdVN3WVFROW5NOU1FM3dQbnUyamNRd3BxX2swSHgzQ2tjcFgyeG9xdXdpV0MxVllGZHdZMFBpLWRUTjU2OVVDUlc2U1p4RThYeXhJZWNNTjIwRFhoZnpxZ2k4d2t0d2M4cEk1WnpIZ25hZUE4M2VYM3hJSFJYSm1HMlNoaVFCbHhUMjl0TWd6OTdLcUo2RGlWZ3g3djdDNDFzNkRfaVFzdmxELXl4cVNQRGdYTi1mRXVETzBaNkRnS2VyWUFBUUFYNHRwVV9fMXQzcVBOQnljX2VQbHFaTkJlRTdJRWVYN3M?oc=5",
           "summary": "",
-          "source": "HL-live.de",
-          "published": "2026-12-07T09:07:00+00:00"
-        },
-        {
-          "title": "Rockstars Designchef über GTA 6: Durch die enge Vernetzung bleibt keine Änderung ohne Nebenwirkungen",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbGFTSmxaSmNsdWszcm0wV2tfZlhkcDNKSXdMV1dSNGtDZUZXU1NPbEpyQ2hINDRmNnUwVnZLMEhYSHZxT1dVTUtadE5meVdVa0UzRmhCZnBDN2NObmNsU25VbmloNTh4bDE2Q1NvT0JUYjM3LTFNX3Z0aHprRDJsSHVNMWw5dFdoTnE1akdzVElMelh5M2N2dWcycXZJS2V2VnFxTHN0R3d2NTJpOXYxY01YZFl4MFQwZGRYRDFzQWROMjhOV0ZRaDUyTmNqY25MWUlXOW8tTGc4dzk3WjdB?oc=5",
-          "summary": "",
-          "source": "Notebookcheck",
-          "published": "2026-12-07T08:38:00+00:00"
+          "source": "NDR.de",
+          "published": "2026-12-07T09:05:04+00:00"
         },
         {
           "title": "Phosphorsäure-Fässer einfach in Wald gekippt! ➤ Hessen am Morgen: Die Nachrichten im Ticker vom 07.12.2026",
@@ -406,32 +469,25 @@
           "published": "2026-12-07T08:09:56+00:00"
         },
         {
-          "title": "Facharzttermin im Schnitt inzwischen erst nach 14 Tagen: Was gesetzliche Versicherungen vorschlagen",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNHdvcDhBQjFqczJlQUVsa294MG5zbEFyNFFmR0gxT3A4NUdqUm1rcUhSTmF0NzNsU3NNOENldmJxdUk2UUFSNy1JaUFVRDRJU3JKTmZlRWdLTlREaEFVdWQxaDF3dTllTGxDeGNXald4UlRSaFdhbXpaMEo4YXFvX0FhUGdhNFdiOXhPMXZsNTVxWjR5YlQzZ2Rlby1idFdYNVpPaHd4R254VHZldXpv?oc=5",
+          "title": "Räumung der Rigaer 94: Angekündigter Rechtsbruch?",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lWjc5V3F0b3ZFSWt2Z0lSRTJVaXhJcG82em1zaVVtMGRKc0p4OWpJWXVEMmxkSnJOcU83R25OWnlYNUhRTUkxU1IyTmhwdWVBRzVsdGhMTldKRDQ?oc=5",
           "summary": "",
-          "source": "tagesschau.de",
-          "published": "2026-12-07T07:44:00+00:00"
+          "source": "taz.de",
+          "published": "2026-12-07T07:01:46+00:00"
         },
         {
-          "title": "Brände in Dillenburg und Echzell: Glück im Unglück an beiden Orten",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT0xGd0RBZzFRV3J6R3kzVnpIQl9GekNoU28wdHlTVmtac3FJUkc0a2FVNHNnQXU2aUpKaXhrVnp1d1pEOUhUcVREaGYyRi00N2RZNVVDV1duVW9KTDR0Z3NuTlJLUENIaHhKS3ZFbUJibVBpaWtiZDJHc1pCckpDeDlScWdmWlNBMEtia1Rjbnl4TmJNV0xsWjkzUENiV0E2VnA1dFBKcW1yRnNkTlRxRUhEb2ljX1F6R1VqZ2hiaUNOQQ?oc=5",
+          "title": "„Miosga“-Runde zu Sachsen-Anhalt wird laut: „Schämen Sie sich nicht?“",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbjV6M1A1WXlweVBsSU1rRVlYX0NlUnU0N0pveWdJOHQ0Q1o0NkIyNFR6NFBCdnJkNnFKMVNWZ0VYb0xRdGV3aTBGUWctSl9HRzFOb3dkbGlMejFxc0JDVmFnamRVdWF2N0htVzRvWkN5WHJqVUdYTUFoeElITkdXREFsMGYzTWNMb3JGdWxlT3JaNGlRaDFGRTVvUEpNTTA2c3dmYXlWNGNQRFRKY0otdXRNckdzdE0ySHFVUWdpbl9rdWxDVDlBM25XcEMwcWktaHRlTA?oc=5",
           "summary": "",
-          "source": "hessenschau.de",
-          "published": "2026-12-07T07:10:32+00:00"
+          "source": "Berliner Morgenpost",
+          "published": "2026-12-07T04:00:00+00:00"
         },
         {
-          "title": "Gefährlicher Fund im Wald: Spaziergänger entdecken Säurefässer",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUdYTXhQbTNTQUxrbWtXU0xUZ3dHMkV4Mzl3Qy05ZFd0aHgzVlNRakQ1TTdOa2wwRGt4M01FSXlaR3JHQ1pxYmN4NmMybUtsTnlJVFAzNDNvQ2JjclZzcmVQVnFyUjFEQ2ZJS0pRTVdPZGJZay1CYjhVNU1BNXJVZW9yMWNQMDdrTDdDekM5Z0dZLUx0NGJubGhUTmY4Uy05cXp3Vw?oc=5",
+          "title": "Schiff sinkt nach Kollision auf der Ems – Besatzungsmitglied im Krankenhaus",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSFBJeENYOUYzekNlazl3aHEtZk9iWXl3RU5TZGJVdGZiZzZSM2l6bGV3cUR6di1qVDlnUUVwZWVNZ3Z3d3B1dk4yUzhUbG5Td1hIMnlOQW9Xbm1Fbk1FQjNRMm15OHBUUGdBd1ljOXFJZ0hLaVZiTTJyZnZxekZTNWpvcnZrc3p4Z1RPWXJyZ2ppUmdoS09EbW9oQ1FzcVcyVHVZbnFaNGp0eVlEeFgzLUxhNFhqWXBuRXNPLVNqOXlxYUdoa0pvNHpVOUIwdTZzT3hrOGNHUnI5S2V4?oc=5",
           "summary": "",
-          "source": "Osthessen|News",
-          "published": "2026-12-07T05:39:45+00:00"
-        },
-        {
-          "title": "Geheime Pläne enthüllt: Deutsche Spione sollen in die Ukraine",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16aWM0WDcyTWdQSmhMMEJlRHlsdTZqX2ZMQWdDOFZ5OVR6ZHJiR1A4OGoxSWxteE9rSTkyX05WOVdiQ3Vlckk0N2x3WWZvbjNadTdWTUhweW05b3ZPb05SZlJqcG52X21xRFlFVkhFRGg?oc=5",
-          "summary": "",
-          "source": "tagesschau.de",
-          "published": "2026-12-07T05:00:00+00:00"
+          "source": "T-Online",
+          "published": "2026-12-07T03:59:36+00:00"
         },
         {
           "title": "Finanznot der Kommunen: Städte warnen vor unmittelbarem Finanzkollaps",
@@ -441,60 +497,11 @@
           "published": "2026-12-07T01:15:41+00:00"
         },
         {
-          "title": "Zweiter Advent in der Domstadt: Der Weihnachtsmarkt-Sonntag in Bildern",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeWlPQm41QTloMWxpQjgtU3JlM2RfMDk4RHNSQi1OTFRRVElfckF2MmRJczVYbG5GYzdXVXU2ZGlUczZLdHNUdnV5LUVEcjd0cmdJSnRJbGRKeUxCN1lObHg1NVc1RVFLc0k2Sk5ZdGlGVURPOVVOajRla3ZFVXpKRlNsOGRLTFVzaEozUUVrd0UtSlZjbGlZX3ZhY1NVYTVPeWdocDN4OUNDQ29EUXRR?oc=5",
-          "summary": "",
-          "source": "Osthessen|News",
-          "published": "2026-12-06T21:25:40+00:00"
-        },
-        {
-          "title": "„Essen funkelt“ geht fulminant zu Ende: Der ganze Burgplatz hat gestrahlt",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYk5OUTFLNVBCLVFGdDQ0VGlDWXB6VmxHWTV4MG9KSEFCZUJjcUhrLWVsWU5mVUJaV1ZRYkVNVXJFaVNreDlCZ3k3Skg0SzFkcTZTZWNDMTBicW96azVHcTZRNG54RTJOY0xlOVd6ckxyRzdZcWFtcU45RVhDNXhuM2JGcmJaTlE4ZDdjdU1JNEM0V19jRm5WWnJ5amNGVmVKdlo0OW0zb3YtNlFaV0UzX3NMRk9sdw?oc=5",
-          "summary": "",
-          "source": "WAZ",
-          "published": "2026-12-06T20:13:52+00:00"
-        },
-        {
           "title": "Klinik-Beben in München: Das steckt hinter den neuen Pläne für Großhadern und Rechts der Isar",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZlR4VGRVM01wWjlRUlBVREpNWUs1WjB3SnZyZ3h5MUM4R283VUtQWnBSY1BLNWRTSmlydk9FaVNhaGczYk9pbGZWS0ZqSnZMb3Y5dzY4SndOUVktd2x6U1AxaWRDV3BXQnFyVVdGUk1xMVBIaFhsMW90VDh0azhWeW5Pc3lYcW12RWNHdkoxaGZaaWpzZXlHWmQyaHNtWUFscjNpOHdLYVRxYzdUYjRlTl85VVB5Q0twX09qX3pZWXVGS3VqM1RpY2xhOVVWUWw4NHUxLVExMUZsZEUwYU9F?oc=5",
           "summary": "",
           "source": "TZ",
           "published": "2026-12-06T18:31:56+00:00"
-        },
-        {
-          "title": "Während das Dorf um zwei Jugendliche trauert, stirbt ein weiterer",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdEN0OU1Wc1pUaEJaTXFDS2YteEN1bXpKOFItdU9CaFdid05ad0h2YThCUDdpVGhpOXdXM3V0UnJCVDh5Vk81V0xGM0Q3WmVGVFljZlREZTNQYVhCdWh6YXRPVEZiNnRIcl9hZkVUVy1iS0hSMDlqNV9WZlhGY3EtZS11VWNXOVJjZ0JpVDVBWENPZ0NqdjNxYlJTOGR6T3JSRHQyRFF3YUQ?oc=5",
-          "summary": "",
-          "source": "Osthessen|News",
-          "published": "2026-12-06T16:54:16+00:00"
-        },
-        {
-          "title": "Zwei Deutsche in Österreich von Lawine verschüttet – Mann (60) kommt ums Leben",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVFpCWmpGMFU3S3F6dS1lekVIN04td0MxZWJnZUN4Qzc5U0ZSOFJEcmU0OU0xd252ZU85TDVmQUxVRVktVzB3YkxsZko2N0Rvb3JObktBMFRjQzFocWR1OWpOb1I3VE5kbVlGNlR3T1hMcUZuM3lzdXoxMW1aUEZEZ201aV9ObHpLNXJsLVhaYTU5clVYa3JrWVNXSjRybmwwQ2tKYmozRmZHTlcwbkFPaFd3WmdxZzFkQ294THNIalRWWkgtNFE?oc=5",
-          "summary": "",
-          "source": "Rosenheim24",
-          "published": "2026-12-06T16:15:00+00:00"
-        },
-        {
-          "title": "Zum Tod von Hannes Heer: Ein kämpferischer Mythenforscher",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwSDNPYy1vT3JGdk9feG0tZ3pTb2hNR2VFbHNvM1FoaWJaQTFoRmJYTUFKUWQ1SXp5aWN2aWxiUWV0ZzRlSVlCRGVvV1Bjc2pWNzZXdldrY1BCWEQw?oc=5",
-          "summary": "",
-          "source": "taz.de",
-          "published": "2026-12-06T16:01:17+00:00"
-        },
-        {
-          "title": "DAK-Gesundheit: Rauschtrinken bei jungen Menschen nimmt wieder zu",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wSng2SDQxejliWDdLMS14T0t2Tk9uS2tDcFZtT0I2YVRiZDBzcmg4YTIwdmNhYkZJZ04ya2JOSEFNN1QxdVI4UjZaT1VqMW5YQkVOYmhXekczS29tYU5XUWhUbDd4ZXpPSml5enhB?oc=5",
-          "summary": "",
-          "source": "tagesschau.de",
-          "published": "2026-12-06T15:38:12+00:00"
-        },
-        {
-          "title": "Entführter Junge aus Bayreuth: Polizei fahndet europaweit",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnliSXp6NUZ5aDg1ZnVmOTZUTG9KOXF0bEhJZUFtNVpkT3JfSDJmR1lRRl9xUW0wVTl1cW9aR0E1T1dKTXgyZUpwY1lhVGxiN1hGSXFLTldXSDU1cG5GS3pRQ0VpNjkxLWxTa25IWG5ld0JBSW00SVVlRENmUmpYQ2xhajEtc0tkRnFnaXlNTUtGUXlxQWxGdjVQcWZ0SEV3M1pqeA?oc=5",
-          "summary": "",
-          "source": "BR",
-          "published": "2026-12-06T13:20:29+00:00"
         }
       ]
     },
@@ -504,11 +511,95 @@
       "days": 3,
       "items": [
         {
-          "title": "Wende bei den Ukraine-Gesprächen? Was die Unterhändler Russland nun anbieten",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVm5INkV3SVA1c08weVZBVlJWbnJ4U0ZNdF9CRnB1Z0tXbXV5cV9rVVROc1VMR040em5ySER3RkNqb3pURHc1ZlRrQlhMRDVGblBBNFVRS1BFQklCS0VJczZfTE80UjhkeV9BNGVxZUJMSTI2ZXJSR0V4aTMwcHJhNkRHOGhVeXdKRWhzLVF0NF9LNHNIMHptT2tMYXBUcDJnWk00RUFKU2ExMFJQVWlBeE1yNTdxbndZZEROWnhpNHBzOUR4VGhqQW1kQkx4UV9hYkpoUG1aQmI3VkoxZ0JnYVFqQ3Y0cU5LaGNIN0ZHSzd5M2lJOFotLWR3?oc=5",
+          "title": "Ukraine-News: Hegseth plant bei US-Shutdown Stopp der Ukraine-Hilfen",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclE0SFVBY2dtZ2FfNTBSWmtsTUJ5VEs0UVRPaUhxZ2gwY0piQVc1elFoZHZmbHhKUGZZSk9lckdfRUo3QnpSdjlmNU90NkVIcDRHdkxxQ1RJdjE5amNBVDd6MmltdGFzb1JVbkhsRE10a0o1SEx5MnhadDhjTV9jdHM4SUU5UkZLODJaSm1QT3VxQTY0TDgyWjJwZWVEbHVsR1NlYmZsbEE0OVpiQXNubw?oc=5",
+          "summary": "",
+          "source": "MDR.de",
+          "published": "2026-12-08T13:45:34+00:00"
+        },
+        {
+          "title": "\"Lkw-Fahrerin\": Bürgermeister überholt Le Pen in Umfragen – und beleidigt die Politikerin",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSlFsYXlabGZWeklZR0daREQ3cW9xb1N6dzhhZ0VwV1k4MFVRekt3TEFVa3VqbHBKalN1VlJXT2pDUU03WW1JREhPYkZPV1N3SkxORWdqcHRVV0NVb09JUXVyMGo1aGlodGlnYkVyOWRQTFlQSmpKYXFpNVBadjNhQlQ2b1NaZUp4VHJIS2xDcnpyT3RSbldhRXpYS1RnR05WS040Tk5kOEd1UmJoWVpxRmk1UlI4SFdVcEVTTUZYODZIVFVWVEY4QV9SWQ?oc=5",
+          "summary": "",
+          "source": "T-Online",
+          "published": "2026-12-08T12:38:59+00:00"
+        },
+        {
+          "title": "Vermeintlicher Schoko-Fleck: Mann zerkratzt 400 Jahre altes Meisterwerk",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUTVzaHl4NDFtNE9rNXd6bmJ4cHhzbkltMGlhLWg3OHVzTDNkLWo3MWdBREFJVC1WaVd4czk5VHBFcFhFWTRKeEtKYS0wUFJJODB4a0k1U05KWVcyNEJqcHhTWUNyX3hscEJ6MnN0NlNpTWxqbjlYZ0pBZ2ZHVTdCbHJBd0xHY0I0THNrbGdvNW9sb05HTzk1a3ZERTUwczBMVUdOMEFhRk8tOHZWTVJyLWgwLWQyLWdHWDVqUUJ3UmpxM25GVE1YRVlQNzg3LU9XTmlRbXFfX01XOUJEMzcyUWdIRm5Kdw?oc=5",
+          "summary": "",
+          "source": "T-Online",
+          "published": "2026-12-08T12:17:35+00:00"
+        },
+        {
+          "title": "KI-Regulierung: China fordert weltweite Regulierung von Künstlicher Intelligenz",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN2dDQXMxM0prR0t1Rk5uUjdpRm55TWZ2VnBYTEF5dVcyS2Q2eWtaWWVPMVRIb1dMMXFldk9hRFJ6TlJuQXlZSmN0Um9FY1hHamstWHZoV180Qk9SQ1NMTkpjWU81Q2ZsN18zSmlIbHVjdUxEeHNtWFFZYi1vX2tDNHg0VEMzRDh1VWtr?oc=5",
+          "summary": "",
+          "source": "DIE ZEIT",
+          "published": "2026-12-08T10:51:15+00:00"
+        },
+        {
+          "title": "Nach jahrelanger Misshandlung: Kinder wollen, dass ihre Mutter im Gefängnis bleibt",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTEFYMjFTXzNmMkRFalhHLUJKczRMR3RHalZFc2owcks2VWd0NkRhbVJ4QjdKSEN0RWhkNUxKZnpOYmlJTnZ3ekp5b1oxNk0yd3NPZXpmWG9mb05WUXVNOElCUW1uSWZObzQzejQ0OUhjckF3MFRsSWYtdTFsd0hzYnF2V2ZUd25WRjRKdjZXbU01c1F2WTRNNXlDR01VV1ZfWWlXb09vTUlobTZSOURYdFhhWEdJRW9BVGZ5amc3Q2Y4WmdhdHFLdm9qeU1jc3F2?oc=5",
+          "summary": "",
+          "source": "TAG24",
+          "published": "2026-12-08T09:00:00+00:00"
+        },
+        {
+          "title": "Chuck Schumer: Nach parteiinterner Kritik – US-Demokratenchef kündigt Rückzug für 2028 an",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWlFQOEkyRU1wNTY5a2lKX0tEQndiWGNTS1JENG9TV2VUbFhmX0VCNjVoQ2ZseGdYaG9wRzJ2bTRyZFBnbW54V19ZUjMwRC1BaTBKZjZvNnI5Sk1sNktnSEQ2cEE1MEo4QjJqSkJIelluNkZaODVmNXNTTVNlVkJ3ckpqSk4xd2taemtFY29oUjBlOVQyNUxGVHJHOG5vUHRrUUwyNVdIQWRDQjVWOVJPdTJFZWRJMnhNVGZuR2hVOWlObGVFLXhmMk9sdENTOFFobW45SmxmMjBGaWRCZTExZ2c0LU02MWIzYVZPLTREeEp6ajVB?oc=5",
           "summary": "",
           "source": "WELT",
-          "published": "2026-12-08T03:49:33+00:00"
+          "published": "2026-12-08T07:56:12+00:00"
+        },
+        {
+          "title": "Frank-Walter Steinmeier ist der »Lieblingsmensch« seiner Flugzeugbesatzung",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS1BsUDdjZlI5eGgwTEhGV280MGFQV0pGREM2SktFMjQtQS1jYllQVGFzaTFkWWdNS0VuaXdFbFlva3R1QmM0ZUd3S2pWNWZuaEZRUFpPcUsxZHkyWTZjRHh1RWc4cEE1UnRvbG1faU1RZG54WlktRl91aWVCZURmZEtZeDNVOTcwVzNZaDRycjJTWlV1bm1xcmQzU1dxYm1SMUdWMlkwMm1lSzIwTkFoQzhsZnJ0Q2trNFpWOUo5d0V0cHhteG5Qa3JxcEtmdE03WHh4NnQ4ZUhYcFg0bGNybTJxQ0IzMzQxUWc?oc=5",
+          "summary": "",
+          "source": "Spiegel",
+          "published": "2026-12-08T07:55:00+00:00"
+        },
+        {
+          "title": "Geheime Funksprüche: Einer der letzten \"Code-Talker\" stirbt im Alter von 101 Jahren",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTy14dEkxeXpXa1k1cWl2Z21LTlhQTjRkb09IMWZ1TkV0QUxSa1lQaFVGRjdqcXhzekJkVS1XNGhkLTE0ZWtUMnpldFVZSWVHM25QSVJNUTJ6ZDM3Skp4amRiUGRGTF9Rb3dOcUJRaXpyb05ITFVCME5mdkI4LWd4UVA2eVVXS3pNcGluRl9FSWJjUHFrVjNaVjUwR0NIQUZpQzBJUlp4OUg?oc=5",
+          "summary": "",
+          "source": "n-tv.de",
+          "published": "2026-12-08T07:33:23+00:00"
+        },
+        {
+          "title": "Afghanistan: Pakistan bombardiert Grenzgebiet nach Angriff auf Mine",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUURoSTdUdWo0OU1rckM5RTl5SXJSTkZOX3hvOXZDRkpuUEd5Y01Ud0Y5ZmpRZEdaWU9hN21UQUlZU2lIVWI1U2RuMGZzOXkyUWozdUNxUjZTU19PUXF3eml0aXBXcExuaTVyR0Z6MXdfYnZTTmZvcTlqekRVQi1iUHQ3UUZQVThoOFlYckI0d3BMRkdBblhiRlFUdHNEMVRiTkNmV1N5MFlCdGFtanZFTS1DdkRET2w5Ymt3N0NfSmZNQmItTHhNLXJZaXpkTFV1dVE?oc=5",
+          "summary": "",
+          "source": "Spiegel",
+          "published": "2026-12-08T06:59:00+00:00"
+        },
+        {
+          "title": "Chinesischer Koch tot: Mordanklage gegen Jugendliche nach Prügel-Attacke in New York",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUFWS0E3TExNWU9MekNjUS1ETDZvaUNRWnVkbXFDMGl4cjFsX2M0akR0S0lWS2F0SU5FLXhNR2ZWZWdxQi1iTE91ZS14NnFvTEZzT2QxTldtckpndmhyS1M2TUw5M2RqZzNzMTVIcURsRTFuRlJ2aFU3ZXBMM2I5Y0hPM2lVTjczdHdldFNENXZOMmVBRmJTTS1FV2NGOXB3X2c5UFBza0J4Mnc?oc=5",
+          "summary": "",
+          "source": "n-tv.de",
+          "published": "2026-12-08T06:43:34+00:00"
+        },
+        {
+          "title": "Großbritannien verbietet soziale Medien für unter 16-Jährige",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd1h1bE9yS3BfSFFDVUlCak9ZRmtMaE9LQ1pxUXBKNHAwQl9ZeWNIOUV6WTJ0SWhCdnNZc3drWGRYLVlrcEx3ZlRKNFRIak1oVnBVUUxvSHZUbjQ0LXF2R2hCUTJVc01jeUdZY3Vham9yekE4ZFRaWWxFX002MFZpTUlfTXA4YlRkLWNCTXpQVjk1SkQ1Nm4wMVo5YkxzbnNXNTBobHp4VlkyVnZmUUFTS0FNLV8tLTRsMUxnRmpSdTk4OFFYOWZDbjlkR1d6Mm8?oc=5",
+          "summary": "",
+          "source": "Spiegel",
+          "published": "2026-12-08T04:03:00+00:00"
+        },
+        {
+          "title": "Geschlechtsgemischte Party – Sittenpolizei prügelt jungen Mann tot",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM2NOajlvZEhoc2wyOUxQZEhvc0hCUVJwVFZGNEJTSjlvWXhUNkZncFJYcGpBZzVtbGhELW1pejBZRlliNUkwc1BaS0Q5dnZSSzRkbjQ2MWNzNjdkV2JJa1NxMUJka2U0SFlFQzJnNUNJYW51bk9YVW11bTkzazNqaUhrS0cyZnYtYkMwaGxneW5xVDg5Y21LdkpUZXMtejh4R1JvalBkdFVKLXNPekJzWFR0Wl9jamVvNEhGUDZpa0N0Uml0Wkx2RDlmUWNZblc3US1GOWN5RmY2bnUtTzJIckln?oc=5",
+          "summary": "",
+          "source": "T-Online",
+          "published": "2026-12-08T01:05:19+00:00"
+        },
+        {
+          "title": "UN-Wasserkonferenz in Abu Dhabi: Deutschland startet Initiative für mehr Wassersicherheit",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHAzMEo5aDZ2SWRkUk90akx3LWtPalprS1lwN1pYNnRhNnNqQkZGMlR5QU05STM3RGtZWTcwekdmbm9kLUplZUZtRVJDb2VYcmhyUW5fNl9XQnBIcW5zeFlUMnhkZVcxNGdFeWUtbXNUdGZVdFl5ak03RUFMdmZrMzNxMEZrX2VWNUhreVM2NzVOVVg1bDJfY3hkWkx3VWl6eXVPMGtaSlZCVmVIY1NIckN6TzJ2ZHM?oc=5",
+          "summary": "",
+          "source": "DIE ZEIT",
+          "published": "2026-12-07T23:03:47+00:00"
         },
         {
           "title": "Traum von \"lateinischem Bogen\": Le Pens Nichte will deutsch-französische Freundschaft ersetzen",
@@ -532,11 +623,18 @@
           "published": "2026-12-07T20:28:12+00:00"
         },
         {
-          "title": "Gadi Eisenkot will offenbar rasch die Spitzen von Mossad und Schin Bet wechseln",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU0wtM3VUSmZXNFBFY0FkSE8xZ3IyVGc5WFVHNWpNUXhQYmZPWTR4bHhGTy0zOWRERTducnQ2UGc3eDZESDVhcEU0NjBOWDE1d2ZNLWdfZzNWRm5UVC1nbUlIU1hMQlJ1MkprVFRCcGZQNWFQTmFZOS15Z2FnNzlGQjZYbUpMU3V4ZTAwSjA2WkhZNl9mY0xYeWx1d28tOTJHYW1QRVVyODR6YlE1bGZLOWxLSzV2bXJNdHp4LUQ3T0liSDc3ekh4ZlhJWDI3dXI4Yk5QUTBuVVo5UWp2anlZQlNUdw?oc=5",
+          "title": "Weihnachtsbaum und Krippe auf Petersplatz eingeweiht",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSVkzQnJnNmxPR2U3SWlhNE1CdmM1clJuQUhnWUh1TUxPNkVzeXpHODJjNWszUldjakhmcWZYRkpBMGJZWTV1MFZOaS1sSmNxc0MwQ3JpR3VzY3cwaFVuVkpJak5UVVBVSXJIeUdlc2dTN3ZCTXNMQXdUSEF2TDFLLWVCbWF1Y1ZJQXZrdzdvZFlfWGM3Umx5SjBia1o3c2w5dGh6Vm9qSHk5U2dOVmU4Q2hCRkJQSzg?oc=5",
+          "summary": "",
+          "source": "Vatican News",
+          "published": "2026-12-07T17:49:18+00:00"
+        },
+        {
+          "title": "»Shiyan 33«: Chinas Test einer Weltraumwaffe alarmiert die USA",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTlJDMHNETkNwcmp0b2JrM0RueVZ5eHpfXzdqTVN3aW5XeHpKNVI4Y3ZPVldWYXQyNXRpT1BoLUNVLVU1dXAzT3BqTXZnX2tfc3M1TmVRZC1EdVptR0x5VnpJSFJhN216NVNkcTdNMW5ZNGlSVUxlN1NCWEgwSTgyQ2tDWHZqemtrTkRZWDVOUy1hMXNSaElNTHk0d1I0dlBSb3ZZc1dXcVFabF9qa2hrT01MYTBtN1NYUHBMVzZDNHNKT1BSUFpqZElxWHJqQW11LTdRa0dCTmktdw?oc=5",
           "summary": "",
           "source": "Spiegel",
-          "published": "2026-12-07T17:59:00+00:00"
+          "published": "2026-12-07T17:22:00+00:00"
         },
         {
           "title": "„Die Flucht war akribisch geplant“ Mörderin tauscht Kleidung mit Tochter und bricht aus Gefängnis aus",
@@ -553,11 +651,11 @@
           "published": "2026-12-07T16:14:00+00:00"
         },
         {
-          "title": "China-Besuch: Johann Wadephul fordert in China mehr Druck auf Russland",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcU5VV1VNSzN4N1JJUGxlU0pmaGd6M0RxTjBtY2thTTBkdjU5SXBWSU1lZG9yeVZEV01kRkxnYzZBTHEtLTNZOEJZQnZreUxlN3lvMG92cXZYQ0NHRzh1UmVMVlc4THlBY3lla3RwY3NZMTNFaTZrdzJtUnRCSWg4QmdMNEdTbWotUUZmbTJQYjNpdw?oc=5",
+          "title": "Zerfall der Sowjetunion: Was Russland und die Ukraine 1991 unterschrieben",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaDgwLWFVb1pwNUNraEZhNkpOYUlLS3BDWXpkc2pId1A1MUlTZE1LSWVTRHdPbTRjb1g0Sm8yX1d6elVrMWZMVnBSVkl3ZVliZ1pfYVVQSWkxeUJOWVBLb19hRFlpQTJWOFdjLUN5Q19iMEVPUFgtOENNVktKUjJHRjJmNGJCb1p1bjZucUNCM3dkQm9FR004WlExR251aFN4Tzdxa1NSSi1RUGxTX08zNXU5V2pXdnd0ankw?oc=5",
           "summary": "",
-          "source": "DIE ZEIT",
-          "published": "2026-12-07T15:46:24+00:00"
+          "source": "Telepolis",
+          "published": "2026-12-07T16:10:00+00:00"
         },
         {
           "title": "Trotz Kritik aus Europa: Ukraine droht russischen Schiffen in neutralen Gewässern",
@@ -574,11 +672,11 @@
           "published": "2026-12-07T14:00:04+00:00"
         },
         {
-          "title": "Diese Boeing 757 des FBI transportierte Maduro – jetzt taucht sie plötzlich in Moskau auf",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEIxZUljdHFYREhaSWhpOFd4OWJVQmd6THFpcHNONUNzX2FXSXRyaDhlVTFlemZmQTB2OUd0emhxVDNJdHJfaVlNaWdVNmV3SHMxS0V2RTR0d2pXdHQwaGpLazVXbGQtN0RCWHBYR1c2QU91amUxczh6bnktSVRvNTJ3TnRIRXRVQ0NvWGhFUmlXaUJOSzgxTVl1Q1p4Zw?oc=5",
+          "title": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42RUdqakNxZDUza25JdWxGZmlDMVFncHRaNC1YUUs1RVUzdG1MZDNKV21TSGdiMmNSWl9qX3hoRTc5VnNSN3k2Q1dLRHhDdERsTEVEZ3BJUWx1RHBDaWo5UVpOMnprVnd6ckJPekFzZ2hQdlpYZTZ4UWFoTQ?oc=5",
           "summary": "",
-          "source": "aeroTELEGRAPH",
-          "published": "2026-12-07T13:29:27+00:00"
+          "source": "tagesschau.de",
+          "published": "2026-12-07T13:56:04+00:00"
         },
         {
           "title": "„Er schrie nicht“: Augenzeuge beschreibt die Hinrichtung durch US-Erschießungskommando",
@@ -602,6 +700,13 @@
           "published": "2026-12-07T12:07:00+00:00"
         },
         {
+          "title": "Neue Studie: Moderater Alkoholkonsum erneut mit niedriger Sterblichkeit verbunden",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUjRBeTBqWi1kMWN1OVlJRENmeFFlMWVNUHNJRVIzTDh1blBpSHpwUmI1aXd3WWp2ejJMWTRYQzNwYVZ2T1Z4MTJwb1JVYkt4TEx1MWJNWXFJczZNSktGZ1F0Q2E0bkozdkZtaERQcWhudG5xM1VhVS0zTXVUOGROb0JWTHEwRWRuX3VVREZQRTNLclRuZjhfMGc3NjFGRi1GM2R5M3YxbnRiNlJYUzhSMEJBVDFtOTZhNzJaVURjc0ZsaDg?oc=5",
+          "summary": "",
+          "source": "Spektrum der Wissenschaft",
+          "published": "2026-12-07T12:00:50+00:00"
+        },
+        {
           "title": "Nahost-Reise: Steinmeier prangert internationale »Brutalität und Böswilligkeit« an",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjBxS1p6bzNONk8wT3YwcFZSTnJMRS1iSllPbllkVE9ndWJHaUtlYWdRZDJVRXVxNmQxMC1IS2FxaDllRnJwOGU3SDNGZXdCRHY0YnMyeW1IMnFxVW5EbzVQbDMzM19XZkdoRkVBRUZsSHFyTDZxOHlxeHhIbU1VSkxDSzlqOGxGZ1ZoR1pDUGdlX3VYelFveEl1VkFFanFmRS1LVE9PVHM0eUR4dHo5b0FGOVA2azQ?oc=5",
           "summary": "",
@@ -614,20 +719,6 @@
           "summary": "",
           "source": "Vatican News",
           "published": "2026-12-07T11:05:31+00:00"
-        },
-        {
-          "title": "Niederlande: Großbrand mit Wasserstoff legt zeitweise Hafen von Rotterdam lahm",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS2xCamk2STBQUDdoM3hyTlpaV05nWXNVZUU4aWgtY3J5cEFUdlVobkloMl9RdXdtODkyV214LXR3ejZERjlHZThOSHltLUdjZHJrLTlaQzYzbkllbi01YkszTDBvYUF3TVVmcmczekxoakdWV3c3eGVTR25RRlBJYlZjZ3VGVnR1eHhLT3FYcmtsQ1hjLW9ndi1QNEc2bWMwNmI4TFNScE51TnlEVzRUclhCWTVuSmlpMExyR3ZtQTJialpGVFR1Z0ZySlkyTWpmWkc1ZE1sTzJ6a1BX?oc=5",
-          "summary": "",
-          "source": "Handelsblatt",
-          "published": "2026-12-07T11:05:01+00:00"
-        },
-        {
-          "title": "Begegnung mit dem Teufel: Papst Franziskus’ Tagebuch sorgt für Aufsehen",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaVBlN2dhRmsxVmktMVkwbTRKVHVpaUxCQXRFZTBLS1ZKZWdFYzRUMHhSR1Z2dmNERDdsUW9XQWw2eVRnTXFMUlp3ekJ6UEs0bkpYS2hfVHJsSDlHU2lscFpZS2pDZFZjdFpKSDY3ZnRGZ3JwNzdGZXY5Q1NBbWVXZDktYVNjb3E1bm82bEY1RV9FVTVOUlZIMUtCX2tHcWZiaWM1dmZDMy1iQQ?oc=5",
-          "summary": "",
-          "source": "Kölner Stadt-Anzeiger",
-          "published": "2026-12-07T10:54:16+00:00"
         },
         {
           "title": "Vereinte Nationen: UN bitten um 37 Milliarden US-Dollar für humanitäre Hilfe",
@@ -644,25 +735,11 @@
           "published": "2026-12-07T10:29:00+00:00"
         },
         {
-          "title": "Rätselhaftes Verschwinden der MH370: Neue Suche im Indischen Ozean gestartet",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnJjUFJzbWtlUWVMOXptU0xsTkJ3OHBCUEk2UXV6UnROTHMxalRtdUJYbnB3WmhlYnhQVXNpSGNNMFhaaHhiOS1HSjRETFp1UmJWV2pYUWVubDd1dWtOenMybVY0c2RrZDlud0d2TUhBZGdUaXVhZGx6OXdFeG5CdndvVTVkdkc2MWk5N3gzVDhwRHB4dUNOa29Temc0cnd3cGx5cFgwNkRiZzg5N0FmT3V1Sm5UbGd0b2dCMlYtbmZ4NFE?oc=5",
-          "summary": "",
-          "source": "WEB.DE",
-          "published": "2026-12-07T10:23:48+00:00"
-        },
-        {
           "title": "Diözese dankt \"Frau Nikolaus\" – und erntet scharfe Kritik",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM1NrOS1Vajh1SVhYM2E0TGZrNzU2YVZ6bkpBdllOYVBJcXJsWGpWNHRJMFNya3VMUUdGcy1DVmhQVlNrZGV5cUF6TnR5Mi1MOUQxSlZxaU1uWE5JcmtqTVBNRmlOMG9TMUhpVUUxVWNmZ0FoYnF6RFlmVVEzN0tqLWszRXpFVGZEZWhPczk2YWx6bGhKd2NsSU9KTEVqakRpV0Fr?oc=5",
           "summary": "",
-          "source": "Katholisch.de",
+          "source": "katholisch.de",
           "published": "2026-12-07T09:30:22+00:00"
-        },
-        {
-          "title": "Neue EU-Regeln greifen: Was sich 2027 bei Überweisungen ändert",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMmlqWHVtaHRTZ0E1eDk5S1VOSW9TejJPME5HYjR0V0p4V2RPWHdGWWJiMy1yS0txR3lLSzdlWEQwWEozUkZkcVlkOUFiSHAyVGxBdjlyTjBtSTlVSXJHbmc2QkJla1VUX3QydldyN09nM1luV3h1TEE2N0pnQ2VsT2diU29WUmdHbTZFcjhrdjRCQ0NPWmlKZ0IzTkVQbS14UVNTLWxDTDQ2aU1pQ0JEOGdRbXMza1dvanNiUnZxVkUwYjZaVnMzN2dnMXlMSTVNcE1KaGNvME5Na0JmX2M3VmZNMEk?oc=5",
-          "summary": "",
-          "source": "CHIP",
-          "published": "2026-12-07T08:35:00+00:00"
         },
         {
           "title": "Bissspuren bringen Gewissheit: Junger Surfer (†22) ist einem Weißen Hai zum Opfer gefallen",
@@ -686,46 +763,11 @@
           "published": "2026-12-07T06:02:20+00:00"
         },
         {
-          "title": "Tornado reißt Häuser weg: Siloam Springs erlebt zehn Sekunden Chaos - viele Menschen werden verletzt",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtTjhZRWtaUkh5ejBRbmRQS1lORXlIcm9LUWg0a1pmak9DX1h4Znc4ZUtPN2Z5QmluaDQxd1M0Zm5NcXd4bU5INXlyNGwzMU43a1lOWHIyMWxGQXNVOU41Um5hREpEVEpGLThPalhSM3phcHVWYmc?oc=5",
-          "summary": "",
-          "source": "tagesschau.de",
-          "published": "2026-12-07T06:01:56+00:00"
-        },
-        {
           "title": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WOHNMSVNGMElnbmFMckU0d1N2NzlUeFZHY2pueWlQb2E3dEJsTWl5MUJUZldYdEY5RFNsdXFpcG1XY2N5SW1RTUNNVHZ6bVJxTl9OMVdRdE4xS2xFZjNpYlVRVnhQS3NaakV2LWlLSEtIVFh1SVN6R0FvOWs?oc=5",
           "summary": "",
           "source": "tagesschau.de",
           "published": "2026-12-07T02:05:00+00:00"
-        },
-        {
-          "title": "Ein Soldat verblutet langsam. In Russland nennen sie es „auslaufen“",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakhXbmJWTzRXN3FtQjB6dldJeFd5eG4xWVo4TmNFT29KLXc4RlFkZHBPTTlaM1ZSNXI1T1pHNExvWi1SVTktbG1oQUZJRlYtX3hacU1hR05BYndJb3YwZUo1cjF5S0I2aEs4R2VoeGJ2TTBWX0wtc1NkYVNfWjU1S1A5eWs2bHpmdmdfcEItaENoSk16ODQ4MWZqMlhIbHFCXzFlNkxmYjBVdUd5MWM3c1FQdDk0bDg3RkpndU9B?oc=5",
-          "summary": "",
-          "source": "STERN.de",
-          "published": "2026-12-06T19:00:00+00:00"
-        },
-        {
-          "title": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91Ym43VEVSMFQxYThPaTlIZ2xpZzNrQllhTjl5bmZCNHBpYVRJTVhUNlc2TmZUS0JJY0xyM3Y0NnV0aXNraUVQeVJiTHhaYmdHTkhNZXZBeEdGakJCRzhLZFRmMUFKUGRGS2phT0VpN0ZkVnNf?oc=5",
-          "summary": "",
-          "source": "tagesschau.de",
-          "published": "2026-12-06T18:44:37+00:00"
-        },
-        {
-          "title": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSWpVU3duQVRsYWlDcW9zYVhmSWt6SWpfcGZuSXd2TFFsUFFzT1d0dWtKbzl5ZmZ3M3Jld3o4YUN0dFZULTNLWEFiVkt4eWc4TmVncldUZFZOTjE0MlFxT05mSmUzekpNYXc1d2NGNmNQYTRSemxqZ1hhLTNKVVRRRElETThnSzg?oc=5",
-          "summary": "",
-          "source": "tagesschau.de",
-          "published": "2026-12-06T17:45:00+00:00"
-        },
-        {
-          "title": "Faisaliah Tower in Riad getroffen: Explosion an Wolkenkratzer in Saudi-Arabien",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWFJnNVN2Qlo2MUVkUDg0M1VCbXFjb2hYVDNjMnUwNE0zNGFsM2ZrUUFVUGMwNU5uMUVldmlHWkRIak1qNGFKSU5iSG5OemM4QlBRaU1JZFg0aVE1NGgzdXp1MFJGSW9vcUZETjd3M0V4dmtTR1JSaENiVXE4MkZRR3FTSnc0VkZfTmFtaW1yNEVkWUlUSUxNbXRtdDVtQ3c2N2NxeUdzRXdVeHBrUlIzYzZrc0FhdjdVZFRGaVpIc3ZQSFNubExOTlRZZzU5UmYyQXJLbjc3ZDVSLXZ5ZU9DWnpxZDY5MUoxZENTemRGRQ?oc=5",
-          "summary": "",
-          "source": "BILD",
-          "published": "2026-12-06T16:56:22+00:00"
         },
         {
           "title": "Spaziergänger reiben sich die Augen, als sie sehen, wer da zwischen zwei Felsspalten steckt",
@@ -740,48 +782,6 @@
           "summary": "",
           "source": "TAG24",
           "published": "2026-12-06T15:15:00+00:00"
-        },
-        {
-          "title": "Ärmelkanal: Mehr als 800 Migranten erreichen Großbritannien über Ärmelkanal",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnk1clctUGxrUGoyRmVlTUw2QTk3OTZNUk43UHpNRzFuY0hkUHdaY096UjJqclpoSkdpckJjcEtKYmRwWG51MFNRQ0taQTE4N1JQUDlUaUlTNFNRYjFFOUhsa1RkV3VVM2QyaDN2VDNDeURIcGdxakJSM0ExUkVRdV80TDFSYXY5QnhXeEJEMlBoSTZwT0F3TTMwZ3lfSkhlMGJHb0ZxNEpZUm9tbUFDUGZB?oc=5",
-          "summary": "",
-          "source": "DIE ZEIT",
-          "published": "2026-12-06T13:38:13+00:00"
-        },
-        {
-          "title": "Nach parteiinterner Kritik – US-Demokratenchef Schumer kündigt Rückzug an",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObFEzYm5xcktfQlk2VTlrWVBWTVFVbEU1VEJhOERIT284SThiRFh4OGlSa3ljdHVYWFNybEJObFF1eFA5d1Zvck1FWHFsdlcwSlZKR0k3Q2JUb1JYZkZTV0FjVHVCOEd2YUtxdzl0QkJ4YmEyT1BPRnpVWHRoZk52ZDI3UGtnTHJxNS1aN3RRQ1hGY05oNDRTTmZZLTcyaFVDVWVsdEpQOEo0VVl2UUFyVkFydENCYTh3MXZRdlktYURFMjlneGhSYy1BQzhpU0JBbW5vSkpFM0ZiTXFXTGpReGZWR01JNmM?oc=5",
-          "summary": "",
-          "source": "WELT",
-          "published": "2026-12-06T13:24:57+00:00"
-        },
-        {
-          "title": "Irre Klage in den USA: Frau schläft auf OP-Tisch ein und wacht mit schwersten Verbrennungen wieder auf",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmtvcG5vcTMxcGhSZkM4aWRtRkJQUDctT0k3YjRZYmRZZzFrenpheldwWjhIRkdRallpT0JoT1JySEx5RUZMd2tSdGhRQlZVbS05SlpMcFlZZnRrajNGTENUSkw2d2Jfdk52LTc4QUx0VDlnRFBzeFl0c0JfMll5LWpRMVdDX0tKR2lhOV9WXzdvR1pTdVQ1NEhmR0J3clJoZE1qTEpna1o2Qm5JYWtNU25NQnZBZGdxTm9HblZPSGxfeElE?oc=5",
-          "summary": "",
-          "source": "TAG24",
-          "published": "2026-12-06T11:00:03+00:00"
-        },
-        {
-          "title": "Russland greift Region Saporischschja an: 5 Tote, 40 Verletzte",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbmRxbVdNWG1meEZNYWQyS0VQbHplcnlFTm9OTUVFOFNaUFV1S2RsaVQ5WlVMeWZpWWYzUWg5MDYzYTUwQXozYVktYnBiVWpHaW5lVkltblNDM2hhMWh5UW51QTZjQWt4Zm93Q0FVMWlndzlfanllUmg1MXJnN2pmdTZNa1dZZ2JqS2V4dU9yOTlFNHNiVmZrVnpkS2pqUm8za0VMVVNn?oc=5",
-          "summary": "",
-          "source": "Euronews.com",
-          "published": "2026-12-06T10:28:59+00:00"
-        },
-        {
-          "title": "\"Gewisse Panik\" in Russland: Nach Explosion im Atomzentrum – Veranstaltungen abgesagt",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb1NXd1ZsVF9qYnRBYWNrUUVwa2E2cFZxOUNhOUtzTDJRMENNTHlXYWVQcnhwSkgyU08taFEyUnBWN1Q5d0ZmNGZERGdIRXRfcDhKNFZ6WkpBTFJZS0hOQ0V3cXplNF92ZHlxTVA1TjFtWnNVU1M0NWZBcGJmYWJxbk9VMkJ4MnV3dUpDWUhGV2RIRV82Y0FwRzFCcnFPbE9CdVZvQ213VG1WckVDRE9tMkM3RUgzaFI1VGxMbGVnZDE5aU5NTm9ETlRhdERkVVZyYVF6aGNoUVNBczhhT3c?oc=5",
-          "summary": "",
-          "source": "T-Online",
-          "published": "2026-12-06T08:30:09+00:00"
-        },
-        {
-          "title": "„Wir sind schockiert“: Besucher sorgen an frisch sanierter Berghütte für Empörung",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObEc1R0x6WldRMUQ0LUhEbGtNRUt6TWZMa2w4Q1RiYWFEZm9LR0w0ekgzVG5UVWFnYVFZZW8tQnh5Ml9YLXBrOU1hcGM1NUtDZXQ2Q2Z4YjFCNHNWTXAzSWwtVnJ3Z2k1TTZrX1VjU0JOVzRZOUx0cTJsSHhBLW9aOEstMGZJNHhhUWdwbUJvMmJBTlhrYTN6YWp5ZUwtZ0oyNjhmNDFCd21hLWZLRGItV01RTDQzLTlURWVWY1otLXI1bzRFV1VCOTRBblE?oc=5",
-          "summary": "",
-          "source": "Rosenheim24",
-          "published": "2026-12-06T06:32:02+00:00"
         }
       ]
     },
@@ -790,6 +790,76 @@
       "title": "Spandau & Falkensee",
       "days": 7,
       "items": [
+        {
+          "title": "HSG Hanau trennt sich zum Saisonende von Axel Spandau",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdjF3cUM4Y3Y5VFZuWGFJWVhGTEpBcUtFNVZLdlZnSGJFcUlxTVdnbmhEUHEyMU1wZ3FWeXFURUhsWm5MN2NJTGd0MlB6STkxbG5GcHJVT0tDOWlQUlpacXlLS3pXdWYycVYza0dXZUdBMnQ2Znd1QzNqZEJXWEVWTG1kNVh6ZVV2RjFIek81NWpQenNwN2VaaWE0dnlIdzhZS0UtaEtKMnIwWk9ELTYxZlRiVzNjZE93WXg1eQ?oc=5",
+          "summary": "",
+          "source": "Gießener Allgemeine",
+          "published": "2026-12-08T15:12:58+00:00"
+        },
+        {
+          "title": "Auto kracht in Spandau auf Gehweg: Fußgängerin mit Kinderwagen erfasst",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZjFxSWNxS0dtcXZuYVREWGJPV3h5TG9oQm5qdThBZ2VMWVZzQnhoQ1FZXzJrMXU4OWM0dkFBOXkxSjh0VGxMYW15OWNiX281LTJGQ2Y0bWxvUHgtektfUEwyQjhFay1JOUFEQm1YUXladXlQR1FNdWhGd1VNTW9KbG1JMVdrS0VTZ1Q1ZTdXMXFINTYtQ0ZuSGIzdEJHR3FUSnFSM3lFNU9kQmFvZlNUNVN4VVNWYjFKanZWT3J3?oc=5",
+          "summary": "",
+          "source": "TAG24",
+          "published": "2026-12-08T13:11:00+00:00"
+        },
+        {
+          "title": "Wohin mit dem Hundekot? Dieses Berliner Rathaus befüllt die Spender nicht mehr – aus diesen Gründen",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZm45NFVPZHVGbWlVejVIZUJEV1BCUkpiZmJoUnN2dVMxX05rVmtFb25lTERpYzFqY2o5X0llaURoNjE1bWI4V0hXM1VzZFo4VWV3M2xET2N1Yi1jSnJSc2NsQjd6eXBiZTFvc2thakhFV2Vha2xlVGVwZ0o5VlBLLUFRcHlrY1hrTWNiX0t4eFdoMUdkWHZGUEhiZ1dEX0l2UEZXUS12NVU0aC0tcnhWbzBibFpDXzluMHNzSkFJT3pCNnhyTXUtWDhhY3oxakVMZlBiVDlBbU5kaHh4SXJyVTRvX2c?oc=5",
+          "summary": "",
+          "source": "Tagesspiegel",
+          "published": "2026-12-08T12:48:24+00:00"
+        },
+        {
+          "title": "Polizei-News Berlin-Spandau, 08.12.2026: Fußgängerin bei Unfall verletzt",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQkppNl9BOGhtRXd1WC1fWkRTRnBuOG9RX3V6NFhaMWt1WHQ3eTk1RVZ2NFZJNVdWZFIyM0JFZVlhU3ZfZ1J3S3ZUbUJnWENlTjRTZ2tuS0d3VGJKWGc3RG54eTl3dFBQRHNmZVNXTmxoYWU2OHRCaG9IeHVSNlFyWF8wek5nVHBoRVV5YnA3bTE0UXdVY280Uy1iTVVYYnR0NTMtOA?oc=5",
+          "summary": "",
+          "source": "News.de",
+          "published": "2026-12-08T11:51:02+00:00"
+        },
+        {
+          "title": "Spandau: Pkw schleudert nach Unfall auf Gehweg – Mutter mit Kinderwagen erfasst",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjVCLW5qbHJ6THlJa0R0a3NkX0MwekRQajFhOUJtY29TOUxRbTE3MXAzWGdVUC1FbzJFX0pKWWlreC1nUUhIa3hwZ3lXYTkwVG9ZbURKRlpObXBPdGJPNUhJSFZSZGRpMjNYMTg3Zng2R0Flb29jQjgxRFpDWVBHTjV4ZXJVRDd6SXJXZ3dNRThkSEhqVWo2eXZyZjRJU1dBWWRMTTA3RWRuS1kxaTVJMURpQ25TYWVxN0F4TkZEeksweTlsZVJ3Tk5Eb2dqSkE?oc=5",
+          "summary": "",
+          "source": "Berliner Morgenpost",
+          "published": "2026-12-08T11:18:53+00:00"
+        },
+        {
+          "title": "Berlin, News, Regional: Fußgängerin bei Verkehrsunfall in Spandau verletzt - tixio",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGtSM2xXd3NjeHhIVmwtNjdqVS1WRVJnZXB2anBwaTJxemREalp0eVh5MTd2MGJ0eklMdVp3SkQyR293NVJFd1dmc2ptRm0zWEszXzlqdnIwM25PVVExbGhQSkxzVURSeXgwSVdrQmdPb2xIczdrREFQNDFSNm93UUI1dnRyeUR5V0tpWmZsbw?oc=5",
+          "summary": "",
+          "source": "tixio - Nachrichten",
+          "published": "2026-12-08T11:18:12+00:00"
+        },
+        {
+          "title": "Fußgängerin bei Verkehrsunfall in Spandau verletzt",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMUQ1OU84LURaQjlnTnI5V0RJM2JjSUI3TXpUeHlRMnp5U18yeTlOcF9feXAzeEl6ek5TZjZsNWNUNlNXQVFiOHFDZXJaSkV0YllmVFFacnNNYVlTdlI0aXVXLVF1b1JBX2xnWjBOM2NZMXBjdzJqZVlkT1B0VTgybXdwQWQ5VGVSSVpxQ1hKamZfYnRhTnJGbXRrcjBFV3Yw?oc=5",
+          "summary": "",
+          "source": "nachrichten-heute.net",
+          "published": "2026-12-08T11:15:06+00:00"
+        },
+        {
+          "title": "Polizei-News Havelland, 08.12.2026: Wildunfall mit Reh und weitere Fälle",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3hPVElBXzg2dVd2UjQ2Ql8wYTZUN0p1cU83MzQzX2NCNnI2OUVWVmM1YjFzeHJnay1KZnVZXzJQbTBTZFRnZDRTUkVrNVFabHkwZVQ5WWhpNEJLR0JLYk16ZURfUFg2RlBoTzZUbk84R2pGeXhYWkx1VUpONWtpR2xlMXBuaWNKRHlIUnVMZkZVc29DWGVkTVZtYkwtSk9SNWtRRXVjWkVsZw?oc=5",
+          "summary": "",
+          "source": "News.de",
+          "published": "2026-12-08T09:21:01+00:00"
+        },
+        {
+          "title": "Besuch beim Nobelpreisträger + Vom Musterschüler zum Angeklagten + Rücktritt vom Rücktritt",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdkNBTG1FRjBuejAyT2c3bGt5SVptYW1iQnliVkJrM0ozUE1RdGhueW1mN04xbE9BQjlkZDUyX2xPSndjRzkzMEp6cmdzS2I4UnpPdUE2NGVfRnAtUXpRUVdSdkdEZXRCQTdfZkJUZGxTamM4Q0xBeUJzcnNYYm8yS3E1enY1Z2w3R2RCTmthZHVEM2kxQlJEbHNLcWYtQVZRZjdQd2xCcURBNWVZdkVQUkxKeGd1Ukp1VUw4WUtYVHVJRHRSaE1aYWg5VjdoS3VKVHFhbC02MzczakQ1M0xRTHpKZUJHU2hSTG1GTlNjSzc2RjlkRHhrdVpn0gGWAkFVX3lxTE1OekhIRWJTTEc1MmVJcDd0N0pvSEdMYUxRdkhKSGI0cUYzek4yeEtqcWtKdEwzckk5dU1kcFRMUjh1UFR4a1REcWFJZ0g2UFhFdUhtNmtHTXJkUHI2Wmkxc0p5YjVDaXc0ejJEbTBCUFlEQW1TcnZtaHlKSm5SNnJIN2ROWk96SGk4UTJQbDFPSTh3RV9MQVlsYmlrRWp6VXVaQUJTY3Rxd1hKM1M0SG44MUplR3RTQzJESnRvaGI5N2syVV8tV1FlVmFTZF9UQlVyUFpidXZ0Vk5HWHFjSFhRcUtwbWJyU3d6X1RqUHljczlNZElUN092dXk0U2Y2ODJIai13TUVQMUxySV91S1dRaU5jSExB?oc=5",
+          "summary": "",
+          "source": "Märkische Allgemeine Zeitung",
+          "published": "2026-12-08T03:52:39+00:00"
+        },
+        {
+          "title": "Kleingärten geräumt + Nobelpreisträger mit Enkelin zur Preisverleihung + Nachhilfe-Tipps",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPem9SM1lJWm5JQm16QjRmSXF4NEFaMnR2UjFxc0Q3WXdPYW5FdHc4c01TX19NV2g2dHVsQWpoQUo0VzRSWURJcC1zNHp0bncxMjdEQ2RVaWFodkVQMF9FRzdVbENoSmk3NmhUblZTNEVZek1DaG5PV2tBRkk1eFFraU5ZbDVKYnlZMVVndUk1Rkd6VTZnbWdCVmZNZE5zbkFUN1Qycjg5YzNhZmJvQmdRcm5uREsxR2puUE56bE0xUXhkZElqc29XVGpMZGp3SjJkRVZSR0NiV1NGN0c0NXBObFMxeEpGWGdhd2FRaXpWQ2FmdV9aR0RQRG1uaG5fUXNGUTY40gGfAkFVX3lxTE1qVW1Eem1NZFdGdVVKQ1VOTzJmcWNOQmFJSDdMbk9fbllaMURKLU9Pby1fd0lTeWdFQzhVN2prZEtBSktYbWRjblpaQ3NzbEdMc2s2Q0JobFQxSW9Qd1NFQ3UtVDZoUlF1Ymd2RUlTVmo5c1FiTlhUaHd6RWh1WTdMN29CR19QOC1CVXVrVVpJT1dDNWRlRWhNVVFLNHlVVzJDaGI3V3YxN2o5dUdEWUh5WWdCSXZTM0dJWFB4UDQweDh2UWVQb2FNOTltdzJUMV81RmprS1o2TWNSNnVWRFVXY0ZzaVZ3eHpDVnBiNzEtbzAwNGc5dWJwYXVqMmlCS1hVdUlRcFIwLUNNSm1rdUhjZE9VRmZaRDFubEYxdGhv?oc=5",
+          "summary": "",
+          "source": "Märkische Allgemeine Zeitung",
+          "published": "2026-12-08T03:52:04+00:00"
+        },
         {
           "title": "Falkensee - Zwangsräumung Kleingartenanlage „Fasanenaue“",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjVILTZIS2VXY1Y1NGlYRmluLXdZa2VhZTVjVklKZzNqT0F1RUtTa0NLbVViX3lUb2tBZ0xqdkNUQ2RTSTNCRHJCLWtPQldKdUFOdzI5Q3M0OUpMYUpHWWtnQ09Ra2p4YnV5SGVYVFRiaUJBSDg1SFpvSUhEbTJBYU9NZ2NGM2x2NWZqYlRGSW5wQVBfWERGa0JLdEozdVh5bUYxbnFldkJYak91cDNBN2lQR3hib1JqdXhPZnYyQVRIQQ?oc=5",
@@ -931,6 +1001,13 @@
           "published": "2026-12-04T13:04:07+00:00"
         },
         {
+          "title": "Havelländer Weg auf dem Prüfstand + Große TSV-Weihnachtsgala + Gewerbeflächen im Merlin-Quartier",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSEpfWVYybk9YWnRPX0lJOGItNnBCdHY4VldXOFQ2VDg0SnZaanRsZE9kVmhYSkFPazZuMDVvSkRQdUtPaGRLUXZHYnVVeEFvYVFySEkxQlJ3RU9EMnRaVHdMM04zcEJVcHg1N0FncUVhQkxUNFZTOHVxYzhjdXVWMTloMVRZZm1MTDNUZXBKNmpBZUpCVWNQVmNmNXduTXlyMi00MlVfSXdXWHRWMDJhVHdka3Uza2RYVnBLRDFyNUJRbk1TY2FfSk1nOENzNW43eXZxYndDWGJKRHJhRksyaW5PTldtaTItdm5Jek9kVlkxbjItMUxnNTlpaVdnUi1XamU2ZUV1NWN1UDcxbWtV0gGrAkFVX3lxTE5wNmx5SGNubm8tcTRQRHJkQ0FLMWNvTmJsak9VMnItZHlRbXY3M0JxY0NjNFluWTA2ek9LRXhaNnByQjdCZW9OWFhiVVR6RFlQUndpNzhPVkJVVkZTZkQ2bEE5cTNtbFJUbTA1ZkpydnQ5OUJzX1VHR1Fuc0JPekVRRHV4ZXM4RU1VX3BnWVFXTVpVd3B6OGJDVjFoWnpNMUZmV1NYeVduVWZ3dTMwX3VaM25PU1ZzbU5TY2ZQT25LUW96RldKT1JVbEtHYWV6SDRySHloV016bXBmanc1TzhFX1NqYWY4U2x1V3lrN09zNi1xaWp2dmJUSXJCWTJnNEt6QnBfMFZVdWQyYTZFanlYWC1qQXF0bG1pZ3phSzhTUVRBMmJaUm91T1pN?oc=5",
+          "summary": "",
+          "source": "Märkische Allgemeine Zeitung",
+          "published": "2026-12-04T03:52:29+00:00"
+        },
+        {
           "title": "Lohnstreit eskaliert tödlich: Firmenchef aus Spandau in Waldgrube verscharrt",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXNrZkFFSGdTNGlDMmI0OU44OFlIVW9fTWZEYkN5U0xGd3JMU0Y3aGZLUlFmdE1RelloXzhJYllJOVdZNnRxX2NadVByNHpsZlFrbUNvb1pfSXBtVWRzZzY5NjRnbkZRYVRrdjhDbVFoeWxxbEFQNUItVFIwLXIxYl9mYUVQU2w3azU3ZGJoeVRkTUZKOTRvZDBXTEgyTmlIcC13bm9Oc0tQN3gx?oc=5",
           "summary": "",
@@ -973,11 +1050,11 @@
           "published": "2026-12-03T11:04:54+00:00"
         },
         {
-          "title": "Eintracht Spandau vs E WIE EINFACH E-SPORTS 1–0 | PRM 1st Division 2024 Spring Week 6",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNzBna1A0eTdDOHVlWFFqa0NhRzNNUG9UaVF6akh3OWZIWEdiblBjUE9NWWpkYm91cXRpaVhSWmJqaEJJd2dTU1lmQTlEbzVJNDhsSHdtRDZKVExuX2NULWE1Rm5IZFljRmhXbVBuMkVpYm9lMDlIM3hrSUFfYkE4aFB2c1cybjZXbDhuaHN6TzVaWktacWdGd01VVVpDTHA4WVY1dzRXNG1KZGxGSXg4T0E0LUMwZU1Tb0Q2TDBnNjRHUktaeEdVZWF2VG0?oc=5",
+          "title": "Tödlicher Einsatz in Spandau, Zwei Tote: Mordkommission ermittelt",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUUsxd3A3Q0ZtZTlkUkhvTzVSX2VDaVRUcFUyWk1ZUTBhd3ctc0lWbUpmQWptWkNvWFVLa2tPaFctTkpzbzZwM2l1NFBYUTdBZUJCNUFKMGZtQXFXcl9Ia0cxQ0oxRk0wLXlBZTU5SWxSLVJHQmF6X0dvMW12bTZ3UlZEa1VfVHhveUdVTGFlcEFVWjNXdDJ6ODNJb09qa2kwa3I0?oc=5",
           "summary": "",
-          "source": "Sheep Esports",
-          "published": "2026-12-03T09:48:05+00:00"
+          "source": "TV Berlin",
+          "published": "2026-12-03T01:59:37+00:00"
         },
         {
           "title": "Spandau - Mordkommission ermittelt nach Tötungsdelikt | rbb",
@@ -1029,25 +1106,11 @@
           "published": "2026-12-02T13:56:21+00:00"
         },
         {
-          "title": "Berlin-Spandau: Polizei schießt 38-Jährigen ins Bein",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdElITWN0R0lVTnpRNFZocmdYMEJWQnlvbUFsQjVPenUxR0tkcUdlNnZFZWpqMXNsc195S3hWNzc4VkE5X3Z0eXFIcVJ3cDBsTEcyYkV5SmJZZ1hoQjRMdUpqTHg3WmE2aFZ2NzBQU2NVTVVRTExGLWJ6S0FBRXpWWjF6SHlLakhJVTNZbGUzT3RkSDhFbldHUTNHY1BhNWgzZTJaemFmRER5d2lMWHc?oc=5",
-          "summary": "",
-          "source": "AD HOC NEWS",
-          "published": "2026-12-02T13:56:21+00:00"
-        },
-        {
           "title": "Polizei-News Berlin-Spandau, 02.12.2026: Zwei Menschen in Wohnung verstorben - Mordkommission ermittelt",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVNFSmI4dkEtRk9ncmttQVpPQW93Z25SNkxWT2xuaU1TNlNzRGY3UWhlMFRIcF9iY2U2bmZuRk80UzVTdW1aaURYODhwRFlOT0ZIRTZxQTAwRDExX3E3dC1LX3FkaTl4bzZIcVFlenBsYTR4ZXphT0ZraWhEaThnLUJkd19nMU1qVUR4clQ4Vl9ObUw2QmNjTk1Oem8?oc=5",
           "summary": "",
           "source": "News.de",
           "published": "2026-12-02T13:51:02+00:00"
-        },
-        {
-          "title": "„Mit erheblichen Stichverletzungen“ Zwei Tote in Berliner Wohnung entdeckt – Polizei schießt auf Mann",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTzhBVnFySUtpcHlxMk1UTkNINlFLTjFXOUk1RnRBNmQtZmQteXpVUnVkcFc2YXc2ODhYcGFBSTRJbW4yQ2hGSmJFS0V5dVlHZnJfWi1oeVRFajF0Q1F0d0VaWGFpRkxWelR5X3ppVTNoM0pVeERES0pXd0tIcDFCN2xud042eUJZcEFTWFFsMUFfcmF6T1dCbWg4UTNYUEpT?oc=5",
-          "summary": "",
-          "source": "Tagesspiegel",
-          "published": "2026-12-02T13:45:00+00:00"
         },
         {
           "title": "Berlin, News, Regional: Unfall mit mutmaßlich getuntem E-Scooter in Berlin-Hakenfelde - tixio",
@@ -1064,25 +1127,11 @@
           "published": "2026-12-02T13:23:00+00:00"
         },
         {
-          "title": "Berlin-Spandau: Polizei erschießt Mann nach Fund von zwei Toten",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3BKNUFLQ3p5S3BiR09YY2VuR1JKREtJOEVMbWUtRWNFenNPeTJsT29kZDBxdUVvR0NqMjRXdkY4ZTZCT09SQUVxX3pfa2hFUFNjWXJ4NGotWUFNbmlJUzRpeEZNTXFDMHhva0NpSnJ5dzFwdms0RXVEdGVqdmdySUE3V1Bhel9ZODM0U2tzU21KTERpeHhMNGN6R2RiT3EtUHRVN2F4a3FlMk4xUktBNjE5Q3hFNWx5WGpJ?oc=5",
-          "summary": "",
-          "source": "AD HOC NEWS",
-          "published": "2026-12-02T13:21:11+00:00"
-        },
-        {
           "title": "Was ist in Berlin-Haselhorst passiert? Zwei Tote in Wohnung, Polizei schießt auf Mann auf Balkon",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEJrT2tCX2FMZW50U0xOZHBobWZNQjVyNnI3clBENjNNMFMxeUZrX1pINjlQVlRPbng0aXFfdHRNYjZQQjhWS0RERy1wa0pxWjR1VkMtSUI4SXhycEQzdjlybFhYMFJTcFd3TFBEd1NZS0phQ0hkQ2t6d0pBX1VWcXJEdDQzQ1RxLVk2NzAzbWNXRzFKSElZTTNySWN2RjZKYVluMmx6SnpNN2RXeUc2YkhoSWgwaU5BWGh5dEpB?oc=5",
           "summary": "",
           "source": "Nacionale",
           "published": "2026-12-02T12:41:09+00:00"
-        },
-        {
-          "title": "Berlin-Spandau: Polizei schießt Mann nach zwei Toten ins Bein",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSU1XQW9EeWpTQVVNQUUteVRvZHJ3cWduTno1Umh1QWNRTjMtU1R1dWl1dFpoQWVibFhPNE1yN2MzSVpqcHN3VHgyb3NkSzk3S3NsZmVVcVVmcVlMRTlEaFgtckRwWUFaYzAtMkdCU1MzWFBDQ013anYxZXlPZHQ2b1FYS2VWS3ozU3BWcjBaaVU3Y01OMGVGZWx4ck94VjZDQklXcExZTFh4ck9vWmE0TjlOSXRrTll4?oc=5",
-          "summary": "",
-          "source": "AD HOC NEWS",
-          "published": "2026-12-02T12:33:58+00:00"
         },
         {
           "title": "Polizeimeldung Berlin-Spandau, 02.12.2026: Unfall mit mutmaßlich getuntem E-Scooter",
@@ -1134,11 +1183,11 @@
           "published": "2026-12-02T08:17:45+00:00"
         },
         {
-          "title": "Zwei Tote in Spandauer Wohnung - Verdächtiger auf Balkon",
+          "title": "Polizei ermittelt: Zwei Tote in Spandauer Wohnung - Verdächtiger auf Balkon",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnN0MmhUM1hWQjdmTThWb1VqVjZKX2JXWUZCellaTExhR1dqZ2hlM2dUTV9IdURROUIwN1FtMHczeUI1MnBLc3ZTZEpaS2R5WHMwMzJCTjdwT2JVblpUeU9QbFdjODJoN0ZsNUYxMzVtUHQ1c3J6SWZzb1h2czBtLV9zQ0JNb0czMTdHYTBzSHZ2NnRVWDh4WDUzOHpkT0RCbVE?oc=5",
           "summary": "",
           "source": "n-tv.de",
-          "published": "2026-12-02T07:31:00+00:00"
+          "published": "2026-12-02T07:31:01+00:00"
         },
         {
           "title": "Zwei Tote in Wohnung in Spandau aufgefunden: Polizei schießt auf Mann",
@@ -1190,6 +1239,13 @@
           "published": "2026-12-02T06:28:02+00:00"
         },
         {
+          "title": "Berlin-Spandau: Polizei erschießt Mann nach zwei Toten",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUlJ0X094SHZERzFZWVR2SDA5eUp1N1dTenNwdWtrbC1qNmNwYmZVTUxPbWZpV1hLLWFDaExQWHBmVWt6NGNuS1FaeHIzcDh4SDUtWVdZVWN1dWc4Uk5uVEFrc0d6aWc1UWNnMERaQlUxcmpvVFdscUlDRnFHUWNsai12Q0VMbnBhcmF2MVJlTm8wMGl4N2VRTWxxd2JwcEhfV2diZFpWdnJ0cWxDczlR?oc=5",
+          "summary": "",
+          "source": "AD HOC NEWS",
+          "published": "2026-12-02T06:20:58+00:00"
+        },
+        {
           "title": "Zwei Tote in Merhfamilienhaus: Ermittler rätseln über Rolle eines dritten Mannes",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTF9ueFp3N3UzeUNTOU1zd2gtRVNEVFVJaS1LVkhKcFJRUGFSM3FEMGVSVjF0a2FoS0dRaG9jaXZKdlRfb3A4emFuVGdTOGQ1MjFiRzJhcmJ4cEIzc0FCSzBXWGswM09GNXdta0c1amlZYnQ4SUZ1cEwxenZ3QTgxeXVNQ1lCS0tYSmI5UFR6c0IxOTVfUzB3SllGczdNMGJzODBvMlFxWjNyUWwtRmNuSFNSTzlRYl9oTHFHWkktWXdtOFlYNDFtNEhkWS04WGpWU1RQQ2dGWjNmNUgxT0E?oc=5",
           "summary": "",
@@ -1200,7 +1256,7 @@
           "title": "Berlin-Spandau: Polizei schießt Mann nach zwei Todesfällen an",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHg3M2pkOTVYV0V5MW1sRjBUcnZVZVNOSXBnUHhMODhYZHZSRG8tTVVLbEdHVXlLMEFQRzJhcU9jazFnVU9TWmZpY2ZPYkhVa3Y5bXgyb1lMYTlvYjBvTVJBSEZvSjNMMGk5bXJwaFFZQlE1MWF4QVBJdTc1SmdBQ296UmxJX28zV0lLR3FacVdoTlNWQVRCVzkxUXdKYzdpcUtTdldZNVd0T1piNDE2MWNuaTJ0S1FGWFE?oc=5",
           "summary": "",
-          "source": "AD HOC NEWS",
+          "source": "ad-hoc-news.de",
           "published": "2026-12-02T05:56:22+00:00"
         },
         {
@@ -1232,11 +1288,319 @@
       "days": 7,
       "items": [
         {
-          "title": "Zufriedenheit: Warum wir ausgerechnet mit 47 unser ganzes Leben hinterfragen",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSDRnS2tXNjFZdDViTWVGOHNsRWJiZ1ZETWlBTnd2TjcyQnVvdW9iUUZKYlNVSlVCZEZKUXhfZmtTQXRjU1ZDYkpfaWhZRnZLbVBoNG1TdUtLdkVCTUQ5dzVKaGdvb0JRLXpSNHhfSnhtc0p2al9uS0FpeVNINVZfY05UTjRSMFBEdVFfOTdEQ0E4RDQ2NnkzYzI0Z0JEck1iM2Nwa2ZGNWlVa2dEQ2RMMms0a3V1dWNCV1Y0cGtRak45TVh6ZWhYbXlTdkdianpteGpJSEk0SQ?oc=5",
+          "title": "Spektakel am Nachthimmel: Die Geminiden kommen!",
+          "link": "https://www.spektrum.de/news/geminiden-2026-bis-zu-150-sternschnuppen-pro-stunde/2357466",
+          "summary": "Eines der schönsten Himmelsschauspiele des Jahres: Die Geminiden ziehen bei klarer Sicht lange, helle Spuren über das Firmament – vor allem in der Nacht auf den 14. Dezember.",
+          "source": "Spektrum",
+          "published": "2026-12-08T15:00:00+00:00"
+        },
+        {
+          "title": "Nachglühen des Urknalls enthüllt energiereiches Gas um ein Quasarpaar",
+          "link": "https://www.scinexx.de/news/kosmos/nachgluehen-des-urknalls-enthuellt-energiereiches-gas-um-ein-quasarpaar/",
+          "summary": "Heißes Gas im frühen Kosmos: Um ein fernes Quasarpaar haben Messungen mehrere Signale extrem heißen Gases nachgewiesen. Die zentrale Messung ergibt 3,6-mal so viel thermische Energie wie für das heiße Gas in einem Halo mit angenommenen…",
+          "source": "scinexx",
+          "published": "2026-12-08T14:54:00+00:00"
+        },
+        {
+          "title": "KI: Riemannsche Vermutung wurde nach 167 Jahren gelöst",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFh6OXd2ZXdsMTA5VUExY2ZhV0xldmRUWWM1TVFCMXJnaFhjbXFZRjU1c0pUV3hEMUlmQjBadmRydjdYM29HQ3pPNWNnSkFoYkpqc0N0cTRKakJBeUt1VmRmYUJkMzFMQmNLSTZaMGtVeVdoWlJGRFlzSnVVR2gzQXhjVDB5RmtycHBzel9sajAyOFoybVdVR0ZmaFJkVnlNMDl4TVloOXh5SGpic01ETjctTHk1cXpZWXN0LUdHMzBNZw?oc=5",
           "summary": "",
           "source": "WELT",
-          "published": "2026-12-08T03:51:33+00:00"
+          "published": "2026-12-08T14:41:21+00:00"
+        },
+        {
+          "title": "Warum wir ausgerechnet mit 47 unser ganzes Leben hinterfragen",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUUdpTUhDamVaYTZjSkdJMllYdHozWWxVTEdyaWxRakI2ZWZYNlBxTDZkaVc2dEdqd2RjQ0J3ekRTM1ZjS0VEeVVEMXBvUW5LRG9rcjVxcUJqUkNhUnB3akdFa1BfbEdLQzliMW1tNHk0LWdabkVvemhDbDluR253ZjdSUko1Y0NadG1BZFg0LVM2Skd2OE92d0lVa3FreEFFdC1vXy13X2VmcXMzVlJmeXU1LXoyX3BtRWpuYmpwNmFjT01w?oc=5",
+          "summary": "",
+          "source": "WELT",
+          "published": "2026-12-08T14:39:03+00:00"
+        },
+        {
+          "title": "„Wahrhaft gigantisch“: Verschwundenes Gebirge übertraf selbst den Himalaya",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSkpEQ19lTS1mN1dXLWFNWnR4Uy1tOGdnYlZXQXA3TDhQNThPMmpTSENlcFRzX2ZqUmRDRVdldXlRdWpVdml2UExEVmdBbjBsclQ4M1RVek1QdkRCMnU5WUNNNUNiWFMwLW5PdEJvQ0RtMEh6YUJvcEVTQURUdUpVX0x1bkI3dGl3Q3NZdW9JVWJNakVnaktKWG1kTFhFSnN0VFRjVWV6by1wQ19pd09La19VV2o0allPNmhTclhB?oc=5",
+          "summary": "",
+          "source": "FOCUS online",
+          "published": "2026-12-08T14:25:00+00:00"
+        },
+        {
+          "title": "Schwarze Löcher enthüllen ihren Ereignishorizont kaum",
+          "link": "https://www.scinexx.de/news/kosmos/schwarze-loecher-enthuellen-ihren-ereignishorizont-kaum/",
+          "summary": "Nach einer Verschmelzung senden Schwarze Löcher ein kurzes Nachzittern aus, dessen Frequenzen Hinweise auf Masse und Rotation liefern. Ein besonders schwacher Anteil dieses Signals galt zuletzt als möglicher Zugang zum Ereignishorizont.…",
+          "source": "scinexx",
+          "published": "2026-12-08T14:24:00+00:00"
+        },
+        {
+          "title": "Langlebigkeit: Wo Hunde und Menschen länger leben",
+          "link": "https://www.spektrum.de/news/langlebigkeit-wo-hunde-und-menschen-aelter-werden/2357928",
+          "summary": "Die Lebenserwartungen von Mensch und seinem »besten Gefährten« hängen vom Wohnort ab. Gibt es Einflüsse aus der Umwelt, die beide beeinflussen?",
+          "source": "Spektrum",
+          "published": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "title": "MeerKAT: Radiokarte zeigt das Zentrum der Milchstraße besonders detailliert",
+          "link": "https://www.scinexx.de/news/kosmos/meerkat-radiokarte-zeigt-das-zentrum-der-milchstrasse-besonders-detailliert/",
+          "summary": "Ein neuer Blick auf das galaktische Zentrum: MeerKAT hat eine detailreiche Radiokarte der Milchstraßenmitte erstellt. Sie zeigt Hunderte kompakte Radioquellen und ausgedehnte Filamente. Eine separate Suche fand zudem sechs neue Pulsare,…",
+          "source": "scinexx",
+          "published": "2026-12-08T13:57:00+00:00"
+        },
+        {
+          "title": "Minimalinvasive Wirbelsäulenchirurgie: Wie endoskopische Verfahren die Behandlung von Bandscheibenvorfällen verändern",
+          "link": "https://wissenschaft.de/artikel/minimalinvasive-wirbelsaeulenchirurgie-wie-endoskopische-verfahren",
+          "summary": "Bandscheibenvorfall bedeutet nicht gleich großer operativer Zugang. Moderne endoskopische Verfahren ermöglichen eine gezieltere Vorgehensweise.",
+          "source": "wissenschaft.de",
+          "published": "2026-12-08T13:34:38+00:00"
+        },
+        {
+          "title": "Maya-Gräber zeigen den frühen Einfluss Teotihuacáns",
+          "link": "https://www.scinexx.de/news/archaeologie/maya-graeber-zeigen-den-fruehen-einfluss-teotihuacans/",
+          "summary": "Zwei unberaubte Königsgräber und ein ritueller Schacht aus Nordguatemala geben neue Einblicke in die Beziehungen zwischen Maya und Teotihuacán. Ein Tortillabrett und ungewöhnliche Bestattungsrituale sprechen für frühe Kontakte mit der…",
+          "source": "scinexx",
+          "published": "2026-12-08T13:18:00+00:00"
+        },
+        {
+          "title": "Influencer: Von diesen Internetstars können Ihre Kinder lernen",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTHdXZUFhUTVLRFIycmF6TEV5ZFp5aDk4SHBXanF1cTlBWm9SSVQ2Z0FtSkgxVXV2U0lhdGtMYl92TjhmTnVvaHhfUkFlaDBlUEoyU3ZVYTFEOWpSRUFwSzlKUzJiYWdRY1BnNFdmenJiWnRuMzFfWklqWnNYZGROX0ZQeUFBTUVfRUl3NEh3TWY5dFNOb01JT1UwU3ZFLUdrNXJwVXUtWi1jTUtZOHNtQ09IazMyckxpNHVnRUZ4clRxMzR0MlE?oc=5",
+          "summary": "",
+          "source": "BILD",
+          "published": "2026-12-08T13:15:26+00:00"
+        },
+        {
+          "title": "Menschen haben schon vor 7.000 Jahren Räucherrituale durchgeführt",
+          "link": "https://www.scinexx.de/news/archaeologie/menschen-haben-schon-vor-7-000-jahren-raeucherrituale-durchgefuehrt/",
+          "summary": "Duftender Rauch in der Steinzeit: In einem Monument im Norden Saudi-Arabiens verbrannten Menschen bereits vor fast 7.000 Jahren aromatische Pflanzenstoffe. Chemische Analysen weisen auf Material von Pistaziengewächsen und Nadelbäumen hin.…",
+          "source": "scinexx",
+          "published": "2026-12-08T13:05:00+00:00"
+        },
+        {
+          "title": "Kritische Infrastruktur: Wie schützt man einen Flughafen vor Drohnen?",
+          "link": "https://www.spektrum.de/news/flughaefen-im-visier-von-drohnen/2350428",
+          "summary": "Radar, Netze und Laser: Technologien zur Abwehr von Drohnen stehen bereit. Ob sie die Fluggeräte im Ernstfall auch sicher vom Himmel holen, versuchen Forschende nun herauszufinden.",
+          "source": "Spektrum",
+          "published": "2026-12-08T13:00:00+00:00"
+        },
+        {
+          "title": "Bürokratieabbau durch KI: Wie viel Automatisierung ist rechtlich möglich?",
+          "link": "https://wissenschaft.de/artikel/buerokratieabbau-durch-ki-wie-viel-automatisierung-ist-rechtlich",
+          "summary": "Künstliche Intelligenz verändert auch die Arbeit in deutschen Behörden grundlegend, beispielsweise beim Anträge prüfen oder Dokumente auswerten.",
+          "source": "wissenschaft.de",
+          "published": "2026-12-08T12:29:13+00:00"
+        },
+        {
+          "title": "Schwache kosmische Radioblitze sind häufiger als gedacht",
+          "link": "https://www.scinexx.de/news/kosmos/schwache-kosmische-radioblitze-sind-haeufiger-als-gedacht/",
+          "summary": "Schnelle Radioblitze dauern nur wenige Millisekunden, können aber enorme Energiemengen freisetzen. Eine Auswertung genauerer CHIME-Messdaten zeigt, dass energiearme Ausbrüche deutlich häufiger sind als energiereiche. Auch die Entwicklung…",
+          "source": "scinexx",
+          "published": "2026-12-08T12:21:00+00:00"
+        },
+        {
+          "title": "„Fluch der Mumie“: Alte Überreste können die Gesundheit gefährden",
+          "link": "https://www.scinexx.de/news/archaeologie/fluch-der-mumie-alte-ueberreste-koennen-die-gesundheit-gefaehrden/",
+          "summary": "Ein mumifizierter Kopf im Onlinehandel ist mehr als ein makabres Sammlerstück: Alte Überreste können noch giftige Konservierungsstoffe enthalten und Mikroorganismen beherbergen. Eine Auswertung von 128 Onlinebeiträgen und Auktionsangeboten…",
+          "source": "scinexx",
+          "published": "2026-12-08T12:13:00+00:00"
+        },
+        {
+          "title": "BepiColombo : BepiColombo teilt sich auf",
+          "link": "https://www.spektrum.de/news/bepicolombo-erkundung-des-raetselhaften-planeten-merkur/2357934",
+          "summary": "Nach mehr als acht Jahren Anreise steht bei der Merkursonde ein entscheidendes Ereignis unmittelbar bevor: Sie teilt sich in ihre beiden Teilsonden.",
+          "source": "Spektrum",
+          "published": "2026-12-08T12:00:00+00:00"
+        },
+        {
+          "title": "Neutronensternpaar auf einer extrem exzentrischen Umlaufbahn entdeckt",
+          "link": "https://www.scinexx.de/news/kosmos/neutronensternpaar-auf-einer-extrem-exzentrischen-umlaufbahn-entdeckt/",
+          "summary": "Fast auseinandergerissen: Zwei Neutronensterne umkreisen einander auf einer Bahn, die beinahe offen ist. Eine Modellstudie zeigt nun, dass selbst diese extreme Exzentrizität unter realistischen Bedingungen mit gewöhnlicher…",
+          "source": "scinexx",
+          "published": "2026-12-08T11:22:00+00:00"
+        },
+        {
+          "title": "Klassische und Quantenphysik teilen mehr mathematische Strukturen als gedacht",
+          "link": "https://www.scinexx.de/news/physik/klassische-und-quantenphysik-teilen-mehr-mathematische-strukturen-als-gedacht/",
+          "summary": "Quantenphysik wirkt oft wie das Gegenstück zur vertrauten klassischen Physik. Ein mathematischer Vergleich zeigt jedoch, dass beide Theorien in unterschiedlichen Darstellungen viele gemeinsame Strukturen besitzen. Entscheidend bleibt eine…",
+          "source": "scinexx",
+          "published": "2026-12-08T11:06:00+00:00"
+        },
+        {
+          "title": "Studie: Selbst 1000 Starship-Starts im Jahr zu wenig für KI-Rechenzentren im All",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU2ZjeU5VSndGRVV0Mnowb1dXSjZieVpIbmlQZEhPaWRnRFNjWm5DVXBtZERLRGZpX0l5V0x3ZmFDUU96cHRYRnNXRVZxMnJGdEhNTF9xYXVCTFZ5TVAwT2hFdURWOTRKc0NsLTFlTDRrZW05TFItSWljQW5WZGZ4ZWpQWl9peHpLYjMzZ2JKc21vMHNDYS1sNHMyT0JxN1VObEk0ZnZVUmgtbDJpU1NqRW9laHpCRHhKUlk1dQ?oc=5",
+          "summary": "",
+          "source": "heise online",
+          "published": "2026-12-08T10:58:00+00:00"
+        },
+        {
+          "title": "Die Rätsel der Zahlen endlich gelöst: Anthropic-Mitarbeiter verkündet Mathematik-Sensation",
+          "link": "https://www.spektrum.de/news/raetsel-der-zahlen-erneut-spektakulaere-mathematik-ankuendigung/2357961",
+          "summary": "Levent Alpöge hat schon oft mit spektakulären KI-Beweisen für Aufsehen gesorgt. Nun will er durch eine neue Definition Dutzende offene Probleme der Zahlentheorie geknackt haben.",
+          "source": "Spektrum",
+          "published": "2026-12-08T10:30:00+00:00"
+        },
+        {
+          "title": "„Ich bin seit vierzig Jahren Archäologe und habe so etwas noch nie gesehen“",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSE5sZHVDNlN2cUZZM2p2OV9RSllkcl85Wktrbk16aGFJVmpFVnpFTXBUWWFzd194bzluUW96VDYzbERJLUdWVmNKODN5QW5IR1ZpTzlEeTlDajNtRXdtdUF3bG1xZk9OX2xPeUQyZWhueXhraUNJeGJaWDRZZmdBcWItZWJCcEtFNlYtZk11cGp4a3pZdkpNZTRodE1QWjZBTnBHNFVCN0k0QmVFMlBUemg5cWZtb3BmTG5ISzBhMU1nV1VVOHdKYmlOSVBDUmk2RER1Qi1kdHJqOXdwMTJIRlFxa0hfdG9FVWFNUUhn?oc=5",
+          "summary": "",
+          "source": "WELT",
+          "published": "2026-12-08T10:29:09+00:00"
+        },
+        {
+          "title": "Bei Nahtoderfahrungen hängen Bewegungsgefühl und Raumform zusammen",
+          "link": "https://www.scinexx.de/news/psychologie/bei-nahtoderfahrungen-haengen-bewegungsgefuehl-und-raumform-zusammen/",
+          "summary": "Wer bei einer Nahtoderfahrung einen tunnelartigen Raum erlebt, berichtet häufig auch von Bewegung, die meist nicht selbst ausgelöst oder gesteuert wird. In weiter geöffneten oder vollständig umgebenden Erlebnisräumen tritt Bewegung…",
+          "source": "scinexx",
+          "published": "2026-12-08T10:19:00+00:00"
+        },
+        {
+          "title": "Erste Bilder des »Nancy Grace Roman«-Teleskops: Nein, das ist kein Gemälde. Das ist das Weltall. Wirklich",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0g1WnBsWDY0Q3pleFRqNVlrbkttQmFtOHlDaXNpQWFSQjFlem95cmFyT09wQ0J6SkJ3dVdaZTkxT1Ixa3NFZi05OEJpeHBEX2pNZXBZSURIQ2JwT1kzNENfeWUzUTJSV2ZBb191OExqTmQ1dUcyVnFFSXRKOFdrTDV3ZTdsQl9BLUNnaUlORlQtUWdwTzZGT3hjQ3lfdC1EaEZFYV95VGd4eDlzaWp0dkktcVFvVW5yR2hMYlotZlpvSk1EejVEZXVDUkZBcTRldERNQzlsWDhtOWVG?oc=5",
+          "summary": "",
+          "source": "Spiegel",
+          "published": "2026-12-08T09:34:00+00:00"
+        },
+        {
+          "title": "Der Beginn einer neuen Ära: Roman präsentiert erste spektakuläre Bilder",
+          "link": "https://www.spektrum.de/news/der-beginn-einer-neuen-aera-roman-praesentiert-seine-ersten-bilder/2357927",
+          "summary": "Die ersten Aufnahmen des Weltraumteleskops Roman offenbaren das Potenzial des neuen Observatoriums. Große Himmelsbereiche lassen sich in hoher Auflösung und sehr schnell erfassen.",
+          "source": "Spektrum",
+          "published": "2026-12-08T09:15:00+00:00"
+        },
+        {
+          "title": "Kollagen ist ein Scam",
+          "link": "https://www.spektrum.de/video/doktor-whatson-kollagen-ist-ein-scam/2357797",
+          "summary": "Kollagen-Pulver, -Ampullen und -Cremes können deine Haut zum Strahlen bringen! Oder? Das Video beschäftigt sich mit dem Kollagen-Hype.",
+          "source": "Spektrum",
+          "published": "2026-12-08T09:15:00+00:00"
+        },
+        {
+          "title": "Orbitale Rechenzentren von SpaceX: Starmind-Satelliten könnten Himmel und Erde grundlegend verändern",
+          "link": "https://www.spektrum.de/news/starmind-satelliten-koennten-himmel-und-erde-grundlegend-veraendern/2357176",
+          "summary": "Schon heute leidet der Blick ins Weltall unter den vielen Satelliten. Mit der geplanten Starmind-Konstellation könnte es für die Weltraumforschung um die Existenz gehen.",
+          "source": "Spektrum",
+          "published": "2026-12-08T09:00:00+00:00"
+        },
+        {
+          "title": "KI und Preprints: Rollt die Intelligenzwelle über die Wissenschaft hinweg?",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUmFnU0ZXbzVDT2ZNcW1WUDdrbWplRUt2eVNWYlhoaFJBdWJMbVFWY3BTc1ItOW4zS3ZsRG9nVUlzOVptc1JUNDNJQmoweUNsOVVQR0kzVkJsWWtlZnVQbFoxYjI5NEluNUg5VndYbVRiOUJCaHNPZ2x3d01UQXJUbkpVX3g3YjVQS0V4NTc5M0hnMEIyNzQxd2FiYmFnc0szMTJ1OFJlbzJwR2NxUmdLVGd6Y3RvR0xsODFhcU1FY3dJOVc2a1hwS3l2VmtGQ3M5RDVFOGpTTEo?oc=5",
+          "summary": "",
+          "source": "FAZ",
+          "published": "2026-12-08T08:51:49+00:00"
+        },
+        {
+          "title": "Psychologie: Sind gute Menschenkenner eigentlich klüger?",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb1RSRDNJcFRwQ3d2Z0FkWURxVWpYRVkwMFROZnQxZjVXbU5pUXhzdmljVE9BYnBjT3RscWNYaWZsZG9nZWJXYWI0TmRQS0RRYTItRmxQWFk2TjdGWXRTaEVrbHo2X2lKZEdtZmJGTWhUOEd5N0JiN2ZScEkyUXB1NnNkMV9GbTFlSC0td0cxQ2VKaThaRU8zOWh3Tk5DVElEMEV6MWM0NTlKcjk0VWZ4b1kwNjNtNlYxZW84VG14WVFHUHM2Z1BnZjZ1aw?oc=5",
+          "summary": "",
+          "source": "BILD",
+          "published": "2026-12-08T08:38:42+00:00"
+        },
+        {
+          "title": "Nobelpreis für das letzte Blatt Klopapier: Wie ich eine neue Menschenart entdeckte",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM3ZHdkVnV0dSd2Rjak9tNXFyd2oyM1Jxem82b3d3YUNyNFdzRG5seFl5Mm1WS1M5b3Q1RWtKV1N4UVZWTkNoNGNraVBZYWxjRllFZzJqVnZnNjlRTEI2WW5kcng3T3NkWUNZbkVhTHBQOHV4WHFwUFJLYWJXdkFjUmk4MVFGZVpKUW8taE15aWVNMmF3ZG5zT0xYaFpGbG5idUdlaVNoTDVSY044V0hiSDk2VTFNVFEzdUNNTzZYZkJCSTdSWXJTSmdqMA?oc=5",
+          "summary": "",
+          "source": "Berliner Zeitung",
+          "published": "2026-12-08T07:00:00+00:00"
+        },
+        {
+          "title": "Die Eroberung Roms als Epochenbruch",
+          "link": "https://www.spektrum.de/rezension/buchkritik-zu-die-letzten-tage-der-schoenheit/2357867",
+          "summary": "Die Eroberung und Plünderung Roms 1527 stellte eine schwere Katastrophe für die Stadt dar. Niklas Maak verbindet mit diesem Ereignis das Ende der Renaissance. Eine Rezension",
+          "source": "Spektrum",
+          "published": "2026-12-08T07:00:00+00:00"
+        },
+        {
+          "title": "Omics: Die Vermessung der Zelle",
+          "link": "https://www.spektrum.de/news/omics-moderne-methoden-zur-vermessung-der-zelle/2334556",
+          "summary": "Wie Omics-Verfahren und künstliche Intelligenz helfen, das Leben auf molekularer Ebene zu verstehen.",
+          "source": "Spektrum",
+          "published": "2026-12-08T07:00:00+00:00"
+        },
+        {
+          "title": "Welche Figuren sollten Sie wählen?",
+          "link": "https://www.spektrum.de/raetsel/welche-figuren-sollten-sie-waehlen/2340568",
+          "summary": "Welche beiden Figuren sollten Sie für diese Aufgabe aussuchen?",
+          "source": "Spektrum",
+          "published": "2026-12-08T06:40:00+00:00"
+        },
+        {
+          "title": "ITER wächst zusammen – Hunderte Tonnen Millimeterarbeit | Hartmut Zohm",
+          "link": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-iter-waechst-zusammen/2357778",
+          "summary": "Wie man bei ITER Bauteile von mehreren Hundert Tonnen mit Millimeterpräzision zusammenfügt, zeigt das Video von »Urknall, Weltall und das Leben«.",
+          "source": "Spektrum",
+          "published": "2026-12-08T06:14:00+00:00"
+        },
+        {
+          "title": "Wege durch das Straßengitter",
+          "link": "https://www.spektrum.de/video/christian-spannagel-wege-durch-das-strassengitter/2357775",
+          "summary": "Heutiges Thema im »Christian Spannagel«-Video: Kombinatorik.",
+          "source": "Spektrum",
+          "published": "2026-12-08T06:14:00+00:00"
+        },
+        {
+          "title": "Roman-Weltraumteleskop: Beeindruckende erste Aufnahmen",
+          "link": "https://wissenschaft.de/artikel/roman-weltraumteleskop-beeindruckende-erste-aufnahmen",
+          "summary": "Spektakuläre Sternenwiegen, ferne Galaxien und das Herz unserer Milchstraße: Die NASA hat erste Aufnahmen des neuen Roman-Weltraumteleskops veröffentlicht.",
+          "source": "wissenschaft.de",
+          "published": "2026-12-08T06:13:48+00:00"
+        },
+        {
+          "title": "Was der Psyche an den Feiertagen hilft",
+          "link": "https://www.spektrum.de/podcast/hoergang-was-der-psyche-an-den-feiertagen-hilft/2357772",
+          "summary": "Psychiater und Psychotherapeut Dr. Christian Weider erklärt in dieser Podcast-Folge, wie sich Druck reduzieren lässt und was der Psyche an den Feiertagen guttut. 🎙️",
+          "source": "Spektrum",
+          "published": "2026-12-08T06:13:00+00:00"
+        },
+        {
+          "title": "Darum könnte der Nachthimmel bald deutlich heller leuchten",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaE9rVmNFY01LcnRnNUlwODRqSXRaNU1SUnJ3bDBfUXdGeGNEeXU2aFotb1lyanEzMkhWNS01WTkyZGwwMHF2UUEwM1k1SDZDUWxNUFlITXljWWV3cHVIS1p4NzBLcG9UMnNCQ1lLSUdjOW8tUU9mU0xpUHdOR3FkQnRqM3JteUtrQnVLZmxuTEN2YnM?oc=5",
+          "summary": "",
+          "source": "WEB.DE",
+          "published": "2026-12-08T06:02:18+00:00"
+        },
+        {
+          "title": "Eine Prise Advent: Marzipan mit Verwechslungsgefahr",
+          "link": "https://www.spektrum.de/news/eine-prise-advent-marzipan-mit-verwechslungsgefahr/2348421",
+          "summary": "Das einzigartige Aroma von Marzipan strömt hinter dem 8. Türchen hervor. Wir verdanken es einem Molekül, das gleichzeitig eine tödliche Reaktion hervorrufen kann.",
+          "source": "Spektrum",
+          "published": "2026-12-08T06:00:00+00:00"
+        },
+        {
+          "title": "Unsere Thymuszellen sind Meister der Verkleidung",
+          "link": "https://wissenschaft.de/artikel/unsere-thymuszellen-sind-meister-der-verkleidung",
+          "summary": "In der Thymusdrüse lernen unsere Abwehrzellen, körpereigenes Gewebe von Eindringlingen zu unterscheiden - durch zelluläre Doppelgänger.",
+          "source": "wissenschaft.de",
+          "published": "2026-12-08T05:31:07+00:00"
+        },
+        {
+          "title": "Velociraptor umfasste mehr Arten als gedacht",
+          "link": "https://wissenschaft.de/artikel/velociraptor-umfasste-mehr-arten-als-gedacht",
+          "summary": "Die aus „Jurassic Park“ bekannten Velociraptoren bekommen Zuwachs: Die Fossilien des Raubsauriers stammen in Wirklichkeit von vier verschiedenen Arten.",
+          "source": "wissenschaft.de",
+          "published": "2026-12-08T05:30:58+00:00"
+        },
+        {
+          "title": "Rituelle Weihrauchverbrennung gab es schon vor 7000 Jahren",
+          "link": "https://wissenschaft.de/artikel/rituelle-weihrauchverbrennung-gab-es-schon-vor-7000-jahren",
+          "summary": "Schon in der Jungsteinzeit verbrannten nomadische Hirten duftendes Räucherwerk im Rahmen von Ritualen, zeigen Ausgrabungen in Nordarabien.",
+          "source": "wissenschaft.de",
+          "published": "2026-12-08T05:29:00+00:00"
+        },
+        {
+          "title": "„Es ist ein Rennen um die Militarisierung des Weltraums“",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc1Qtb0FYdEptbkxMVTR6QUZ4aFM2WUFpZ29RUVhTZFllT3NaYzFLN0F2ckNYejRRTXZEQXlXclNZeERpUkZ5TE9EQnphS2ZrRkdWTzRtejQ0SWEtbEZwWThBWFFLRTczdlA1M0MteV9qRnVQQmY1ZEpNckFQS3VNbHBrZmd6VnAyeTQwVHByR2U3RGpZVjltYzc5M0dDclJDcjZvRVlYMFZxa1ZRM3F3QzVsa3ZMVzh3Mi1YWUNn?oc=5",
+          "summary": "",
+          "source": "Futurezone",
+          "published": "2026-12-08T05:00:00+00:00"
+        },
+        {
+          "title": "Von außen schwer zu beurteilen: Chemieprofessor bewertet Säurenebel in Münden",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzJQRkdnUGJyOTFodHN0ZlZ6TVhic1pQR2tSSV95WWNhRzJPMk5zMW41WFhkTmR5NGRMakxOVTN5RFpzTWlOV3V0dEpMbXN5cGpraUNjWHdUMXMwMzBNZGp4aEwxMkYzdlFiaF83UDd5anJWRi1kQmc1NlIwc0M4NkQtMTRNSXd0YVRBMzB5TVU2WUpGZFAzTmV0QmNzRDJnZWF3emJHdjlNZkFCc0FSUGFFa3V5R2F1SVVkai0xcDU0c2VEQXZFUUFEQmxTXzkyaThn?oc=5",
+          "summary": "",
+          "source": "HNA",
+          "published": "2026-12-08T05:00:00+00:00"
+        },
+        {
+          "title": "Sätze aus der Familienhölle: Mit diesen Sätzen schaden Eltern ihren Kindern",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeUN6NElQYW5RQ1lYLVZsaE9YcE5rdkJaQldxeTMyRWdoaE1hcEVkQU1abExyX2x0N0E5M1AtVW05TzZVZ1ZKRURna3JfZkJhekR0dGF2dVdWMDJRbG8wam5sMXBOcUdtb3JUYjhZaVRMaVg1QW1rdjVqbXJjOGhaVUFpbTh1dFE4SmVJVA?oc=5",
+          "summary": "",
+          "source": "DIE ZEIT",
+          "published": "2026-12-08T04:14:34+00:00"
         },
         {
           "title": "Supermond im Dezember: Wann der Vollmond an Weihnachten zu sehen ist",
@@ -1246,25 +1610,11 @@
           "published": "2026-12-08T02:29:00+00:00"
         },
         {
-          "title": "KI: Riemannsche Vermutung wurde nach 167 Jahren gelöst",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFh6OXd2ZXdsMTA5VUExY2ZhV0xldmRUWWM1TVFCMXJnaFhjbXFZRjU1c0pUV3hEMUlmQjBadmRydjdYM29HQ3pPNWNnSkFoYkpqc0N0cTRKakJBeUt1VmRmYUJkMzFMQmNLSTZaMGtVeVdoWlJGRFlzSnVVR2gzQXhjVDB5RmtycHBzel9sajAyOFoybVdVR0ZmaFJkVnlNMDl4TVloOXh5SGpic01ETjctTHk1cXpZWXN0LUdHMzBNZw?oc=5",
+          "title": "Knifflige Aufgabe: Hinter dieser Zahlenfolge verbirgt sich eine überraschende Logik",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVZ5Tzh4SUc5eFJqdWpDbGk5Q2NXc3hsNDViOVZHRG0wYW9nSHc4VkMxYU12dzFUWVZyQUVjcHZCNTVDU0dGOTRXUGZYd3c0MXNoTkhZd1UyVVNJVVFjR2lmZThtMHR6cDFtaExSVlZMdEU0MzBZMGFsNUJCVHBObWN0QXM2MmtTTFRNc0tXTFBldHZCYW5oSzFVcmljbGhDeDVSbU81Rm5iejQ5MDFHeGpzNFU?oc=5",
           "summary": "",
-          "source": "WELT",
-          "published": "2026-12-08T00:07:27+00:00"
-        },
-        {
-          "title": "KI: „Es war schon immer so, dass es bei Vorhersagen um Macht geht“",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUnVmb2pULUFpWHd0V0RsVk1zSElmNG9ob25lM2F2TUw3VXktZTFERmQ0SUtWd2FHVW5VUHJsUUlTSVRWWnA4NGxCSHRDaTdFTW83XzRfMzEydFd0aHdXbXZGMWMzbVZyM1JsT3V4a054LWJqXzBMVGVyM3Z3Q0M5eUVIbEQzdXZKY2tZVnpnc1FBd0JJWEFRanZ6SnJqSFotbVNLZ1Q1NUFrOS1WLU5oN3pHX2NkYk4ycnN2LUF0M2dCcnZkMWNlZmNZZFhlNDVaUXBqNWV3dw?oc=5",
-          "summary": "",
-          "source": "WELT",
-          "published": "2026-12-07T22:18:30+00:00"
-        },
-        {
-          "title": "„Bin seit 40 Jahren Archäologe und habe so etwas noch nie gesehen“: Forscher entdecken fast 100.000 Feuerstein-Werkzeuge",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUVNIelRxVHVWMGZIamJGVXNmWmRJUnZ6QlhSTEd3NnNQaGdLdXJxWnYtRnp5UUhlTFprWWw0SnkzUFVhR1BjZVFFWFdaLUpWQ3J4VWljdDN2dUxsQWJwZEFPcGp4RGVCX2NxVjhBRHZYN1oxREpyckhmWENqaFV1QmFuRVlkTVhpUjl5clJxZ2hGTnhsbGVpeTBtb1o5UW9wakt1VXFzbU1jc01MN2p1aHUwSmpENWpMTGtPWmFKQm5iakFJNHZGdHNLRHE2OHQwMzV4OGE2MDdRU0hrYVU5eTRWamxJZVRJN0wtSFY2UDBabXJSMTF2NnAxX0ZFTEhrWWkzNDlTeUp3OTZjMldwaEhpVUtNcDQ?oc=5",
-          "summary": "",
-          "source": "FOCUS online",
-          "published": "2026-12-07T19:14:00+00:00"
+          "source": "T-Online",
+          "published": "2026-12-07T17:39:00+00:00"
         },
         {
           "title": "BILD hat's getestet: Wer ist echter? Nobelpreisträger oder KI-Avatar?",
@@ -1272,13 +1622,6 @@
           "summary": "",
           "source": "BILD",
           "published": "2026-12-07T17:07:13+00:00"
-        },
-        {
-          "title": "Panorama ins All: Montagnacht werden die ersten Bilder des Weltraumteleskops Roman veröffentlicht",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVHlFeF82YXM0bUYyN0dheUdya3ZNTlhxT3NSV2pzSWprTURNSmtNWXBxTFlGWVVkSTRwOXdCcGZCQTNmeU4xNUpIemdyY1VSNE5FYVNvOXNweHJzMk9mMWRIc1l3d0FULWxFaWd1cEo4MGNQWXFsbGFhUDA1SFQ4ZnVrbFU1NTQ1cjdUUnVCdTF2bkdsYnd0VHZ3bE1XdEo5cGM5TWtVZ1A0SVY3eVRldHpIZDVjTkpMeDRCa0sxOV8xWnRaVWxyajhCY0lMbFdZU3hSbjliYUFtNU1V?oc=5",
-          "summary": "",
-          "source": "derStandard.de",
-          "published": "2026-12-07T17:01:00+00:00"
         },
         {
           "title": "Nobelpreisträger im Interview: Wie wird man in der Wissenschaft erfolgreich, Herr Hegemann?",
@@ -1293,6 +1636,13 @@
           "summary": "",
           "source": "n-tv.de",
           "published": "2026-12-07T16:13:17+00:00"
+        },
+        {
+          "title": "Einmal Lesen pro Woche: Wie sich Demenz bekämpfen lässt",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQemdWajY2dk95d19FdTEtS01qZXJpQVRvNVdmMnZXX3N2X2xMcGI4V3NMQURnMUdfRnpOVVA3RW1wakhuOXZyREtFUXBzczZuZC12WFN0ZEFxLW9RU1piNnFRNVJtcmhPOWUwV3h4cFZySU9adlBnNmFTRjNLZTFFZndESk5rUVRZb0paTkVvQkc5SzNRUHpHOHVB?oc=5",
+          "summary": "",
+          "source": "geo.de",
+          "published": "2026-12-07T16:06:00+00:00"
         },
         {
           "title": "Die Unsichtbaren – wenn Menschen leise aus der Gesellschaft verschwinden",
@@ -1316,6 +1666,13 @@
           "published": "2026-12-07T15:24:33+00:00"
         },
         {
+          "title": "Morgens Ökostromrekord, abends Zwangsbeurlaubung",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVFHQ1laVmlhVWx3UGJqLWVTUnVvZ3ZzYXFUUlZiRHJRYVlnaG1hS09OaDFBZUVOLVl1akUyYjhmLVV5RDhIU1VMQXptQ0Q0M2N2d19jMk02YnM1Sy1vdGRkV3c2WWZiMk1mU3lvUms5Zm5rcVl0cXo1OFpXSnU3andPMDJYdw?oc=5",
+          "summary": "",
+          "source": "DIE ACHSE DES GUTEN. ACHGUT.COM",
+          "published": "2026-12-07T15:00:00+00:00"
+        },
+        {
           "title": "Schlichting!: Wie Schafe die Kälte überstehen",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdGtBeXVjUVBkeEhLWHBSbEdKWXJXNTJLWjdZaVhJOEFqbklNMDIzbnRjdTM5RG81ak05amJQeG9mWkU3NUhSNjAzb2JQU3h2V2M5aVFON29zbUZMaDRWZDI4dmxNX1ZVN1d2b2c1T09YNEJsMGliM0t2YUR0TG5oUUt4MmlRdlEzcmtEUUZEVFJ4ek5HRmpoRWtSNA?oc=5",
           "summary": "",
@@ -1328,6 +1685,13 @@
           "summary": "",
           "source": "WinFuture",
           "published": "2026-12-07T14:46:00+00:00"
+        },
+        {
+          "title": "China hat einen gewagten Test mit einer mächtigen Waffe durchgeführt – US-Admiral: „Der Schleier ist gefallen“",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOHpDN3pCZ2tqMlBEYVV4Z2prY2dnRGJIclo1RnZHd0M1QkZzcnlKUGx4bmtwdW1GVzdWSDRiT2VZVkgtZlBpbGFJRGhPNlBSdHc3TklHZE5jT1YxZllhZ3hiVnNhcHdaMGstRFRzVDBiTjZkLUwySGNHTFI0YlRNOHpaUzNlMUNTSFJZM0RCY1lrWHB0eEtqa2RKM1NHZ3VHbVpBV1U4ZEMwdGdvcW00SkRhNjhGMFA3UU9nY0F6SjQ4Z3c0UlI2MEs5ZDNwV0pVX3lFR3V0dWJzQWE1ZFhDeGVaQTBZdm1iako3TDI4SnFpQXNCelloaUhnTUZ1c3BwTHlGckxMaHJNekRfQWgtVXVLc2o?oc=5",
+          "summary": "",
+          "source": "FOCUS online",
+          "published": "2026-12-07T14:29:00+00:00"
         },
         {
           "title": "Persönlichkeit: Die übersehenen Narzisstinnen",
@@ -1379,20 +1743,6 @@
           "published": "2026-12-07T12:50:15+00:00"
         },
         {
-          "title": "Raumfahrt: Europa will bis 2036 selbst Astronauten fliegen",
-          "link": "https://www.spektrum.de/news/raumfahrt-esa-will-bis-2036-selbst-astronauten-fliegen/2357740",
-          "summary": "Europa hat Astronauten, Raketen und einen Weltraumbahnhof. Doch alleine Menschen ins All bringen: Das geht nicht. Bald soll sich das ändern.",
-          "source": "Spektrum",
-          "published": "2026-12-07T11:30:00+00:00"
-        },
-        {
-          "title": "Glatte Poincaré-Vermutung endlich gelöst: KI findet die mit Abstand seltsamste Kugel in 4D",
-          "link": "https://www.spektrum.de/news/topologie-und-4d-kugel-ki-loest-glatte-poincare-vermutung/2357784",
-          "summary": "Alle Fachleute scheiterten an der Suche nach einer solchen Kugel. Nun hat eine KI angeblich unendlich viele gefunden. Damit wäre eines der größten Rätsel der Topologie gelöst.",
-          "source": "Spektrum",
-          "published": "2026-12-07T11:00:00+00:00"
-        },
-        {
           "title": "Mathematik: KI entschlüsselt Kurt Gödels Notizbücher – und findet Beweise - Wissen - SZ.de",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3UtMDBrZjlRYXZTM3NFendlM0J4NkdISmZ3X3lhcEp3cHh3ZkUwOEZIZGVxMmdjWklNclhNTThGSUJERGhhbG1CUlJQdUJiUWx3dXYwX3hQdm01elI5Q0ZENkNKR0JaTGptQVB4UHplWUtObUl5M05SX0w0c2NrTlQ0WFA4dXE1dzJ0SGZoWm9CUDZVTlhxTWp3a0RqQ3dqNGZpMw?oc=5",
           "summary": "",
@@ -1414,67 +1764,11 @@
           "published": "2026-12-07T08:29:29+00:00"
         },
         {
-          "title": "Atmosphären heißer Jupiter enthalten chemische Spuren ihrer Entstehung",
-          "link": "https://www.scinexx.de/news/kosmos/atmosphaeren-heisser-jupiter-enthalten-chemische-spuren-ihrer-entstehung/",
-          "summary": "Gasriesen auf engen Umlaufbahnen müssen aus größerer Entfernung zu ihrem Stern nach innen gewandert sein. Die Atmosphären von sieben heißen Jupitern liefern Hinweise darauf, dass die Planeten dabei auch feste Brocken aufgenommen haben. Ob…",
-          "source": "scinexx",
-          "published": "2026-12-07T08:00:15+00:00"
-        },
-        {
-          "title": "Zukunft der Gesellschaft: Den Fortschritt regeln müssen wir alle",
-          "link": "https://www.spektrum.de/news/wie-steuern-wir-angesichts-ki-unsere-zukunft/2354155",
-          "summary": "Der Mensch kann sich kaum noch an die beschleunigten Veränderungen anpassen. Die Kybernetik zeigt, warum das so ist und wie wir neue Technologien wie KI dennoch beherrschen können.",
-          "source": "Spektrum",
-          "published": "2026-12-07T08:00:00+00:00"
-        },
-        {
-          "title": "Der Boden lebt",
-          "link": "https://www.spektrum.de/rezension/buchkritik-zu-die-welt-unter-unseren-fuessen/2357746",
-          "summary": "Frank Ashwood erschließt die verborgene und faszinierende Welt des Bodens. Sie ist uns, obwohl so nah, in vielem so unbekannt wie die Tiefen der Ozeane. Eine Rezension",
-          "source": "Spektrum",
-          "published": "2026-12-07T07:00:00+00:00"
-        },
-        {
-          "title": "Bilder der Woche: Hera beobachtet Schattenspiele auf Didymos",
-          "link": "https://www.spektrum.de/alias/bilder-der-woche/hera-beobachtet-schattenspiele-auf-didymos/2357472",
-          "summary": "Eine neue Aufnahme der Raumsonde Hera zeigt den Schatten des Mondes Dimorphos auf seinem Mutterkörper Didymos und den Krater der DART-Mission in hoher Schärfe.",
-          "source": "Spektrum",
-          "published": "2026-12-07T07:00:00+00:00"
-        },
-        {
-          "title": "Trockenresistenz: So überleben Bärtierchen jahrelange Austrocknung",
-          "link": "https://www.spektrum.de/news/baertierchen-wie-sie-jahrelanger-austrocknung-widerstehen/2357200",
-          "summary": "Bärtierchen gehören zu den widerstandsfähigsten Tieren der Erde. Neue Analysen zeigen nun, wie ihre Zellen beim Austrocknen in einen speziellen Ruhezustand wechseln.",
-          "source": "Spektrum",
-          "published": "2026-12-07T07:00:00+00:00"
-        },
-        {
-          "title": "Wie groß ist der Sinus des grünen Winkels?",
-          "link": "https://www.spektrum.de/raetsel/wie-gross-ist-der-sinus/2340607",
-          "summary": "Wie lässt sich der Sinus des grün markierten Winkels ermitteln?",
-          "source": "Spektrum",
-          "published": "2026-12-07T06:36:00+00:00"
-        },
-        {
-          "title": "18-Jähriger fotografiert Galaxien – 172 Stunden Belichtungszeit",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMmUzQ2ljc0FXT2M0TmVRcWJKZ0hPT2lUa2VFMlpXLTBnYnhSdG0wdkZWRzU3Yk9rUUJXOWxXYndTeFdJVnl0eFY5SXVlaXRHT0tlYzMxcF9NV3plRkxQcUl6QVloTzI1MU5qUUxLRUlpM0VuMy13Z0hpSV8tU2xiamIzMFp1bmFyWmFHTW5LOW1lZEFBRjh4UG1RR3k1NXprTTZ4Yy1aT3ZwQ1BFOXZLTkpJTmhPZ0EtMVV4SGF6Zk1FVEIzWE42NWNuMDNQdGtYdENyVm9iMA?oc=5",
-          "summary": "",
-          "source": "Merkur",
-          "published": "2026-12-07T06:02:00+00:00"
-        },
-        {
           "title": "Wie Plankton unterm Meereis den Winter überlebt",
           "link": "https://wissenschaft.de/artikel/wie-plankton-unterm-meereis-den-winter-ueberlebt",
           "summary": "Wie überstehen Kleinstlebewesen Monate der Kälte, Dunkelheit und Nahrungsknappheit unter dem arktischen Meereis? Das offenbart nun eine Studie.",
           "source": "wissenschaft.de",
           "published": "2026-12-07T06:00:57+00:00"
-        },
-        {
-          "title": "Eine Prise Advent: Der traditionsreiche Christstollen",
-          "link": "https://www.spektrum.de/news/eine-prise-advent-der-traditionsreiche-christstollen/2348424",
-          "summary": "Wer dieses Gebäck zu Weihnachten genießen will, sollte bald mit dem Backen anfangen. Das 7. Türchen unseres diesjährigen Adventskalenders.",
-          "source": "Spektrum",
-          "published": "2026-12-07T06:00:00+00:00"
         },
         {
           "title": "Verschwundenes Urzeit-Gebirge übertraf den Himalaya",
@@ -1489,13 +1783,6 @@
           "summary": "Saugroboter mit Wischfunktion sollen unsere Böden besonders sauber machen. Doch auf ihnen wimmelt es von Bakterien, wie Analysen zeigen.",
           "source": "wissenschaft.de",
           "published": "2026-12-07T05:30:54+00:00"
-        },
-        {
-          "title": "Nur der Asteroid, der die Dinosaurier auslöschte, zerstörte das Leben auf der Erde schneller als der Mensch",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWGlJM2RxZ2hKWGlQWHB5eXdkWXZPZGI5VTc4SmowUENBbzJ1VzREWnNqbHZQdV95SzNtNE9maWp3UGk5ZzNtbnJSOGFxendpcjZ3Q3ZsbTFkbEZ6WkdpMTNEMTZZdUZ3a2NCbWdvc0xibFdYV1l2LUpnZ1pOWW11bS01S0xtTkg5bzRFc1pLVTNuNmJNUEtGWDlYcnh5RFUxOWFUZE5RN3Nqem9WQ0RpbWNoR2V0MmgtNUcwTXkwbDd6U3hIZjlQUnRuOW1tS2dRamhKd1dDcmNHOVVUczF2R1hVOXk5RHI1aXc?oc=5",
-          "summary": "",
-          "source": "derStandard.de",
-          "published": "2026-12-07T04:00:00+00:00"
         },
         {
           "title": "Neue Studie zeigt: Problematischer Wandel im Alltag junger Menschen breitet sich aus",
@@ -1519,13 +1806,6 @@
           "published": "2026-12-07T01:00:00+00:00"
         },
         {
-          "title": "Folgen des Klimawandels Der Traum von der weißen Weihnacht ist immer öfter ausgeträumt",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSllfR2NhVmdYZXpXakJKbGo4ems0VXVmcElhSV96bWx2a3ZILXBXU3BXaHBBUERaZnpHOS1MNDBtZ0NqS2gwWWMyM1BJNFFrWU80SG5ybGpnMjVJU0xybjdVQ0pzckpIYWphbk5JTy1uMFV0LThCcVN2QkRYdjFnOER3d3NudVhFS2J0SW9JV183RzVQTk4wTWlITUlwdDBqOXhaaE5NU1gtZVdoYUZKSE9VUjBHWGJhcXd0TjVQZEt0blMyeTE0cjBkMGtSLXlxTWlMMmpGTQ?oc=5",
-          "summary": "",
-          "source": "Tagesspiegel",
-          "published": "2026-12-06T20:12:36+00:00"
-        },
-        {
           "title": "„Zum ersten Mal sind wir eine geologische Kraft“",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3VklyMkliMzZYT1ZuWndwcHFwLWh0bW9QSy1BOE5zTEpEdGpYWkdqSEtWZTNzV2k4V2NneUIzY1c4cDJnWmJzRnBkOENwYURFSnNkN28yYWNpb2NtTGJxdkw0dWR6YTV0QWZIZnVoQ005QQ?oc=5",
           "summary": "",
@@ -1547,39 +1827,11 @@
           "published": "2026-12-06T17:00:00+00:00"
         },
         {
-          "title": "„Wenn es dazu kommt, wird sich das Wetter in Nordeuropa drastisch verändern“",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLXZqX0EzdElLZU9WY1hGM2NnNXVMOC1NUW1ON2hWNENDOXpVa1dNby01eFFlQlYtUHF4RjZTU1FfX040U1pyNHpZRXBWOF83NGVFeF9tZEotNzcwaDUzS3NsbUVpTUNTLWdMYjFsVmhyZGx0M09Mb2lIR1dUT2tSMHZjem9XWWlsOEV3ZW5GbEZDR2hrUFVtRmZZWlp1bElmSDFkazI5QWM?oc=5",
-          "summary": "",
-          "source": "RP Online",
-          "published": "2026-12-06T16:17:00+00:00"
-        },
-        {
           "title": "AMOC: Katastrophenplan für „Golfstrom-Kollaps“ – warum Politiker die falschen Risiken bekämpfen",
           "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdUJVUF9PUGNGWXgtZDRaNVhvUG5ucjFlQ3J5ckh1WGtHNVNNSVBldUg3bk9LdkltWjZibkNkQzEwSEZ4OWVFT3BqRExLN0ZsNEZ5ek4xY0tzbkliOFdTeXRCdFZZQUJIXzE3RmxTSFdyc194WUswQUlfZXpCM3pZV0dEZ3dTSjlCOFhSM3Z5a2Y2cWd2d2N5ZjN3YVpQMHpibm1ZZ3JnUXJNcjZLNzBseEtIQ0NnQUZDdG51LTROZUVYam9zTUtfUmtzNU5mWVRCbllOQ1h6RzVuclYzV2hGOGRuYWEyTWFiQV9TX0liaGpoNk80MFlfY0d3T01GODNW?oc=5",
           "summary": "",
           "source": "WELT",
           "published": "2026-12-06T15:35:37+00:00"
-        },
-        {
-          "title": "Nicht nur „P = NP“: Diese mathematischen Probleme könnten Bitcoin und die Kryptografie gefährden",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUViRFdFQjVRcTlIUHNZQW40N2hjYmxCUFhYMHdoZnZUWF80WGFxSFdoeERZMjdONDMySjFvY2FVSGFhMkIwai1icHRCN1NReFdHSFFsbVdUUE42aE84eS1VcnlQamFYczctRVBidU9ZU3VubGstRDdNNzgwN3Q4S2s5alJNbjVTR2lXRHJ4dTdSYmpvQWFyc3lXWXZHSVR2LTBaMVFNMGZFYm9CQU1IZm5YallsTFJHSFNV?oc=5",
-          "summary": "",
-          "source": "Blocktrainer",
-          "published": "2026-12-06T15:22:14+00:00"
-        },
-        {
-          "title": "Neuer Wolf im Saalekreis? Wie die Wiederansiedlung des Raubtiers überwacht wird",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMXQ1MTgwYnpCNmZmaDljNlYyQ2g1dFY0djNKbU5taGVCZ3FmYTBwTGhSLWxBbHNfaHl6anEwSDd3YUxhVXc4WmFBblI2b2ZWbEFpazdNQzdVdmVXclRURVBCNm9jUjRzTTcxVEpqNTk5ZUI4QlZvWUNLWEVRRzM5LVBRU3UtODBHSFZkUzZadm5icFl6a2NPbldGS1l6ekhPNUdvWDlHcEZCNlBlUzZORF85Wjl4YXhKQUxfalRCaFI?oc=5",
-          "summary": "",
-          "source": "MDR.de",
-          "published": "2026-12-06T13:18:37+00:00"
-        },
-        {
-          "title": "Mondgravitation kann Schlafrhythmus des Menschen beeinflussen",
-          "link": "https://www.scinexx.de/news/medizin/mondgravitation-kann-schlafrhythmus-des-menschen-beeinflussen/",
-          "summary": "Dass wir nachts schlafen, liegt unter anderem am täglichen Wechsel von Licht und Dunkelheit. Doch auch die winzigen Schwankungen der Schwerkraft durch Mond und Sonne könnten unsere Schlafzeiten mitbestimmen. Darauf deutet eine Studie hin,…",
-          "source": "scinexx",
-          "published": "2026-12-06T12:42:00+00:00"
         },
         {
           "title": "Kryptografie-Beben: Die Schwäche steckt laut Anthropic und OpenAI in der Mathematik",
@@ -1589,60 +1841,11 @@
           "published": "2026-12-06T12:30:00+00:00"
         },
         {
-          "title": "Bei welchen Einkäufen würden Menschen eher Roboter um Hilfe bitten?",
-          "link": "https://www.scinexx.de/news/psychologie/bei-welchen-einkaeufen-wuerden-menschen-eher-roboter-um-hilfe-bitten/",
-          "summary": "Menschenähnliche Roboter sollen künftig immer mehr Aufgaben im Kundenservice übernehmen. Doch in einer neuen Studie wirkten solche Maschinen auf Testpersonen unheimlicher und weniger herzlich als menschliches Personal, was mit geringeren…",
-          "source": "scinexx",
-          "published": "2026-12-06T11:38:00+00:00"
-        },
-        {
-          "title": "Freistetters Formelwelt: Hat van Gogh die Geheimnisse der Turbulenz entziffert?",
-          "link": "https://www.spektrum.de/kolumne/hat-van-gogh-die-geheimnisse-der-turbulenz-entziffert/2357521",
-          "summary": "In der »Sternennacht« von van Gogh finden sich Wirbelstrukturen, die scheinbar einem physikalischen Gesetz folgen, das damals noch gar nicht bekannt war.",
-          "source": "Spektrum",
-          "published": "2026-12-06T11:00:00+00:00"
-        },
-        {
-          "title": "Genschere macht Reis widerstandsfähiger gegen gefährliches Virus",
-          "link": "https://www.scinexx.de/news/biowissen/genschere-macht-reis-widerstandsfaehiger-gegen-gefaehrliches-virus/",
-          "summary": "Die Gelbfleckenkrankheit bedroht den Reisanbau in Afrika und kann ganze Ernten vernichten. Mit der Genschere CRISPR/Cas9 ist es gelungen, eine in Kenia verbreitete Reissorte weniger anfällig für den Erreger zu machen. Die genetisch…",
-          "source": "scinexx",
-          "published": "2026-12-06T10:23:00+00:00"
-        },
-        {
-          "title": "Die Kalenderreform von 1582: Die Entstehungsgeschichte unseres Kalenders",
-          "link": "https://www.spektrum.de/news/kalenderreform-der-geniale-trick-hinter-unserem-kalender/2333796",
-          "summary": "Kaum bekannt ist, dass der gregorianische Kalender durch seine Schaltregeln auch offen ist für eine Anpassung an langfristige Änderungen im Lauf von Sonne und Mond.",
-          "source": "Spektrum",
-          "published": "2026-12-06T10:00:00+00:00"
-        },
-        {
-          "title": "Nanokristalle lassen sich direkt aus Pflanzenmaterial produzieren",
-          "link": "https://www.scinexx.de/news/technik/nanokristalle-lassen-sich-direkt-aus-pflanzenmaterial-produzieren/",
-          "summary": "Holz statt Erdöl: Aus Pflanzen lassen sich leichte, stabile Nanomaterialien gewinnen, doch ihre Herstellung ist bislang aufwendig. Eine neue Methode setzt Zellulose-Nanokristalle in weniger als einer Stunde direkt aus unbehandeltem…",
-          "source": "scinexx",
-          "published": "2026-12-06T09:47:00+00:00"
-        },
-        {
-          "title": "Wer an Seelenverwandte glaubt, neigt beim Dating eher zu Ghosting",
-          "link": "https://www.scinexx.de/news/psychologie/wer-an-seelenverwandte-glaubt-neigt-beim-dating-eher-zu-ghosting/",
-          "summary": "Wer beim Dating ohne Erklärung den Kontakt abbricht, hat nicht zwangsläufig besonders ausgeprägte narzisstische Züge. Drei psychologische Studien bringen Ghosting sowohl mit bestimmten egoistischen Persönlichkeitsmerkmalen als auch mit dem…",
-          "source": "scinexx",
-          "published": "2026-12-06T09:26:00+00:00"
-        },
-        {
           "title": "Rätselhafter Sternentod: Eine Supernova ohne das gewisse Extra",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajc1eVdjc1gwM1A4NGNKUFhDX3NXUC1NY3EzYUF6MEQ3M3JROWlKekNhVUVTVUJpTWtYajdmV0RiTDFiTlVNRjlzVXczUVpYTXg0T0YzX09UYmpwcm5PWTZ1TmRDMUJCbVdQQWxPUGM0eDlKcG4xQkRVRlJJX01RdlVJMThQS0U0MVVPTnRFQ0o0RUIzOWJuVExKNXhIYmpE?oc=5",
           "summary": "",
           "source": "Spektrum der Wissenschaft",
           "published": "2026-12-06T09:00:00+00:00"
-        },
-        {
-          "title": "Eier, Soja, Fisch und Hülsenfrüchte statt Fleisch reduzieren das Körperfett",
-          "link": "https://www.scinexx.de/news/medizin/eier-soja-fisch-und-huelsenfruechte-statt-fleisch-reduzieren-das-koerperfett/",
-          "summary": "Nicht nur die Menge zählt: Eine Querschnittsstudie deutet darauf hin, dass auch die Wahl der Eiweißlieferanten für unsere Körperzusammensetzung eine Rolle spielt. So war der rechnerische Ersatz einer wöchentlichen Portion frischen…",
-          "source": "scinexx",
-          "published": "2026-12-06T08:52:00+00:00"
         },
         {
           "title": "28 Lichtjahre von der Erde entfernt - Sternensystem entdeckt",
@@ -1652,60 +1855,11 @@
           "published": "2026-12-06T08:44:41+00:00"
         },
         {
-          "title": "Zeitkristall lässt sich durch mechanische Wellen beeinflussen",
-          "link": "https://www.scinexx.de/news/physik/zeitkristall-laesst-sich-durch-mechanische-wellen-beeinflussen/",
-          "summary": "Ein kontinuierlicher Zeitkristall lässt sich an eine mechanische Oberflächenwelle koppeln, die seinen Takt verändert. Das zeigt ein Experiment mit Magnonen in superfluidem Helium-3. Die Wechselwirkung ist optomechanikähnlich, doch die…",
-          "source": "scinexx",
-          "published": "2026-12-06T08:31:00+00:00"
-        },
-        {
-          "title": "So hängen Lernprozesse im Gehirn mit chronischen Schmerzen zusammen",
-          "link": "https://www.scinexx.de/news/medizin/so-haengen-lernprozesse-im-gehirn-mit-chronischen-schmerzen-zusammen/",
-          "summary": "Bei chronischen Schmerzen könnte das Gehirn einen Teil seiner Anpassungsfähigkeit verlieren. Darauf deutet eine Studie hin, der zufolge Menschen mit anhaltenden Rückenschmerzen im Schnitt ein Hirnaktivitätsmuster zeigen, das mit dem Lernen…",
-          "source": "scinexx",
-          "published": "2026-12-06T07:41:00+00:00"
-        },
-        {
-          "title": "Salzseen sind wertvolle Lebensräume für bedrohte Arten",
-          "link": "https://www.scinexx.de/news/biowissen/salzseen-sind-wertvolle-lebensraeume-fuer-bedrohte-arten/",
-          "summary": "Salziges Wasser, karge Ufer: Salzseen gelten oft als ökologisch wenig ergiebig. Eine weltweite Auswertung von 85 Gewässern zeigt jedoch, dass sie Lebensraum oder Rastplatz für 200 bedrohte oder potenziell bedrohte Arten bieten und zugleich…",
-          "source": "scinexx",
-          "published": "2026-12-06T07:38:00+00:00"
-        },
-        {
-          "title": "Welche Zahl ist gesucht?",
-          "link": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2265318",
-          "summary": "Wie lässt sich die erste Ziffer des Produkts ermitteln?",
-          "source": "Spektrum",
-          "published": "2026-12-06T07:00:00+00:00"
-        },
-        {
-          "title": "Wann fängt Betrug in der Beziehung an? Psychologe erklärt, wie Microcheating zum Problem wird",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUzhwcUhuWmxUOHFGMTREczA4UExBODFGWkRUZzRaTnByR1NTQlNvVzZFRmM1a3dtcU1xblNRSkRyQXJBamJLS2p3aVNXZGRWMUkyWWUtajlsTWtuVm1UNy1oQThWQmdHaUJ5VUpVbXFpSFBabDJ2QV94X1ZuaWRnam92ZFNpNVlodmVQRjBvTldYT05iWmF3eHhDTGFoTGduZ3g1b1BiNGtWVFNaOE9RQ1JjZXd2SkpsRUxXa2V4MkdmOEx2Mk4zZy10ckhOd09HcjdVeTAzbmp0WDhmY2EyUVF1R2hvTl84alpNUEJZQzJNdw?oc=5",
-          "summary": "",
-          "source": "FAZ",
-          "published": "2026-12-06T06:46:50+00:00"
-        },
-        {
-          "title": "Eine Prise Advent: Eine Orange zum Experimentieren",
-          "link": "https://www.spektrum.de/news/eine-prise-advent-eine-orange-zum-experimentieren/2348426",
-          "summary": "Feurige Versuche lassen die Adventszeit weniger besinnlich, dafür etwas spannender werden. Unser 6. Türchen öffnet sich für Experimentierfreudige.",
-          "source": "Spektrum",
-          "published": "2026-12-06T06:00:00+00:00"
-        },
-        {
           "title": "Frühkindliche Amnesie: Sind unsere Kindheitserinnerungen noch gespeichert?",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUNWY2luUjAzSkJGZk1KVXE0aWlVNXgtS3R6bmJDcFFaVjJScU5oOVdidnhYcUs5WHBPdi1Qcm5KTWp5VUYzRlBBc1pLcXk3c09wajBrTW10aXBKUGYzT3dQdllXby1zQlhockFra1o3dkdjRmpsQVB4d0JZOGgtYUQwc24xaVFybThHcnZOQ2JWZFFFVTdVbThtd0dCNWdhV2N2LWdVcTBvSEtNejI2OXQ1OXFmOUxUR1NYRy1HU2kzc2hZQ19SQ0cxemZrVGlyQnp1QWl1czRNcTlD?oc=5",
           "summary": "",
           "source": "BILD",
           "published": "2026-12-05T23:08:00+00:00"
-        },
-        {
-          "title": "Satelliten: Das Ende des Nachthimmels, wie wir ihn kennen",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWJPS3RiWHR0NElSdFFGRFZhNW5YOEYyZDI1R1BMa2p4dE85cUNrN2dKdktZdWhWTkZzNXZ2b3Nva2d3aVVYR2hJMDU1N19aRUVVQ0pWN2ZrT3AzSVJZa2gxVUJ0RlJXaDRhOEJnTDlKUWgyZmdwUzBMT085X0xBaTdQOWl3NGFXNWV3MTlR?oc=5",
-          "summary": "",
-          "source": "DIE ZEIT",
-          "published": "2026-12-05T22:56:16+00:00"
         },
         {
           "title": "China will soziale Interaktion mit Humanoiden regulieren",
@@ -1715,32 +1869,11 @@
           "published": "2026-12-05T16:53:00+00:00"
         },
         {
-          "title": "Vorsicht, Denkfalle! : Sag’s noch einmal, Chatbot!",
-          "link": "https://www.spektrum.de/kolumne/der-eliza-effekt-wie-chatbots-vertrauen-erzeugen/2352675",
-          "summary": "Im Wiederholen liegt die Kraft. Das gilt auch für maschinelle Seelentröster, meint unser Psychologiekolumnist.",
-          "source": "Spektrum",
-          "published": "2026-12-05T14:00:00+00:00"
-        },
-        {
-          "title": "Experten machen Wetter-Hoffnung: Endlich Schluss mit Dunkelflaute!",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaVBGR3RhWjNnZzl6ekVzUjZTaHg3SFcwT3BMSVUwQzVQbTgxbEo4VUZvazQyWUxkMXVIM3hpWnZGOFVMcXZaaEJYR3VReXNWcnYzLUgzTThXa3BMMFNBakVpS3NlMF9BRDI4VC1mUFF1ZGFBQVByaUwtOVZaTUtmYU1kWnpHZnoyZ3A0NUdNNFR2SHBjZ2dZZzM0dF9OVkc2VUFYLVZabnFpR2tjX0I3M2VXMXBJUXRRQXhxYmZB?oc=5",
-          "summary": "",
-          "source": "BILD",
-          "published": "2026-12-05T13:47:36+00:00"
-        },
-        {
           "title": "Tianwen: Raumsonde Tianwen-2 gelingt Probenentnahme von Asteroiden",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcGxQNGtEbTZobXRydjNnS0tTc1FOWVdBWU44UW05dkZHRWt3UENsVm1naGNxSWxlOXU1UWtsYlYzX2EwanRQLTRsTjV2ZWp2RmwyQjByS0M2T19pMU8td0xGYjZETlpBOEItTWFMSkZDM2wtcGowOXE1QUZJNVpmMklwT2wzdTVaclVhQjFTT2tOaFVMOGd1em1GLU9nQQ?oc=5",
           "summary": "",
           "source": "Spektrum der Wissenschaft",
           "published": "2026-12-05T12:30:00+00:00"
-        },
-        {
-          "title": "Ohne zerrissen zu werden: Physiker rechnet aus, wie Menschen theoretisch durch ein Wurmloch reisen könnten",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOa3g3em1Pa1c4V1FWSlVLN3pDaXpFWGh4VDRxMGdQUHVIYU93dmVjb3FtZnEtQ1lOemJobFNITmxVLWdaaWpZU1MwczREcjJic3ZIa2J6ZDlLOU5WNi1FWUFKbzNhanVoSFVMdDg4akhJQnE4aWNidTJ0TzJfVkJhcUo1dzN1dWdyQnF6TWNKZHJnQW1MV0RTbmRBWl92cW5RenExRHpKSjRzZEZORlU3aUNvQUJsa3JMSzRJWkRJeW82VkdwZmlZWms0akxvVzRxUnlZamZDRUw3YU1mNnZwVnFuSHJNengxWFhJMlZGS2xtVVZ3NndXTXk1VXBLNnFkVVEtVWFn?oc=5",
-          "summary": "",
-          "source": "FOCUS online",
-          "published": "2026-12-05T11:50:00+00:00"
         },
         {
           "title": "Weihnachtsparade am Himmel: Alle Planeten in einer Nacht",
@@ -1750,11 +1883,11 @@
           "published": "2026-12-05T11:31:13+00:00"
         },
         {
-          "title": "Pumas in Patagonien: Räuber im Schlaraffenland",
-          "link": "https://www.spektrum.de/news/patagonien-pumas-im-schlaraffenland/2337750",
-          "summary": "Seitdem die Pumas wieder da sind, fressen sie sich durch Patagoniens Pinguinkolonien. Im Nationalpark schaut man fasziniert zu und fragt: Wie viel Natur verträgt die Natur noch?",
-          "source": "Spektrum",
-          "published": "2026-12-05T10:00:00+00:00"
+          "title": "KI: „In Zahlen verpackte Vorhersagen sind nicht neutral, sie üben einen Konformitätsdruck aus“",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTBYLTJjSjB3emRlYk93QUFfbjdmbTgtc2ZjWTJYaVlRYzd1dGVNdUdvZU1zbnZFOURpUFVtdlpmZTNaVFc5Y3NZQmNucmw3cERlb0xZMEt6T3pBYlhYcmpVTDh2Q0lHNlU0aXMyYVVONUhiN1RKUjJ6M241T1JHN1N1U0tfUUppSDBYQnpDNlhqUWlUek55OUZaRzBka1hxbjBuWmk3N0tCUW5lZGVobnh4WkNHcS1IZXVlSWV0dVlmNVUzNTJReGZlLVRLUlpaQy0ybnh2NUpsVFp1a0xwUjI4QUdDSHFnc0hlUVBzTUVGNjdPRUlaSjZGWE5VdG8?oc=5",
+          "summary": "",
+          "source": "WELT",
+          "published": "2026-12-05T08:00:00+00:00"
         },
         {
           "title": "„Extrem fordernd“: Typische Boomer-Frage stößt bei jungen Menschen auf Ablehnung",
@@ -1762,48 +1895,6 @@
           "summary": "",
           "source": "Frankfurter Rundschau",
           "published": "2026-12-05T05:28:27+00:00"
-        },
-        {
-          "title": "Nicht gut genug? Drei Schritte gegen Selbstzweifel im Job",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1BKZnZTZVEzdWdqUWRRaVoydkJMMmhBY29XM3pMOGRKU1IyZXZSdDZfQnNveEc2dWlqSFJGR0UzN1RWbWZrMW92bzN5WEE1MmlUeDZTck4tNXlCQzdldFpXbWVyWkRwUjliNm15cW0xSkxrQ0lodENXQ1NnUzZoaDlXUGZGUFNSUFV4Z1ZEcFRoRXY3b2lNUmJvaVhGbm01Ync2M0tScEk?oc=5",
-          "summary": "",
-          "source": "STERN.de",
-          "published": "2026-12-04T19:09:00+00:00"
-        },
-        {
-          "title": "Psychotherapie: Wie wirkt Psychotherapie? Durch Aha-Momente",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN1JwblBXWGs4cHBnMEhoRnBjUVFyYVduYTBXNE5DVG00Yjg5VE9ZNUxqd3BPby13VUlmdWdLcW9TWWdmazk5WU4tYlMwSzlveDVUWG9WUXhJWmpFdDBRUEVkbkdNM0lzV3pOb2t6OHZVRkZhZmExMlh5eXVjY29mNUFn?oc=5",
-          "summary": "",
-          "source": "DIE ZEIT",
-          "published": "2026-12-04T17:03:46+00:00"
-        },
-        {
-          "title": "PFAS-Chemikalien: Neue Technologien sollen „Ewigkeitschemikalien“ zerstören",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUTdIMG5uSTlNRUZqbHlGWHlKXzFpRFJJNDZ2LTBBc0RtbzduazA1cmI3cUtYaHlTTFIyM2NzTTRSSDZlMkJBamUtTU0wZ2x0alpPWjVyS1pObTFGOC11ZjZPZmpvVjdjZXRSbjgxekVzQzU0NDFFVmRPQmdIdmJ4VFE4clpNajQzbl9wQ0xocGxHWHZoeUFZN3VGRQ?oc=5",
-          "summary": "",
-          "source": "SZ.de",
-          "published": "2026-12-04T17:02:43+00:00"
-        },
-        {
-          "title": "Superintelligenz: Warum der Begriff mehr Ablenkung als Versprechen ist",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYkNEYWtVUTE4YWZmSXQ4a3hHTmtXMWktcHNRSk1FS19tNS1TVUhMZlVFQ21fVC1hY09ncnpkRklZNFBCdEpPR0dBM0V4elhUSGd4RVpQeG9iSmxJRnphNDJYMDBoY2pRV1ZSSUNrNVZtRlBzOWswU1c4SXgxZHR2b2NFQ0tQVU9HcVI2LWRqbHZ6TFZMT25CNy10aTVkS0h5VVdDbGQwWUE1MDZJOC1tTC1FSnJjMndXc1JxeXNZNjJjdFE0N0ZXQ1A0SzRVSVBzUkxZNDJn?oc=5",
-          "summary": "",
-          "source": "FAZ",
-          "published": "2026-12-04T16:16:53+00:00"
-        },
-        {
-          "title": "Supernova von 1572 dehnt sich noch heute mit 8 Millionen km/h aus",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOUlOcGZyMkg5V2ZkSlNQTzEtcVlXTkU0YUJTYjRUNEZldWhic0JsRHBEdnZ6QVpfOFNkWi0yU0dZZU1LWklPNzY5UkkxbGR5bHZodUxLRFZHODV3a3RJS3JTNW9ZRXFSZGxVT0ZPMkE4bkh5YzR2WFhpODBXd0NmZHJMR3N6dVVlaHpIdFlLYVJ3elREeFhueHFiSUcwSzhVMU5LZ0tEaW0wWlNfQnVBczdFdnUwQ2JsMWFfQVhYWkpxbWx6OXJBMm8wNHo2QQ?oc=5",
-          "summary": "",
-          "source": "Forschung und Wissen",
-          "published": "2026-12-04T14:58:50+00:00"
-        },
-        {
-          "title": "#TGIQF: Das kleine Quiz rund um Nano",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4NkpzaVdHaF9rSEVweXlhNlZHVlhrbmhuMjdjd3RkbGZ4R252U1k5dkpzaTJFZ0VabTRuMVA1YlI1VkFGYU96YkJzNXRwb2w1el9MV1hEd3djSkNCdG9GY0VfNFFvSEs1MkNqbi1MS2ZiTjVYM052dXlodGdBREk?oc=5",
-          "summary": "",
-          "source": "heise online",
-          "published": "2026-12-04T12:50:00+00:00"
         },
         {
           "title": "Russland: Schwerer Zwischenfall in Atomzentrum der Region Nischni Nowgorod – fünf Tote",
@@ -1818,20 +1909,6 @@
           "summary": "",
           "source": "WELT",
           "published": "2026-12-04T08:00:00+00:00"
-        },
-        {
-          "title": "Krebs: Erste Mutationen entstehen schon in jungen Jahren – diese Entdeckung gibt Forschern Hoffnung",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTXlIeU9NVkJRN2Q4Sks3djN4Ym1Genp3QUZtTDFLY1BBd29zcW5McWV3Mm4yNWl0Y19TT1J3YTVmR05qUF9sSGRFSnVPQzI1aUl3bllLZDJURUh0eTlxeW91eS1VeFFFdDBfWEhMYXpwdUdvNUFHeFZQcEhmVWxWOW9YRlJ3Y3pnbmwxQUdwRzQxbzFVTmJvNE91RkxUVjM3T3JGS3ltenA2bUVYVnhvY25LQmg0MVVoZFpwcWVEcTRsR2xEbEZiX0c3czlWVG11QVI3SFJBTmNqM2VFYjhlSWhkdjFiNkJjWHZTNUdUeC14Y29tZ2VuaWhR?oc=5",
-          "summary": "",
-          "source": "WELT",
-          "published": "2026-12-04T08:00:00+00:00"
-        },
-        {
-          "title": "Glück und Zufriedenheit: Tatsächlich ist die Lebensmitte eine merkwürdige Phase",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYzVqMUdfR0JfWFBFWjYyZ2RDVVFzNE5tV2R2U05DNzZoWVF5X0wzRldhYXNTUDVON2t4QmVHVjdGTUJxTXBXdGZDVTJxS05ibmJHNHNya3h2Y1dQcUFuWkJ4OFEtRmRUN3ZSRzMyQ3ZZS2IzYWhVWTQzWnJybHZWcEo0VkRZcHRwRWdqeUh2ZWNRNWZfR0d2aTFqS2xHTnp2cG1JN2poemlzUzNwTmY4eHZpWi00NklxdEhPODZrblFYSlJIaEo0WEZtSWhnUUFOOXdaeU9zUkZweUR5a3Jz?oc=5",
-          "summary": "",
-          "source": "WELT",
-          "published": "2026-12-04T07:26:18+00:00"
         },
         {
           "title": "KI macht historische Astronomie-Fotoplatten zugänglich",
@@ -1862,13 +1939,6 @@
           "published": "2026-12-04T05:29:00+00:00"
         },
         {
-          "title": "Nasa: Mann bietet Rad von Mond-Rover bei Facebook zum Spottpreis an",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaXJWZkdRTDg1NlBOYUtWNWYtWjZ6bWVfNV9YanRPT1lpTEVRSkYxbXVjbHVFUFFPNGJ4YUY3eFIxb201MkdleXRlbnFBWW9zS01iZU1PRHlNNUYta29nWmh5OFF5eXIza0lGemhRckkwNTJnb1hjU1Vxa0JJQTlRQ0lGa2JTMUgxMlc3TFRIeXM4dm1QSmE4aExTRkxDQXlsVWdIbzVTc0ZwWVhieTdOTDZVYktxZjB6OVlxMVp1WlYwX1dhdkhvMVZuazRtREk4S184?oc=5",
-          "summary": "",
-          "source": "Spiegel",
-          "published": "2026-12-04T02:19:00+00:00"
-        },
-        {
           "title": "Wie Dopamin uns in Bewegung bringt",
           "link": "https://wissenschaft.de/artikel/wie-dopamin-uns-in-bewegung-bringt",
           "summary": "Dopamin spielt eine entscheidende Rolle für unser Belohnungssystem, aber auch für die motorische Kontrolle. Eine Studie zeigt nun, wie beides zusammenhängt.",
@@ -1888,13 +1958,6 @@
           "summary": "Ausnahmezustand: Kommen sich auf der Sonnenoberfläche zwei Sonnenflecken zu nahe, hat das dramatische Folgen, wie Beobachtungsdaten und Simulationen enthüllen.",
           "source": "wissenschaft.de",
           "published": "2026-12-03T05:30:58+00:00"
-        },
-        {
-          "title": "Warum meckern jetzt auch Leute, denen es eigentlich gut geht? „Was unsere Aufmerksamkeit bekommt, sind die Dinge, die nicht funktionieren“",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNOVF0NWNNVVlnTXZwT0dRckwxVWwwT0VQRTM1UHVRY1JOYm5ael9WU2UxUm5LaDZ3ckF6cUs3M2V2QzZWbWtIbWhJLU1OejFfVlZhaFBxTzAzeFdDZ2Y2dVdvR0Q2ME1HRVR4dVp3dE9pTDEyVXJQdW1qWEdTZXBaNmJZME9VcS1aekFiM3RycTI5UXk0T3RhN1k2M1F2V2Z1eGdyaWlJRnE4bUZhbEhuUzFKSXpGSWpnbG9IY1NzM0hDWENzdU1NTUxWZERfWHI1ajA4Rlp5S2xfM0JRcnN3ZTZZeWpPVHlVaFRxdnJUNXdYbFJ1RHpfVjhNY3dXLTlyUllva3pkLVpfc0x2WGIwUXNUUS01dw?oc=5",
-          "summary": "",
-          "source": "Tagesspiegel",
-          "published": "2026-12-03T04:20:00+00:00"
         },
         {
           "title": "Gaia-Mission: Genauester Blick auf unsere Milchstraße",
@@ -1923,13 +1986,6 @@
           "summary": "Mit zunehmendem Alter wird das wärmende braune Fettgewebe bei Kälte verzögert aktiviert, zeigt eine Studie an Mäusen.",
           "source": "wissenschaft.de",
           "published": "2026-12-02T05:46:26+00:00"
-        },
-        {
-          "title": "„Planimal”: Biologen erzeugen Mischzellen aus Pflanze und Tier",
-          "link": "https://wissenschaft.de/artikel/planimal-biologen-erzeugen-mischzellen-aus-pflanze-und-tier",
-          "summary": "Tier-Pflanze-Fusion: Biologen haben erstmals Algenzellen mit Hamsterzellen verschmolzen und vermehrungsfähige Mischzellen erzeugt.",
-          "source": "wissenschaft.de",
-          "published": "2026-12-02T05:30:57+00:00"
         }
       ]
     }
